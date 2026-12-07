@@ -1,5 +1,5 @@
 // Локальная проверка без netlify-cli: статика из site/ + функции из netlify/functions по их config.path.
-//   node netlify/dev-server.mjs [порт]      (TRAVELPAYOUTS_TOKEN берётся из окружения или из .env)
+//   node netlify/dev-server.mjs [порт]      (ключи берутся из окружения или из .env)
 import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
@@ -12,7 +12,7 @@ const PORT = Number(process.argv[2]) || 8888;
 const envFile = path.join(ROOT, '.env');
 if (fs.existsSync(envFile)) {
   for (const line of fs.readFileSync(envFile, 'utf8').replace(/^﻿/, '').split(/\r?\n/)) {
-    const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/);
+    const m = line.match(/^\s*([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*?)\s*$/);
     if (m && !process.env[m[1]]) process.env[m[1]] = m[2].replace(/^['"]|['"]$/g, '');
   }
 }
@@ -29,6 +29,21 @@ http.createServer(async (req, res) => {
   const url = new URL(req.url, `http://localhost:${PORT}`);
   const fn = routes[url.pathname];
   try {
+    if (url.pathname === '/api/local-maps-config') {
+      const localClient = ['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(req.socket.remoteAddress);
+      const localHost = ['localhost', '127.0.0.1', '[::1]'].includes(new URL('http://' + req.headers.host).hostname);
+      if (!localClient || !localHost || req.method !== 'GET') {
+        res.writeHead(404).end();
+        return;
+      }
+      const key = process.env.Ymap_KEY?.trim();
+      res.writeHead(key ? 200 : 503, {
+        'Content-Type': 'application/json; charset=utf-8',
+        'Cache-Control': 'no-store',
+        'X-Content-Type-Options': 'nosniff',
+      }).end(JSON.stringify(key ? { key } : { error: 'В .env не задан Ymap_KEY.' }));
+      return;
+    }
     if (fn) {
       const r = await fn(new Request(url, { method: req.method }), {});
       res.writeHead(r.status, Object.fromEntries(r.headers));
