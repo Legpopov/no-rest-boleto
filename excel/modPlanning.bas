@@ -176,6 +176,7 @@ Public Sub InstallPlanning()
     ws.Columns("W").ColumnWidth = 70
     ws.Range("S3:U" & r - 1).NumberFormat = "#,##0.00"
     ws.Range("L3:R" & r - 1).Font.Color = RGB(0, 0, 255)
+    ws.Range("V3:V" & r - 1).WrapText = True
     ws.Range("W3:W" & r - 1).WrapText = True
     ws.Range("V3:V" & r - 1).HorizontalAlignment = xlCenter
     With ws.Range("O3:O" & r - 1).Validation
