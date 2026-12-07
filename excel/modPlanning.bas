@@ -146,13 +146,15 @@ Public Sub InstallPlanning()
             If ws.Cells(r, 18).Value2 = "" Then ws.Cells(r, 18).Value2 = "ДА"
             emptyRow = "AND(C" & r & "="""",F" & r & "="""",L" & r & "="""")"
             args = "L" & r & ",F" & r & ",'Параметры'!$C$2,B" & r & ",A" & r & ",Q" & r & ",R" & r & ",'Параметры цен'!$O$3:$O$6,PlanningData,"
+            Dim directionFlag As String
+            directionFlag = ",AND(LEN(TRIM(M" & r & "))=0,N" & r & "="""")"
             guard = "PlanRouteIssue(ROW(),$L$3:$N$" & tbl.Range.Rows.Count + 1 & ",$F$3:$F$" & tbl.Range.Rows.Count + 1 & ",$A$3:$C$" & tbl.Range.Rows.Count + 1 & ",$H$3:$H$" & tbl.Range.Rows.Count + 1 & ")"
             For c = 19 To 21
-                ws.Cells(r, c).Formula = "=IF(" & emptyRow & ","""",PlanFare(" & args & """" & Choose(c - 18, "air", "rail", "bus") & """" & extra & "))"
+                ws.Cells(r, c).Formula = "=IF(" & emptyRow & ","""",PlanFare(" & args & """" & Choose(c - 18, "air", "rail", "bus") & """" & extra & directionFlag & "))"
             Next c
-            ws.Cells(r, 22).Formula = "=IF(" & emptyRow & ","""",PlanFare(" & args & """mode""" & extra & "))"
-            ws.Cells(r, 23).Formula = "=IF(" & emptyRow & ","""",IF(" & guard & "<>""""," & guard & ",PlanFare(" & args & """status""" & extra & ")))"
-            ws.Cells(r, 10).Formula = "=IF(" & emptyRow & ","""",IF(OR(C" & r & "<=0,NOT(ISNUMBER(C" & r & "))," & guard & "<>""""),NA(),C" & r & "*PlanFare(" & args & """price""" & extra & ")))"
+            ws.Cells(r, 22).Formula = "=IF(" & emptyRow & ","""",PlanFare(" & args & """mode""" & extra & directionFlag & "))"
+            ws.Cells(r, 23).Formula = "=IF(" & emptyRow & ","""",IF(" & guard & "<>""""," & guard & ",PlanFare(" & args & """status""" & extra & directionFlag & ")))"
+            ws.Cells(r, 10).Formula = "=IF(" & emptyRow & ","""",IF(OR(C" & r & "<=0,NOT(ISNUMBER(C" & r & "))," & guard & "<>""""),NA(),C" & r & "*PlanFare(" & args & """price""" & extra & directionFlag & ")))"
             If ws.Rows(r).RowHeight < 90 Then ws.Rows(r).RowHeight = 90
         ElseIf InStr(1, ws.Cells(r, 8).Value2, "оплата проживания", vbTextCompare) > 0 Then
             emptyRow = "AND(C" & r & "="""",F" & r & "="""",O" & r & "="""",P" & r & "="""")"
@@ -213,8 +215,26 @@ Public Function PlanFare(ByVal origin As String, ByVal destination As String, _
     ByVal preferences As String, ByVal baggage As String, ByVal calendar As Range, _
     ByVal source As Range, ByVal field As String, Optional ByVal railClasses As String = "", _
     Optional ByVal coverage As Range = Nothing, Optional ByVal cityRegistry As Range = Nothing, _
-    Optional ByVal allowanceRU As Double = -1, Optional ByVal allowanceAB As Double = -1, Optional ByVal transferInfo As Range = Nothing) As Variant
+    Optional ByVal allowanceRU As Double = -1, Optional ByVal allowanceAB As Double = -1, Optional ByVal transferInfo As Range = Nothing, _
+    Optional ByVal roundTrip As Boolean = False) As Variant
     On Error GoTo Invalid
+    If roundTrip Then
+        Dim there As Variant, back As Variant
+        there = PlanFare(origin, destination, launch, cohort, semester, preferences, baggage, calendar, _
+                         source, field, railClasses, coverage, cityRegistry, allowanceRU, allowanceAB, transferInfo)
+        back = PlanFare(destination, origin, launch, cohort, semester, preferences, baggage, calendar, _
+                        source, field, railClasses, coverage, cityRegistry, allowanceRU, allowanceAB, transferInfo)
+        If IsError(there) Or IsError(back) Then
+            PlanFare = CVErr(xlErrNA)
+        ElseIf field = "status" Then
+            PlanFare = "Туда: " & there & vbLf & "Обратно: " & back
+        ElseIf field = "mode" Then
+            If Len(CStr(there)) > 0 And Len(CStr(back)) > 0 Then PlanFare = "Туда: " & there & vbLf & "Обратно: " & back
+        Else
+            PlanFare = PlanningRound(CDbl(there) + CDbl(back), 2)
+        End If
+        Exit Function
+    End If
     Dim result As Object, prices As Object, methods As Object, chosen As String, coverageValues As Variant, requestedMode As String
     If field = "air" Or field = "rail" Or field = "bus" Then requestedMode = field
     Dim countries As Variant, transferValues As Variant

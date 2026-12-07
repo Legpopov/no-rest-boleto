@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 import unittest
 
-from collector.planning_catalog import build_catalog, surface_records
+from collector.planning_catalog import build_catalog, merge_air_expansion, surface_records
 from collector.branch_scope import endpoints
 from statistics import mean
 
@@ -17,13 +17,18 @@ class CatalogTests(unittest.TestCase):
         cls.scenario = json.loads((base/'planning-scenario.json').read_text(encoding='utf-8'))
         cls.indices = json.loads((base/'planning-indices.json').read_text(encoding='utf-8'))
         cls.current = json.loads((base/'air-current/latest.json').read_text(encoding='utf-8'))
+        for name in ('expanded-origins.json', 'expanded-origins-period.json'):
+            path = base/'air-current'/name
+            if path.exists():
+                cls.current = merge_air_expansion(cls.current, json.loads(path.read_text(encoding='utf-8')))
         cls.hotels = json.loads((base/'planning-hotels.json').read_text(encoding='utf-8'))
 
     def test_published_catalog_reproduces_sources(self):
         actual = build_catalog(self.quotes, self.changes, self.surface, self.scenario,
                                self.current,self.indices,endpoints(),self.hotels)
         published = Path(__file__).resolve().parents[1]/'data/planning.json'
-        self.assertEqual(actual, json.loads(published.read_text(encoding='utf-8')))
+        self.assertTrue(actual == json.loads(published.read_text(encoding='utf-8')),
+                        'Published catalog does not match the checked snapshots')
         self.assertEqual(len([r for r in actual['records'] if r['rate_method']=='route_reference_yoy_repeated_scenario']), 881)
         self.assertEqual(sorted({r['month'] for r in actual['records'] if r['rate_method']=='route_reference_yoy_repeated_scenario'}),
                          [3,5,6,7,8,9,10,11,12])

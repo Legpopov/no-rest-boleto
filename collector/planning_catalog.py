@@ -15,6 +15,37 @@ from .planning_excel import encode_catalog
 from .planning_coverage import coverage_report
 
 
+def merge_air_expansion(baseline, expansion):
+    def quote_key(quote):
+        return quote['origin'], quote['destination'], quote['departure_at'][:7]
+
+    requested = {tuple(key) for key in expansion['requested']}
+    queries = {(q['origin'], q['month']): q for q in expansion['queries']}
+    if not expansion['complete'] or queries.keys() != requested or len(queries) != len(expansion['queries']):
+        raise ValueError('Incomplete expansion query scope')
+    hubs = set(expansion['scope']['hubs'].values())
+    added = {}
+    for quote in expansion['quotes']:
+        origin, destination, month = key = quote_key(quote)
+        query = queries.get((origin, month))
+        receipts = {receipt['sha256'] for receipt in query['receipts'] if receipt['status'] == 200} if query else set()
+        if (destination not in hubs or key in added or quote.get('receipt_sha256') not in receipts
+                or not positive(quote['price'])):
+            raise ValueError('Invalid or unverified expansion quote')
+        added[key] = quote
+
+    for quote in baseline['quotes']:
+        key = quote_key(quote)
+        if key in added and quote['retrieved_at'] >= added[key]['retrieved_at']:
+            del added[key]
+    return {
+        **baseline,
+        'quotes': [q for q in baseline['quotes'] if quote_key(q) not in added] + list(added.values()),
+        'city_metadata': {**expansion.get('city_metadata', {}), **baseline.get('city_metadata', {})},
+        'updated_at': max(baseline['updated_at'], expansion['updated_at']),
+    }
+
+
 def surface_records(snapshot, scenario, indices=None, registry=None):
     """Preserve classes/firm flags; never select organization-specific rules here."""
     scope = snapshot.get('scope',list(CITIES))
@@ -172,13 +203,21 @@ def build_catalog(quotes, changes, surface=None, scenario=None, current_air=None
         coverage.extend({k:r.get(k,'') for k in ('origin','destination','mode','status','checked_at','source')}
                         for r in surface['routes'])
     if current_air:
-        current_pairs={(r['origin'],r['destination']) for r in records if r['rate_method'].startswith('air_current_')}
+        current_pairs={}
+        for record in records:
+            if not record['rate_method'].startswith('air_current_'):
+                continue
+            pair = record['origin'], record['destination']
+            previous = current_pairs.get(pair)
+            if previous is None or record['retrieved_at'] > previous['retrieved_at']:
+                current_pairs[pair] = record
         # Distinguish a missing cache quote from an unqueried/unknown route.
         coverage=[c for c in coverage if c['mode']!='air' or
                   (c['origin'],c['destination']) not in current_pairs]
         for a,b in sorted(current_pairs):
+            evidence=current_pairs[a,b]
             coverage.append(dict(origin=a,destination=b,mode='air',status='partial_current_reference',
-                                 checked_at=current_air['updated_at'],source=current_air['source']))
+                                 checked_at=evidence['retrieved_at'],source=evidence['source']))
     records = sorted(records, key=lambda r: (r['origin'], r['destination'],r['mode'],
                                             r['month'],r['baggage_included'],
                                             r.get('rail_class',''),r.get('firm',False)))
@@ -208,6 +247,7 @@ def main():
     parser.add_argument('--surface',type=Path,default=Path('data/surface/latest.json'))
     parser.add_argument('--scenario',type=Path,default=Path('data/planning-scenario.json'))
     parser.add_argument('--air-current',type=Path,default=Path('data/air-current/latest.json'))
+    parser.add_argument('--air-expansion',type=Path,action='append')
     parser.add_argument('--indices',type=Path,default=Path('data/planning-indices.json'))
     parser.add_argument('--hotels',type=Path,default=Path('data/planning-hotels.json'))
     args = parser.parse_args()
@@ -215,21 +255,31 @@ def main():
     surface = json.loads(args.surface.read_text(encoding='utf-8')) if args.surface.exists() else None
     scenario = json.loads(args.scenario.read_text(encoding='utf-8')) if surface else None
     current_air=json.loads(args.air_current.read_text(encoding='utf-8')) if args.air_current.exists() else None
+    expansion_files=args.air_expansion or [
+        Path('data/air-current/expanded-origins.json'),
+        Path('data/air-current/expanded-origins-period.json'),
+    ]
+    if current_air:
+        for path in expansion_files:
+            if path.exists():
+                current_air=merge_air_expansion(current_air,json.loads(path.read_text(encoding='utf-8')))
     indices=json.loads(args.indices.read_text(encoding='utf-8'))
     catalog = build_catalog(read('ator-quotes.json'), read('ator-route-yoy.json'),surface,scenario,
                             current_air,indices,endpoints(),json.loads(args.hotels.read_text(encoding='utf-8')))
     # Expanded coverage repeats thousands of route/month records. Keep one
     # inspectable JSON object per line instead of multiplying whitespace across
     # every field; the document and schema remain ordinary, unchanged JSON.
-    metadata = {k:v for k,v in catalog.items() if k!='records'}
+    metadata = {k:v for k,v in catalog.items() if k not in ('records','coverage')}
     with args.out.open('w',encoding='utf-8') as stream:
         stream.write(json.dumps(metadata,ensure_ascii=False,indent=2)[:-2])
-        stream.write(',\n  "records": [\n')
-        for position, record in enumerate(catalog['records']):
-            if position:
-                stream.write(',\n')
-            stream.write('    '+json.dumps(record,ensure_ascii=False,separators=(',',':')))
-        stream.write('\n  ]\n}\n')
+        for field in ('coverage','records'):
+            stream.write(f',\n  "{field}": [\n')
+            for position, record in enumerate(catalog[field]):
+                if position:
+                    stream.write(',\n')
+                stream.write('    '+json.dumps(record,ensure_ascii=False,separators=(',',':')))
+            stream.write('\n  ]')
+        stream.write('\n}\n')
     args.excel_out.write_text(json.dumps(encode_catalog(catalog),ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
     args.out.with_name('planning-coverage.json').write_text(json.dumps(coverage_report(catalog,endpoints()),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(f"Published {len(catalog['records'])} transport records, "

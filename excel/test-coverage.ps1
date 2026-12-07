@@ -99,6 +99,8 @@ try {
     $trips.Range('L4').Value2='Москва'
     $trips.Range('F4').Value2='Красноармейск'
     $trips.Range('R4').Value2='НЕТ'
+    $trips.Range('M4').Value2='one-way-check'
+    $trips.Range('N4').Value2=1
     $app.CalculateFull()
     $routingReport=Get-Content (Join-Path $PSScriptRoot '../data/route-coverage/routing.json') -Raw -Encoding UTF8 | ConvertFrom-Json
     $routeExpected=$routingReport.routes | Where-Object { $_.origin -eq 'Москва' -and $_.destination -eq 'Красноармейск' }
@@ -113,6 +115,16 @@ try {
     $trips.Range('F4').Value2='Красноармейск'
     $app.CalculateFull()
     Check ([Math]::Abs([double]$trips.Range('J4').Value2-[double]$routeExpected.price) -lt .01) 'restoring endpoint recalculates the route'
+    $trips.Range('M4:N4').ClearContents()
+    $trips.Range('F4').Value2='Санкт-Петербург'
+    $trips.Range('C4').Value2=2
+    $expectedOut=$routingReport.routes | Where-Object { $_.origin -eq 'Москва' -and $_.destination -eq 'Санкт-Петербург' }
+    $expectedBack=$routingReport.routes | Where-Object { $_.origin -eq 'Санкт-Петербург' -and $_.destination -eq 'Москва' }
+    Check ($expectedOut.status -eq 'ok' -and $expectedBack.status -eq 'ok') 'report supplies independent prices for the round-trip'
+    $app.CalculateFull()
+    $expectedRoundTrip=2*([double]$expectedOut.price+[double]$expectedBack.price)
+    Check ([Math]::Abs([double]$trips.Range('J4').Value2-$expectedRoundTrip) -lt .01) 'ungrouped row sums both directions before multiplying by people'
+    Check ($trips.Range('W4').Text -match 'Туда:' -and $trips.Range('W4').Text -match 'Обратно:') 'round-trip explains both directions'
     $trips.PageSetup.PrintArea='$L$2:$W$5'
     $trips.PageSetup.Orientation=2
     $trips.PageSetup.Zoom=$false

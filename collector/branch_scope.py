@@ -38,7 +38,7 @@ def with_air_destinations(registry, snapshot):
     result={n:dict(c) for n,c in registry.items()}
     known={c.get('iata') for c in result.values() if c.get('iata')}
     metadata=snapshot.get('city_metadata',{})
-    wanted={q['destination'] for q in snapshot['quotes']}
+    wanted={q[field] for q in snapshot['quotes'] for field in ('origin','destination') if q.get(field)}
     for code in sorted(wanted-known):
         c=metadata.get(code)
         if not c:continue

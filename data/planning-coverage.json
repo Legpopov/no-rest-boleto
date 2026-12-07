@@ -1,10 +1,10 @@
 {
-  "retrieved_at": "2026-11-14T02:54:03.433199+00:00",
+  "retrieved_at": "2026-12-07T10:47:56.843292+00:00",
   "origin_count": 50,
   "catalog_city_count": 1644,
-  "transport_records": 83052,
-  "current_air_pairs": 11970,
-  "air_spring_months_complete": 1126,
+  "transport_records": 89195,
+  "current_air_pairs": 13868,
+  "air_spring_months_complete": 1826,
   "air_autumn_months_complete": 743,
   "origins": [
     {
