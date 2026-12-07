@@ -27,6 +27,45 @@ def write(path, value):
     temporary.replace(path)
 
 
+def collect_checked(state_dir, requested, registry, workers):
+    state_dir.mkdir(parents=True, exist_ok=True)
+    journal = state_dir/'surface.jsonl'
+    rows = {}
+    if journal.exists():
+        content = journal.read_bytes()
+        if content and not content.endswith(b'\n'):
+            content = content[:content.rfind(b'\n')+1]
+            journal.write_bytes(content)
+        for line in content.decode('utf-8').splitlines():
+            row = json.loads(line)
+            key = (row['origin'], row['destination'], row['mode'])
+            if key in rows:
+                raise ValueError('Duplicate campaign result')
+            rows[key] = row
+    if rows.keys() - set(requested):
+        raise ValueError('Journal contains routes outside the campaign scope')
+    local = threading.local()
+
+    def collect(key):
+        if not hasattr(local, 'session'):
+            local.session = ReceiptSession(state_dir/'raw')
+        return collect_route(local.session, *key, registry)
+
+    pending = [key for key in requested if key not in rows]
+    print(f'Resuming {len(rows)}/{len(requested)}; workers={workers}', flush=True)
+    with journal.open('a', encoding='utf-8') as log, ThreadPoolExecutor(max_workers=workers) as executor:
+        futures = {executor.submit(collect, key): key for key in pending}
+        for future in as_completed(futures):
+            key = futures[future]
+            row = future.result()
+            log.write(json.dumps(row, ensure_ascii=False)+'\n')
+            log.flush()
+            rows[key] = row
+            if len(rows) % 50 == 0 or len(rows) == len(requested):
+                print(f'{now()} {len(rows)}/{len(requested)}', flush=True)
+    return [rows[key] for key in requested]
+
+
 def main():
     parser = argparse.ArgumentParser(__doc__)
     parser.add_argument('--state-dir', type=Path, required=True)
@@ -57,42 +96,12 @@ def main():
             source = Path('data')/name
             write(args.state_dir/('baseline-'+source.parent.name+'-'+source.name), read(source))
         write(args.state_dir/'started.json', dict(started_at=now()))
-    journal = args.state_dir/'surface.jsonl'
-    rows = {}
-    if journal.exists():
-        # A write interrupted before its newline is not a committed checkpoint.
-        content = journal.read_bytes()
-        if content and not content.endswith(b'\n'):
-            content = content[:content.rfind(b'\n')+1]
-            journal.write_bytes(content)
-        for line in content.decode('utf-8').splitlines():
-            row = json.loads(line)
-            key = (row['origin'], row['destination'], row['mode'])
-            if key in rows:
-                raise ValueError('Duplicate campaign result')
-            rows[key] = row
     requested = [(a,b,m) for a,b in scope['directed_pairs'] for m in ('rail','bus')][args.shard::args.of]
-    local = threading.local()
-    def collect(key):
-        if not hasattr(local, 'session'):
-            local.session = ReceiptSession(args.state_dir/'raw')
-        return collect_route(local.session, *key, registry)
-    pending = [key for key in requested if key not in rows]
-    print(f'Resuming {len(rows)}/{len(requested)}; workers={args.workers}', flush=True)
-    with journal.open('a', encoding='utf-8') as log, ThreadPoolExecutor(max_workers=args.workers) as executor:
-        futures = {executor.submit(collect, key): key for key in pending}
-        for future in as_completed(futures):
-            key = futures[future]
-            row = future.result()
-            log.write(json.dumps(row, ensure_ascii=False)+'\n')
-            log.flush()
-            rows[key] = row
-            if len(rows) % 50 == 0 or len(rows) == len(requested):
-                print(f'{now()} {len(rows)}/{len(requested)}', flush=True)
+    rows = collect_checked(args.state_dir, requested, registry, args.workers)
     write(args.out, dict(schema_version=2, complete=True,
                         started_at=read(args.state_dir/'started.json')['started_at'], updated_at=now(),
                         scope=sorted(set(scope['origins']) | set(scope['destinations'])),
-                        requested_routes=requested, routes=[rows[key] for key in requested]))
+                        requested_routes=requested, routes=rows))
 
 
 if __name__ == '__main__':

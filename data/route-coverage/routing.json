@@ -1,5 +1,5 @@
 {
-  "snapshot_at": "2026-12-07T10:47:56.843292+00:00",
+  "snapshot_at": "2026-12-07T11:09:19.139112+00:00",
   "months": [
     "2027-02",
     "2027-03",
@@ -22,8 +22,8 @@
   "counts": {
     "requested": 2950,
     "priced_path": 2892,
-    "new_vs_direct_complete_semester": 1863,
-    "direct_complete_semester": 1029,
+    "new_vs_direct_complete_semester": 1862,
+    "direct_complete_semester": 1030,
     "new_vs_no_reference_at_all": 1295,
     "no_priced_path": 58
   },
@@ -43884,7 +43884,7 @@
     {
       "origin": "Иваново",
       "destination": "Владимир",
-      "direct_complete": false,
+      "direct_complete": true,
       "status": "ok",
       "price": 4742.79,
       "legs": [
@@ -49749,20 +49749,20 @@
       "destination": "Брянск",
       "direct_complete": false,
       "status": "ok",
-      "price": 10972.21,
+      "price": 14995.28,
       "legs": [
         {
           "origin": "Калининград",
-          "destination": "Санкт-Петербург",
+          "destination": "Минск",
           "mode": "air",
-          "price": 7479.0,
-          "transfers": 1,
+          "price": 9075.6,
+          "transfers": 0,
           "transfers_unknown": false,
           "sources": [
             "https://api.travelpayouts.com/aviasales/v3/get_latest_prices?origin=KGD&beginning_of_period=2027-02-01&period_type=month&group_by=directions&one_way=true&currency=rub&market=ru&show_to_affiliates=false&sorting=route&limit=1000&page=1",
+            "https://api.travelpayouts.com/aviasales/v3/get_latest_prices?origin=KGD&beginning_of_period=2027-03-01&period_type=month&group_by=directions&one_way=true&currency=rub&market=ru&show_to_affiliates=false&sorting=route&limit=1000&page=1",
             "https://api.travelpayouts.com/aviasales/v3/get_latest_prices?origin=KGD&beginning_of_period=2027-04-01&period_type=month&group_by=directions&one_way=true&currency=rub&market=ru&show_to_affiliates=false&sorting=route&limit=1000&page=1",
-            "https://api.travelpayouts.com/aviasales/v3/get_latest_prices?origin=KGD&beginning_of_period=2027-05-01&period_type=month&group_by=directions&one_way=true&currency=rub&market=ru&show_to_affiliates=false&sorting=route&limit=1000&page=1",
-            "https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=KGD&departure_at=2027-03&one_way=true&unique=true&direct=false&market=ru&currency=rub&sorting=route&limit=1000&page=1",
+            "https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=KGD&departure_at=2027-05&one_way=true&unique=true&direct=false&market=ru&currency=rub&sorting=route&limit=1000&page=1",
             "https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=KGD&departure_at=2027-06&one_way=true&unique=true&direct=false&market=ru&currency=rub&sorting=route&limit=1000&page=1"
           ],
           "months": [
@@ -49774,14 +49774,14 @@
           ]
         },
         {
-          "origin": "Санкт-Петербург",
+          "origin": "Минск",
           "destination": "Брянск",
           "mode": "rail",
-          "price": 3493.21,
+          "price": 5919.68,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2000427"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2100000&term2=2000427"
           ],
           "months": [
             "2027-02",
@@ -49794,10 +49794,10 @@
       ],
       "cities": [
         "Калининград",
-        "Санкт-Петербург",
+        "Минск",
         "Брянск"
       ],
-      "known_transfers": 2,
+      "known_transfers": 1,
       "transfer_limit_verified": true,
       "max_transfers": 2,
       "ticket_sum_only": true,
@@ -51907,19 +51907,19 @@
       "destination": "Смоленск",
       "direct_complete": false,
       "status": "ok",
-      "price": 11240.24,
+      "price": 14392.71,
       "legs": [
         {
           "origin": "Калининград",
-          "destination": "Москва",
+          "destination": "Минск",
           "mode": "air",
-          "price": 7349.2,
-          "transfers": 1,
+          "price": 9075.6,
+          "transfers": 0,
           "transfers_unknown": false,
           "sources": [
+            "https://api.travelpayouts.com/aviasales/v3/get_latest_prices?origin=KGD&beginning_of_period=2027-02-01&period_type=month&group_by=directions&one_way=true&currency=rub&market=ru&show_to_affiliates=false&sorting=route&limit=1000&page=1",
+            "https://api.travelpayouts.com/aviasales/v3/get_latest_prices?origin=KGD&beginning_of_period=2027-03-01&period_type=month&group_by=directions&one_way=true&currency=rub&market=ru&show_to_affiliates=false&sorting=route&limit=1000&page=1",
             "https://api.travelpayouts.com/aviasales/v3/get_latest_prices?origin=KGD&beginning_of_period=2027-04-01&period_type=month&group_by=directions&one_way=true&currency=rub&market=ru&show_to_affiliates=false&sorting=route&limit=1000&page=1",
-            "https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=KGD&departure_at=2027-02&one_way=true&unique=true&direct=false&market=ru&currency=rub&sorting=route&limit=1000&page=1",
-            "https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=KGD&departure_at=2027-03&one_way=true&unique=true&direct=false&market=ru&currency=rub&sorting=route&limit=1000&page=1",
             "https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=KGD&departure_at=2027-05&one_way=true&unique=true&direct=false&market=ru&currency=rub&sorting=route&limit=1000&page=1",
             "https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=KGD&departure_at=2027-06&one_way=true&unique=true&direct=false&market=ru&currency=rub&sorting=route&limit=1000&page=1"
           ],
@@ -51932,14 +51932,14 @@
           ]
         },
         {
-          "origin": "Москва",
+          "origin": "Минск",
           "destination": "Смоленск",
           "mode": "rail",
-          "price": 3891.04,
+          "price": 5317.11,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2000170"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2100000&term2=2000170"
           ],
           "months": [
             "2027-02",
@@ -51952,10 +51952,10 @@
       ],
       "cities": [
         "Калининград",
-        "Москва",
+        "Минск",
         "Смоленск"
       ],
-      "known_transfers": 2,
+      "known_transfers": 1,
       "transfer_limit_verified": true,
       "max_transfers": 2,
       "ticket_sum_only": true,
@@ -104215,17 +104215,17 @@
       "destination": "Чита",
       "direct_complete": false,
       "status": "ok",
-      "price": 20750.93,
+      "price": 20546.73,
       "legs": [
         {
           "origin": "Пятигорск",
-          "destination": "Новосибирск",
+          "destination": "Иркутск",
           "mode": "rail",
-          "price": 13796.6,
+          "price": 17113.58,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064060&term2=2044000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064060&term2=2054000"
           ],
           "months": [
             "2027-02",
@@ -104236,14 +104236,14 @@
           ]
         },
         {
-          "origin": "Новосибирск",
+          "origin": "Иркутск",
           "destination": "Чита",
           "mode": "rail",
-          "price": 6954.33,
+          "price": 3433.15,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2050000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2054000&term2=2050000"
           ],
           "months": [
             "2027-02",
@@ -104256,7 +104256,7 @@
       ],
       "cities": [
         "Пятигорск",
-        "Новосибирск",
+        "Иркутск",
         "Чита"
       ],
       "known_transfers": 1,

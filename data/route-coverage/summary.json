@@ -1,6 +1,6 @@
 {
   "air_updated_at": "2026-11-11T15:39:01.496824+00:00",
-  "surface_updated_at": "2026-11-14T02:54:03.433199+00:00",
+  "surface_updated_at": "2026-12-07T11:09:19.139112+00:00",
   "before": {
     "origin_count": 50,
     "directed_pairs": 2950,
@@ -452,14 +452,14 @@
     "matrix_statuses": {
       "ambiguous_endpoint": 102,
       "endpoint_unresolved": 30600,
-      "no_direct_service": 13804,
+      "no_direct_service": 13872,
       "no_fare": 13896,
-      "no_priced_services": 58072,
+      "no_priced_services": 58140,
       "not_checked": 44375,
       "priced": 7829,
-      "reference_only": 34068,
+      "reference_only": 34306,
       "source_error": 170,
-      "source_page_missing": 78778,
+      "source_page_missing": 78404,
       "source_unsupported": 3600,
       "unresolved_station": 15606
     },
@@ -467,11 +467,11 @@
     "surface_completed_checks": 5900,
     "surface_statuses": {
       "ambiguous_endpoint": 3,
-      "no_direct_service": 406,
-      "no_priced_services": 1708,
-      "ok": 1002,
+      "no_direct_service": 408,
+      "no_priced_services": 1710,
+      "ok": 1009,
       "source_error": 5,
-      "source_page_missing": 2317,
+      "source_page_missing": 2306,
       "unresolved_station": 459
     },
     "air_origin_month_statuses": {
@@ -486,7 +486,7 @@
     "scoped_priced_air_pairs": 1149,
     "scoped_surface_pairs": {
       "rail": 846,
-      "bus": 156
+      "bus": 163
     },
     "spring_2027_complete": 333,
     "autumn_2026_complete": 38,
@@ -571,7 +571,7 @@
         "priced_destinations": {
           "air": 0,
           "rail": 27,
-          "bus": 6
+          "bus": 7
         }
       },
       {
@@ -603,7 +603,7 @@
         "priced_destinations": {
           "air": 39,
           "rail": 32,
-          "bus": 1
+          "bus": 2
         }
       },
       {
@@ -611,7 +611,7 @@
         "priced_destinations": {
           "air": 38,
           "rail": 10,
-          "bus": 0
+          "bus": 1
         }
       },
       {
@@ -667,7 +667,7 @@
         "priced_destinations": {
           "air": 35,
           "rail": 18,
-          "bus": 0
+          "bus": 2
         }
       },
       {
@@ -675,7 +675,7 @@
         "priced_destinations": {
           "air": 0,
           "rail": 13,
-          "bus": 0
+          "bus": 1
         }
       },
       {
@@ -803,7 +803,7 @@
         "priced_destinations": {
           "air": 0,
           "rail": 14,
-          "bus": 5
+          "bus": 6
         }
       },
       {

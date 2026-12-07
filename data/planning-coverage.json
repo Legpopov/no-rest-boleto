@@ -1,8 +1,8 @@
 {
-  "retrieved_at": "2026-12-07T10:47:56.843292+00:00",
+  "retrieved_at": "2026-12-07T11:09:19.139112+00:00",
   "origin_count": 50,
   "catalog_city_count": 1644,
-  "transport_records": 89195,
+  "transport_records": 90935,
   "current_air_pairs": 13868,
   "air_spring_months_complete": 1826,
   "air_autumn_months_complete": 743,
@@ -11,8 +11,8 @@
       "city": "Барнаул",
       "priced_destinations": {
         "air": 303,
-        "rail": 11,
-        "bus": 1
+        "rail": 13,
+        "bus": 2
       }
     },
     {
@@ -60,14 +60,14 @@
       "priced_destinations": {
         "air": 0,
         "rail": 27,
-        "bus": 6
+        "bus": 7
       }
     },
     {
       "city": "Чита",
       "priced_destinations": {
         "air": 249,
-        "rail": 11,
+        "rail": 12,
         "bus": 0
       }
     },
@@ -76,7 +76,7 @@
       "priced_destinations": {
         "air": 161,
         "rail": 10,
-        "bus": 0
+        "bus": 1
       }
     },
     {
@@ -107,16 +107,16 @@
       "city": "Киров",
       "priced_destinations": {
         "air": 205,
-        "rail": 25,
-        "bus": 1
+        "rail": 26,
+        "bus": 2
       }
     },
     {
       "city": "Курган",
       "priced_destinations": {
         "air": 130,
-        "rail": 18,
-        "bus": 0
+        "rail": 19,
+        "bus": 2
       }
     },
     {
@@ -132,7 +132,7 @@
       "priced_destinations": {
         "air": 0,
         "rail": 13,
-        "bus": 0
+        "bus": 1
       }
     },
     {
@@ -179,15 +179,15 @@
       "city": "Новосибирск",
       "priced_destinations": {
         "air": 732,
-        "rail": 30,
-        "bus": 1
+        "rail": 33,
+        "bus": 2
       }
     },
     {
       "city": "Омск",
       "priced_destinations": {
         "air": 406,
-        "rail": 29,
+        "rail": 32,
         "bus": 0
       }
     },
@@ -252,7 +252,7 @@
       "priced_destinations": {
         "air": 957,
         "rail": 38,
-        "bus": 5
+        "bus": 6
       }
     },
     {
@@ -267,8 +267,8 @@
       "city": "Екатеринбург",
       "priced_destinations": {
         "air": 683,
-        "rail": 32,
-        "bus": 1
+        "rail": 33,
+        "bus": 3
       }
     },
     {
@@ -276,7 +276,7 @@
       "priced_destinations": {
         "air": 0,
         "rail": 14,
-        "bus": 5
+        "bus": 6
       }
     },
     {
@@ -284,7 +284,7 @@
       "priced_destinations": {
         "air": 0,
         "rail": 30,
-        "bus": 2
+        "bus": 6
       }
     },
     {
@@ -348,7 +348,7 @@
       "priced_destinations": {
         "air": 448,
         "rail": 30,
-        "bus": 5
+        "bus": 6
       }
     },
     {
