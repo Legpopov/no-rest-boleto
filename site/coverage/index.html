@@ -3,50 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Карта покрытия поездок — no-rest-boleto</title>
+  <title>Граф транспортных связей — no-rest-boleto</title>
   <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="map.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
-  <script type="module" src="map.mjs"></script>
+  <link rel="stylesheet" href="network.css">
+  <script type="module" src="network.mjs"></script>
 </head>
 <body>
-<main class="wrap coverage-page" id="world-trip-coverage">
-  <a href="../">Цены на поездки</a>
-  <div class="world-head">
-    <h1>Мировая карта транспортного покрытия</h1>
-    <p class="world-meta" data-meta>Загрузка снимка…</p>
-  </div>
-  <div class="viz-controls world-controls">
-    <label class="form-label">Откуда <select class="form-select" data-field="from"><option value="">Все города</option></select></label>
-    <label class="form-label">Куда <select class="form-select" data-field="to"><option value="">Все города</option></select></label>
-    <label class="form-label">Транспорт
-      <select class="form-select" data-field="mode">
-        <option value="">Все виды</option><option value="rail">Поезд</option><option value="air">Авиа</option><option value="bus">Автобус</option>
+<main class="wrap network-page">
+  <nav class="network-nav">
+    <a href="../">Цены на поездки</a>
+    <a href="world.html">Карта мира</a>
+  </nav>
+  <h1>Граф транспортных связей</h1>
+  <p class="network-meta" data-meta>Загрузка снимка…</p>
+  <div class="network-controls">
+    <label>Откуда <select data-field="origin"></select></label>
+    <label>Куда <select data-field="destination"></select></label>
+    <label>Транспорт
+      <select data-field="mode">
+        <option value="">Все виды</option><option value="rail">Поезд</option>
+        <option value="air">Авиа</option><option value="bus">Автобус</option>
       </select>
     </label>
+    <button type="button" class="btn" data-swap>Поменять местами</button>
   </div>
-  <div class="world-info" aria-live="polite"></div>
-  <div class="viz-row world-key text-small" aria-label="Условные обозначения">
-    <span><svg aria-hidden="true"><line class="world-link" data-mode="rail" x1="1" x2="21" y1="6" y2="6" stroke-width="2"/></svg>Поезд</span>
-    <span><svg aria-hidden="true"><line class="world-link" data-mode="air" x1="1" x2="21" y1="6" y2="6" stroke-width="2"/></svg>Авиа</span>
-    <span><svg aria-hidden="true"><line class="world-link" data-mode="bus" x1="1" x2="21" y1="6" y2="6" stroke-width="2"/></svg>Автобус</span>
-    <span><svg aria-hidden="true"><circle class="world-node world-origin" cx="11" cy="6" r="3"/></svg>Есть отправления</span>
-    <span><svg aria-hidden="true"><circle class="world-node" cx="11" cy="6" r="3"/></svg>Нет исходящего тарифа</span>
+  <div class="network-legend" aria-label="Виды транспорта">
+    <span><svg aria-hidden="true"><line data-mode="rail" x1="0" x2="23" y1="6" y2="6"/></svg>Поезд</span>
+    <span><svg aria-hidden="true"><line data-mode="air" x1="0" x2="23" y1="6" y2="6"/></svg>Авиа</span>
+    <span><svg aria-hidden="true"><line data-mode="bus" x1="0" x2="23" y1="6" y2="6"/></svg>Автобус</span>
   </div>
-  <svg class="world-map" viewBox="0 0 1000 515" role="img" aria-label="Карта мира с городами и ценовыми связями">
-    <g data-layer="viewport">
-      <path class="world-sea"></path><path class="world-grid" vector-effect="non-scaling-stroke"></path>
-      <g data-layer="land"></g><g data-layer="links"></g><g data-layer="route"></g><g data-layer="cities"></g>
-    </g>
-  </svg>
-  <div class="viz-row world-tools" aria-label="Масштаб карты">
-    <button class="btn btn-ghost" type="button" data-action="plus" aria-label="Приблизить">+</button>
-    <button class="btn btn-ghost" type="button" data-action="minus" aria-label="Отдалить">−</button>
-    <button class="btn btn-ghost" type="button" data-action="reset">Весь мир</button>
-  </div>
-  <p class="world-caption">Дуги соединяют города с тарифом на весь семестр. Промежуточные города без координат видны в описании пути. Контуры стран <a href="https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/">Natural Earth</a>. Координаты из <a href="https://support.travelpayouts.com/hc/ru/articles/360018907280">Travelpayouts</a> и справочника проекта.</p>
-  <p class="world-caption">Цены относятся к бюджету на семестр. Местные переезды, ночёвки при пересадках и стыковки по расписанию не проверяются.</p>
+  <div class="network-result" aria-live="polite"></div>
+  <p class="network-direct"></p>
+  <svg class="network-graph" role="group" aria-label="Маршрут и ответвления"></svg>
+  <p class="network-foot"></p>
 </main>
 </body>
 </html>
