@@ -1,4 +1,4 @@
-"""Offline semester routing: transport preference, known transfers, ticket cost.
+"""Offline semester routing with a preference for a single priced ticket.
 
 Routes are budget scenarios, not timetable itineraries. Unknown internal airline
 connections are allowed only with an explicit unverified-limit warning. Never add
@@ -32,13 +32,13 @@ def best_route(edges, origin, destination, preferences, max_transfers=2):
             raise ValueError('Invalid internal transfer count')
         outgoing[edge['origin']].append(edge)
     best=None
-    def search(city, legs, visited, known, unknown, used_modes, total):
+    def search(city, legs, visited, known, unknown, used_modes, total, *, single_ticket_only=False):
         nonlocal best
         for edge in outgoing.get(city,()):
             target=edge['destination']
             if target in visited:
                 continue
-            if target != destination and target not in outgoing:
+            if target != destination and (single_ticket_only or target not in outgoing):
                 continue
             # Joining separately priced tickets is itself one connection.
             count=known+(len(legs)>0)+(edge.get('transfers') or 0)
@@ -60,7 +60,9 @@ def best_route(edges, origin, destination, preferences, max_transfers=2):
                     best=(score,path,uncertain)
             elif len(path) <= max_transfers:
                 search(target,path,visited|{target},count,uncertain,used,price)
-    search(origin,[],{origin},0,False,set(),0)
+    search(origin,[],{origin},0,False,set(),0,single_ticket_only=True)
+    if best is None:
+        search(origin,[],{origin},0,False,set(),0)
     if best is None:
         return dict(status='insufficient_data',price=None,legs=[],reason='No complete priced path within the known-transfer limit')
     score,legs,unknown=best
@@ -74,7 +76,7 @@ def best_route(edges, origin, destination, preferences, max_transfers=2):
                 cities=[origin]+[e['destination'] for e in legs],
                 known_transfers=score[1],transfer_limit_verified=not unknown,
                 max_transfers=max_transfers,ticket_sum_only=bool(warnings),warnings=warnings,
-                ranking='avoid_less_preferred_modes_then_known_transfer_lower_bound_then_ticket_sum')
+                ranking='single_ticket_then_avoid_less_preferred_modes_then_known_transfer_lower_bound_then_ticket_sum')
 
 
 def rail_allowed(row, classes):

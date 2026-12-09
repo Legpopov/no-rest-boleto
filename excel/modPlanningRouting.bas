@@ -126,7 +126,10 @@ Public Function RoutingFind(ByVal edges As Collection, ByVal origin As String, B
     Set best = CreateObject("Scripting.Dictionary")
     best.Add "status", "insufficient_data": best.Add "price", Null
     Set visited = CreateObject("Scripting.Dictionary"): visited.Add origin, True
-    RoutingVisit graph, origin, destination, ranks, limit, path, visited, 0, False, -1, 0, best
+    RoutingVisit graph, origin, destination, ranks, limit, path, visited, 0, False, -1, 0, best, True
+    If best("status") <> "ok" Then
+        RoutingVisit graph, origin, destination, ranks, limit, path, visited, 0, False, -1, 0, best
+    End If
     Set RoutingFind = best
 End Function
 
@@ -149,12 +152,14 @@ End Function
 
 Private Sub RoutingVisit(ByVal graph As Object, ByVal city As String, ByVal destination As String, _
     ByVal ranks As Object, ByVal limit As Long, ByVal path As Collection, ByVal visited As Object, _
-    ByVal known As Long, ByVal unknown As Boolean, ByVal worst As Long, ByVal amount As Double, ByVal best As Object)
+    ByVal known As Long, ByVal unknown As Boolean, ByVal worst As Long, ByVal amount As Double, ByVal best As Object, _
+    Optional ByVal singleTicketOnly As Boolean = False)
     Dim edge As Object, target As String, count As Long, rank As Long, price As Double
     Dim uncertain As Boolean, better As Boolean, copied As Collection, item As Object, signature As String, penalty As String
     If Not graph.Exists(city) Then Exit Sub
     For Each edge In graph(city)
         target = CStr(edge("destination"))
+        If singleTicketOnly And target <> destination Then GoTo NextRoutingEdge
         If Not visited.Exists(target) Then
             count = known + CLng(edge("transfers"))
             If path.Count > 0 Then count = count + 1

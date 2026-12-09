@@ -5,6 +5,33 @@ from collector.planning_update import merge_surface
 
 
 class ConnectingSurfaceTests(unittest.TestCase):
+    def test_source_error_keeps_last_good_regular_fare(self):
+        key=dict(origin='A',destination='B',mode='bus')
+        good=dict(**key,status='ok',checked_at='2026-12-08T00:00:00Z',
+                  statistic='mean_listed_reference_fares',items=[dict(price=1000)],
+                  source='https://example.org/fares',basis='one_way',currency='RUB',
+                  receipts=[dict(status=200)])
+        failed=dict(**key,status='source_error',checked_at='2026-12-09T00:00:00Z',items=[])
+        older_failure={**failed,'checked_at':'2026-12-08T12:00:00Z'}
+        no_service={**failed,'status':'no_direct_service'}
+
+        def snapshot(row):
+            return dict(complete=True,requested_routes=[['A','B','bus']],routes=[row],
+                        started_at=row['checked_at'],updated_at=row['checked_at'])
+
+        scenario=dict(annual_rate=0.04,source='test scenario')
+        for sequence in ([good,failed,older_failure],[failed,good]):
+            with self.subTest(sequence=sequence):
+                row=merge_surface([snapshot(r) for r in sequence],scenario)['routes'][0]
+                self.assertEqual(row,{**good,'previous_source_check':failed})
+        stale_failure={**failed,'checked_at':'2026-12-07T00:00:00Z'}
+        for sequence in ([good,stale_failure],[stale_failure,good]):
+            with self.subTest(sequence=sequence):
+                row=merge_surface([snapshot(r) for r in sequence],scenario)['routes'][0]
+                self.assertEqual(row,good)
+        row=merge_surface([snapshot(good),snapshot(no_service)],scenario)['routes'][0]
+        self.assertEqual(row,no_service)
+
     def test_published_tariff_survives_failed_directory_check_with_evidence(self):
         key=dict(origin='A',destination='B',mode='bus')
         good=dict(**key,status='ok',checked_at='2026-11-13T00:00:00Z',

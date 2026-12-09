@@ -1,6 +1,6 @@
 {
   "air_updated_at": "2026-11-11T15:39:01.496824+00:00",
-  "surface_updated_at": "2026-12-07T11:09:19.139112+00:00",
+  "surface_updated_at": "2026-12-09T10:32:51.868022+00:00",
   "before": {
     "origin_count": 50,
     "directed_pairs": 2950,
@@ -452,12 +452,12 @@
     "matrix_statuses": {
       "ambiguous_endpoint": 102,
       "endpoint_unresolved": 30600,
-      "no_direct_service": 13872,
+      "no_direct_service": 13906,
       "no_fare": 13896,
-      "no_priced_services": 58140,
+      "no_priced_services": 58072,
       "not_checked": 44375,
       "priced": 7829,
-      "reference_only": 34306,
+      "reference_only": 34340,
       "source_error": 170,
       "source_page_missing": 78404,
       "source_unsupported": 3600,
@@ -467,9 +467,9 @@
     "surface_completed_checks": 5900,
     "surface_statuses": {
       "ambiguous_endpoint": 3,
-      "no_direct_service": 408,
-      "no_priced_services": 1710,
-      "ok": 1009,
+      "no_direct_service": 409,
+      "no_priced_services": 1708,
+      "ok": 1010,
       "source_error": 5,
       "source_page_missing": 2306,
       "unresolved_station": 459
@@ -486,7 +486,7 @@
     "scoped_priced_air_pairs": 1149,
     "scoped_surface_pairs": {
       "rail": 846,
-      "bus": 163
+      "bus": 164
     },
     "spring_2027_complete": 333,
     "autumn_2026_complete": 38,
@@ -619,7 +619,7 @@
         "priced_destinations": {
           "air": 39,
           "rail": 27,
-          "bus": 6
+          "bus": 7
         }
       },
       {
