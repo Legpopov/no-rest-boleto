@@ -2,7 +2,7 @@
   "schema_version": 2,
   "complete": true,
   "started_at": "2026-11-10T23:07:10.636824+00:00",
-  "updated_at": "2026-12-07T11:09:19.139112+00:00",
+  "updated_at": "2026-12-09T10:32:51.868022+00:00",
   "scope": [
     "Алматы",
     "Астана",
@@ -11,6 +11,8 @@
     "Балаково",
     "Барнаул",
     "Батуми",
+    "Благовещенск",
+    "Братск",
     "Брянск",
     "Великий Новгород",
     "Владивосток",
@@ -28,6 +30,7 @@
     "Екатеринбург",
     "Ереван",
     "Иваново",
+    "Ижевск",
     "Иркутск",
     "Казань",
     "Калининград",
@@ -74,6 +77,7 @@
     "Тюмень",
     "Улан-Удэ",
     "Ульяновск",
+    "Усть-Кут",
     "Уфа",
     "Ухта",
     "Хабаровск",
@@ -1911,6 +1915,31 @@
       "bus"
     ],
     [
+      "Благовещенск",
+      "Владивосток",
+      "rail"
+    ],
+    [
+      "Благовещенск",
+      "Иркутск",
+      "rail"
+    ],
+    [
+      "Благовещенск",
+      "Хабаровск",
+      "rail"
+    ],
+    [
+      "Благовещенск",
+      "Чита",
+      "rail"
+    ],
+    [
+      "Братск",
+      "Усть-Кут",
+      "rail"
+    ],
+    [
       "Брянск",
       "Алматы",
       "bus"
@@ -3143,6 +3172,11 @@
     [
       "Владивосток",
       "Барнаул",
+      "rail"
+    ],
+    [
+      "Владивосток",
+      "Благовещенск",
       "rail"
     ],
     [
@@ -8062,6 +8096,11 @@
     ],
     [
       "Екатеринбург",
+      "Ижевск",
+      "rail"
+    ],
+    [
+      "Екатеринбург",
       "Иркутск",
       "bus"
     ],
@@ -9081,6 +9120,41 @@
       "rail"
     ],
     [
+      "Ижевск",
+      "Екатеринбург",
+      "rail"
+    ],
+    [
+      "Ижевск",
+      "Казань",
+      "rail"
+    ],
+    [
+      "Ижевск",
+      "Киров",
+      "rail"
+    ],
+    [
+      "Ижевск",
+      "Москва",
+      "rail"
+    ],
+    [
+      "Ижевск",
+      "Пермь",
+      "rail"
+    ],
+    [
+      "Иркутск",
+      "Благовещенск",
+      "rail"
+    ],
+    [
+      "Иркутск",
+      "Усть-Кут",
+      "rail"
+    ],
+    [
       "Иркутск",
       "Чита",
       "rail"
@@ -9273,6 +9347,11 @@
     [
       "Казань",
       "Иваново",
+      "rail"
+    ],
+    [
+      "Казань",
+      "Ижевск",
       "rail"
     ],
     [
@@ -11043,6 +11122,11 @@
     [
       "Киров",
       "Иваново",
+      "rail"
+    ],
+    [
+      "Киров",
+      "Ижевск",
       "rail"
     ],
     [
@@ -12643,6 +12727,11 @@
     [
       "Красноярск",
       "Новосибирск",
+      "rail"
+    ],
+    [
+      "Красноярск",
+      "Усть-Кут",
       "rail"
     ],
     [
@@ -14188,6 +14277,11 @@
     [
       "Москва",
       "Иваново",
+      "rail"
+    ],
+    [
+      "Москва",
+      "Ижевск",
       "rail"
     ],
     [
@@ -18373,6 +18467,11 @@
     [
       "Пермь",
       "Иваново",
+      "rail"
+    ],
+    [
+      "Пермь",
+      "Ижевск",
       "rail"
     ],
     [
@@ -27256,6 +27355,26 @@
       "rail"
     ],
     [
+      "Усть-Кут",
+      "Братск",
+      "rail"
+    ],
+    [
+      "Усть-Кут",
+      "Иркутск",
+      "rail"
+    ],
+    [
+      "Усть-Кут",
+      "Красноярск",
+      "rail"
+    ],
+    [
+      "Усть-Кут",
+      "Чита",
+      "rail"
+    ],
+    [
       "Уфа",
       "Оренбург",
       "bus"
@@ -27338,6 +27457,11 @@
     [
       "Хабаровск",
       "Барнаул",
+      "rail"
+    ],
+    [
+      "Хабаровск",
+      "Благовещенск",
       "rail"
     ],
     [
@@ -29132,6 +29256,11 @@
     ],
     [
       "Чита",
+      "Благовещенск",
+      "rail"
+    ],
+    [
+      "Чита",
       "Брянск",
       "bus"
     ],
@@ -29623,6 +29752,11 @@
     [
       "Чита",
       "Ульяновск",
+      "rail"
+    ],
+    [
+      "Чита",
+      "Усть-Кут",
       "rail"
     ],
     [
@@ -43660,6 +43794,286 @@
       ]
     },
     {
+      "origin": "Благовещенск",
+      "destination": "Владивосток",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:30.058649+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2050300&term2=2034130",
+      "items": [
+        {
+          "train": "027Ь",
+          "name": "",
+          "firm": false,
+          "hours": 27.0,
+          "departure": "01:00:00",
+          "classes": {
+            "plazcard": 3386,
+            "coupe": 3718
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2050300&term2=2034130",
+          "retrieved_at": "2026-12-09T10:32:36.213283+00:00",
+          "status": 200,
+          "sha256": "9653fbfa64efb03cb85f5b6939d88d36bfdd1f43ca2b1a8b5dc2dd3a0fba3667",
+          "bytes": 424,
+          "server_date": "Wed, 09 Dec 2026 10:32:28 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Благовещенск",
+      "destination": "Иркутск",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:30.059647+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2050300&term2=2054000",
+      "items": [
+        {
+          "train": "035Ь",
+          "name": "",
+          "firm": false,
+          "hours": 56.6,
+          "departure": "13:13:00",
+          "classes": {
+            "plazcard": 7201,
+            "coupe": 9985
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2050300&term2=2054000",
+          "retrieved_at": "2026-12-09T10:32:36.208322+00:00",
+          "status": 200,
+          "sha256": "6a9649dcbda72e9ad7050de4e76c461a95bcdd7c1c3f06bc8383f561c4176023",
+          "bytes": 425,
+          "server_date": "Wed, 09 Dec 2026 10:32:28 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Благовещенск",
+      "destination": "Хабаровск",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:30.060674+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2050300&term2=2034000",
+      "items": [
+        {
+          "train": "027Ь",
+          "name": "",
+          "firm": false,
+          "hours": 13.7,
+          "departure": "01:00:00",
+          "classes": {
+            "plazcard": 2029,
+            "coupe": 2458
+          }
+        },
+        {
+          "train": "035Ь",
+          "name": "Скорый",
+          "firm": false,
+          "hours": 14.3,
+          "departure": "13:13:00",
+          "classes": {
+            "plazcard": 2921,
+            "coupe": 2780
+          }
+        },
+        {
+          "train": "395Ь",
+          "name": "",
+          "firm": false,
+          "hours": 15.2,
+          "departure": "08:40:00",
+          "classes": {
+            "plazcard": 2489,
+            "coupe": 3408
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2050300&term2=2034000",
+          "retrieved_at": "2026-12-09T10:32:36.169288+00:00",
+          "status": 200,
+          "sha256": "e896ee656feb6bace30436e1f9db26925889e903b570761346649e164a7c7fb6",
+          "bytes": 1140,
+          "server_date": "Wed, 09 Dec 2026 10:32:28 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Благовещенск",
+      "destination": "Чита",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:30.061645+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2050300&term2=2050000",
+      "items": [
+        {
+          "train": "375Ь",
+          "name": "",
+          "firm": false,
+          "hours": 38.0,
+          "departure": "11:00:00",
+          "classes": {
+            "common": 2779,
+            "plazcard": 4921,
+            "coupe": 6030
+          }
+        },
+        {
+          "train": "035Ь",
+          "name": "",
+          "firm": false,
+          "hours": 37.3,
+          "departure": "13:13:00",
+          "classes": {
+            "plazcard": 5294,
+            "coupe": 6794
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2050300&term2=2050000",
+          "retrieved_at": "2026-12-09T10:32:36.196381+00:00",
+          "status": 200,
+          "sha256": "5a413e00313d85cc3a0fa32bc8a8288499481feeb46f5669bbd77e3c0167dd21",
+          "bytes": 810,
+          "server_date": "Wed, 09 Dec 2026 10:32:28 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Братск",
+      "destination": "Усть-Кут",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:36.169794+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2054775&term2=2054290",
+      "items": [
+        {
+          "train": "092И",
+          "name": "",
+          "firm": true,
+          "hours": 6.9,
+          "departure": "18:07:00",
+          "classes": {
+            "plazcard": 2156,
+            "coupe": 3556
+          }
+        },
+        {
+          "train": "098*С",
+          "name": "",
+          "firm": false,
+          "hours": 6.5,
+          "departure": "03:03:00",
+          "classes": {
+            "plazcard": 1269,
+            "coupe": 2646
+          }
+        },
+        {
+          "train": "236*С",
+          "name": "",
+          "firm": false,
+          "hours": 6.6,
+          "departure": "08:15:00",
+          "classes": {
+            "plazcard": 2231,
+            "coupe": 3648
+          }
+        },
+        {
+          "train": "112Н",
+          "name": "",
+          "firm": false,
+          "hours": 6.5,
+          "departure": "03:03:00",
+          "classes": {
+            "plazcard": 1269,
+            "coupe": 2805
+          }
+        },
+        {
+          "train": "348Н",
+          "name": "",
+          "firm": false,
+          "hours": 7.1,
+          "departure": "16:22:00",
+          "classes": {
+            "plazcard": 1189,
+            "coupe": 2414
+          }
+        },
+        {
+          "train": "376Ы",
+          "name": "",
+          "firm": false,
+          "hours": 6.7,
+          "departure": "18:19:00",
+          "classes": {
+            "plazcard": 1672,
+            "coupe": 2489
+          }
+        },
+        {
+          "train": "382*И",
+          "name": "",
+          "firm": false,
+          "hours": 7.1,
+          "departure": "16:22:00",
+          "classes": {
+            "plazcard": 1189,
+            "coupe": 2489
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2054775&term2=2054290",
+          "retrieved_at": "2026-12-09T10:32:38.718192+00:00",
+          "status": 200,
+          "sha256": "6b441ccd2fc0afa3a10ffe8e9adb0c3b53d0746ad4aecf4791bf1a1420dc77ae",
+          "bytes": 2538,
+          "server_date": "Wed, 09 Dec 2026 10:32:31 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
       "origin": "Брянск",
       "destination": "Алматы",
       "mode": "bus",
@@ -52891,6 +53305,42 @@
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "bytes": 2,
           "server_date": "Wed, 11 Nov 2026 15:24:51 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Владивосток",
+      "destination": "Благовещенск",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:36.196977+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2034130&term2=2050300",
+      "items": [
+        {
+          "train": "027Э",
+          "name": "",
+          "firm": false,
+          "hours": 27.8,
+          "departure": "10:50:00",
+          "classes": {
+            "plazcard": 2926,
+            "coupe": 957
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2034130&term2=2050300",
+          "retrieved_at": "2026-12-09T10:32:38.916932+00:00",
+          "status": 200,
+          "sha256": "3682570287c1957f94f98ef5b80244c84b714c52994263c6840e43f5403bfc69",
+          "bytes": 422,
+          "server_date": "Wed, 09 Dec 2026 10:32:31 GMT",
           "last_modified": null
         }
       ]
@@ -95675,6 +96125,53 @@
     },
     {
       "origin": "Екатеринбург",
+      "destination": "Ижевск",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:36.208322+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2060150",
+      "items": [
+        {
+          "train": "225Е",
+          "name": "",
+          "firm": false,
+          "hours": 11.2,
+          "departure": "16:21:00",
+          "classes": {
+            "plazcard": 1581,
+            "coupe": 3050
+          }
+        },
+        {
+          "train": "377Г",
+          "name": "",
+          "firm": false,
+          "hours": 10.8,
+          "departure": "21:01:00",
+          "classes": {
+            "plazcard": 1473,
+            "coupe": 3105
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2060150",
+          "retrieved_at": "2026-12-09T10:32:38.549297+00:00",
+          "status": 200,
+          "sha256": "ea23abd8fbe130315030309e0a6e216479d41d337067d77b91d63845dde2d888",
+          "bytes": 777,
+          "server_date": "Wed, 09 Dec 2026 10:32:30 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Екатеринбург",
       "destination": "Иркутск",
       "mode": "bus",
       "currency": "RUB",
@@ -105414,6 +105911,429 @@
       ]
     },
     {
+      "origin": "Ижевск",
+      "destination": "Екатеринбург",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:36.213283+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060150&term2=2030000",
+      "items": [
+        {
+          "train": "225Ж",
+          "name": "",
+          "firm": false,
+          "hours": 10.8,
+          "departure": "21:55:00",
+          "classes": {
+            "plazcard": 1581,
+            "coupe": 3097
+          }
+        },
+        {
+          "train": "397Г",
+          "name": "",
+          "firm": false,
+          "hours": 11.8,
+          "departure": "02:20:00",
+          "classes": {
+            "plazcard": 1473,
+            "coupe": 3236
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060150&term2=2030000",
+          "retrieved_at": "2026-12-09T10:32:38.958112+00:00",
+          "status": 200,
+          "sha256": "4d03fa7ae969347ca4f729c43ac1f46511b0bde476054f772df4af8eb803d6ad",
+          "bytes": 777,
+          "server_date": "Wed, 09 Dec 2026 10:32:31 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Ижевск",
+      "destination": "Казань",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:38.549297+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060150&term2=2060615",
+      "items": [
+        {
+          "train": "025Г",
+          "name": "Италмас (двухэтажный)",
+          "firm": true,
+          "hours": 5.0,
+          "departure": "17:04:00",
+          "classes": {
+            "sedentary": 1541,
+            "coupe": 1385,
+            "lux": 9673
+          }
+        },
+        {
+          "train": "367*Г",
+          "name": "",
+          "firm": false,
+          "hours": 6.7,
+          "departure": "04:17:00",
+          "classes": {
+            "plazcard": 1129,
+            "coupe": 2344,
+            "lux": 5628
+          }
+        },
+        {
+          "train": "325Е",
+          "name": "",
+          "firm": false,
+          "hours": 6.2,
+          "departure": "04:37:00",
+          "classes": {
+            "plazcard": 1129,
+            "coupe": 2436,
+            "lux": 9762
+          }
+        },
+        {
+          "train": "255Г",
+          "name": "",
+          "firm": false,
+          "hours": 5.1,
+          "departure": "14:42:00",
+          "classes": {
+            "plazcard": 1351,
+            "coupe": 2049
+          }
+        },
+        {
+          "train": "051Э",
+          "name": "",
+          "firm": true,
+          "hours": 5.3,
+          "departure": "16:40:00",
+          "classes": {
+            "plazcard": 2073,
+            "coupe": 2548
+          }
+        },
+        {
+          "train": "365Е",
+          "name": "",
+          "firm": false,
+          "hours": 6.3,
+          "departure": "04:37:00",
+          "classes": {
+            "plazcard": 1129,
+            "coupe": 2350
+          }
+        },
+        {
+          "train": "231Э",
+          "name": "",
+          "firm": false,
+          "hours": 5.2,
+          "departure": "00:08:00",
+          "classes": {
+            "plazcard": 1351,
+            "coupe": 1808
+          }
+        },
+        {
+          "train": "391Г",
+          "name": "",
+          "firm": false,
+          "hours": 5.8,
+          "departure": "16:30:00",
+          "classes": {
+            "plazcard": 1672,
+            "coupe": 2330
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060150&term2=2060615",
+          "retrieved_at": "2026-12-09T10:32:40.664858+00:00",
+          "status": 200,
+          "sha256": "5807d0ebc82d66b2030016c3aedc29037b2c387413c66ee7c0ec7565ba20fb21",
+          "bytes": 3008,
+          "server_date": "Wed, 09 Dec 2026 10:32:33 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Ижевск",
+      "destination": "Киров",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:38.718192+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060150&term2=2060600",
+      "items": [
+        {
+          "train": "132Г",
+          "name": "",
+          "firm": false,
+          "hours": 7.9,
+          "departure": "22:35:00",
+          "classes": {
+            "plazcard": 1924,
+            "coupe": 2756
+          }
+        },
+        {
+          "train": "368*С",
+          "name": "",
+          "firm": false,
+          "hours": 7.7,
+          "departure": "21:21:00",
+          "classes": {
+            "plazcard": 1250,
+            "coupe": 2534,
+            "lux": 8620
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060150&term2=2060600",
+          "retrieved_at": "2026-12-09T10:32:41.465914+00:00",
+          "status": 200,
+          "sha256": "81c279778887f10fd017c041362f2dd796f08c827612ea5ab21277d3efc5123e",
+          "bytes": 802,
+          "server_date": "Wed, 09 Dec 2026 10:32:33 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Ижевск",
+      "destination": "Москва",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:38.916932+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060150&term2=2000000",
+      "items": [
+        {
+          "train": "025Г",
+          "name": "Италмас (двухэтажный)",
+          "firm": true,
+          "hours": 16.4,
+          "departure": "17:04:00",
+          "classes": {
+            "sedentary": 3268,
+            "coupe": 2487,
+            "lux": 19302
+          }
+        },
+        {
+          "train": "132Г",
+          "name": "",
+          "firm": false,
+          "hours": 22.2,
+          "departure": "22:35:00",
+          "classes": {
+            "plazcard": 2946,
+            "coupe": 3165
+          }
+        },
+        {
+          "train": "255Г",
+          "name": "",
+          "firm": false,
+          "hours": 21.3,
+          "departure": "14:42:00",
+          "classes": {
+            "plazcard": 2928,
+            "coupe": 3607
+          }
+        },
+        {
+          "train": "231Э",
+          "name": "",
+          "firm": false,
+          "hours": 21.9,
+          "departure": "00:08:00",
+          "classes": {
+            "plazcard": 3055,
+            "coupe": 3282
+          }
+        },
+        {
+          "train": "391Г",
+          "name": "",
+          "firm": false,
+          "hours": 17.1,
+          "departure": "16:30:00",
+          "classes": {
+            "plazcard": 3642,
+            "coupe": 3282
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060150&term2=2000000",
+          "retrieved_at": "2026-12-09T10:32:41.237529+00:00",
+          "status": 200,
+          "sha256": "0611c5707399db8a5dd08173408eb9ea7ffd32739dc6c58ef83b0a4546ff5562",
+          "bytes": 1898,
+          "server_date": "Wed, 09 Dec 2026 10:32:33 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Ижевск",
+      "destination": "Пермь",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:38.958112+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060150&term2=2030120",
+      "items": [
+        {
+          "train": "326С",
+          "name": "",
+          "firm": false,
+          "hours": 9.0,
+          "departure": "21:45:00",
+          "classes": {
+            "plazcard": 1672,
+            "coupe": 2515,
+            "lux": 10264
+          }
+        },
+        {
+          "train": "354С",
+          "name": "",
+          "firm": false,
+          "hours": 7.5,
+          "departure": "02:54:00",
+          "classes": {
+            "plazcard": 1189,
+            "coupe": 2460
+          }
+        },
+        {
+          "train": "366*С",
+          "name": "",
+          "firm": false,
+          "hours": 9.0,
+          "departure": "21:45:00",
+          "classes": {
+            "plazcard": 1189,
+            "coupe": 2460
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060150&term2=2030120",
+          "retrieved_at": "2026-12-09T10:32:41.436646+00:00",
+          "status": 200,
+          "sha256": "b720603215fe2cb82334b25fcdd0714317d689c6323248a829dfaf66409b6a46",
+          "bytes": 1156,
+          "server_date": "Wed, 09 Dec 2026 10:32:33 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Иркутск",
+      "destination": "Благовещенск",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:40.664858+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2054000&term2=2050300",
+      "items": [
+        {
+          "train": "002Э",
+          "name": "",
+          "firm": false,
+          "hours": 57.3,
+          "departure": "17:04:00",
+          "classes": {
+            "plazcard": 7201,
+            "coupe": 11218
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2054000&term2=2050300",
+          "retrieved_at": "2026-12-09T10:32:43.460095+00:00",
+          "status": 200,
+          "sha256": "6553000da7bd45c961bfba6f81565e3366598857851448d8a27f2d7271f2f37d",
+          "bytes": 426,
+          "server_date": "Wed, 09 Dec 2026 10:32:35 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Иркутск",
+      "destination": "Усть-Кут",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:41.238176+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2054000&term2=2054290",
+      "items": [
+        {
+          "train": "381И",
+          "name": "",
+          "firm": false,
+          "hours": 29.6,
+          "departure": "17:50:00",
+          "classes": {
+            "plazcard": 2457,
+            "coupe": 5143
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2054000&term2=2054290",
+          "retrieved_at": "2026-12-09T10:32:43.612555+00:00",
+          "status": 200,
+          "sha256": "44fd8f84fc841446926d661176ec7807bc6597dadc9215ae67dd26a27c04122f",
+          "bytes": 425,
+          "server_date": "Wed, 09 Dec 2026 10:32:35 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
       "origin": "Иркутск",
       "destination": "Чита",
       "mode": "rail",
@@ -107028,6 +107948,133 @@
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "bytes": 2,
           "server_date": "Wed, 11 Nov 2026 15:33:33 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Казань",
+      "destination": "Ижевск",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:41.436646+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2060150",
+      "items": [
+        {
+          "train": "026Г",
+          "name": "Италмас (двухэтажный)",
+          "firm": true,
+          "hours": 5.2,
+          "departure": "05:31:00",
+          "classes": {
+            "sedentary": 1541,
+            "coupe": 1408,
+            "lux": 9673
+          }
+        },
+        {
+          "train": "368*С",
+          "name": "",
+          "firm": false,
+          "hours": 7.0,
+          "departure": "13:40:00",
+          "classes": {
+            "plazcard": 1129,
+            "coupe": 1733,
+            "lux": 7960
+          }
+        },
+        {
+          "train": "326С",
+          "name": "",
+          "firm": false,
+          "hours": 29.6,
+          "departure": "14:37:00",
+          "classes": {
+            "plazcard": 1129,
+            "coupe": 1261,
+            "lux": 9945
+          }
+        },
+        {
+          "train": "232М",
+          "name": "",
+          "firm": false,
+          "hours": 6.5,
+          "departure": "15:35:00",
+          "classes": {
+            "plazcard": 1340,
+            "coupe": 2790
+          }
+        },
+        {
+          "train": "255В",
+          "name": "",
+          "firm": false,
+          "hours": 6.0,
+          "departure": "08:58:00",
+          "classes": {
+            "plazcard": 2067,
+            "coupe": 3208
+          }
+        },
+        {
+          "train": "294Г",
+          "name": "",
+          "firm": false,
+          "hours": 5.4,
+          "departure": "00:05:00",
+          "classes": {
+            "plazcard": 2503,
+            "coupe": 5436
+          }
+        },
+        {
+          "train": "052*Г",
+          "name": "",
+          "firm": true,
+          "hours": 4.7,
+          "departure": "06:24:00",
+          "classes": {
+            "plazcard": 2073,
+            "coupe": 2548
+          }
+        },
+        {
+          "train": "366*С",
+          "name": "",
+          "firm": false,
+          "hours": 7.0,
+          "departure": "13:40:00",
+          "classes": {
+            "plazcard": 1129,
+            "coupe": 2350
+          }
+        },
+        {
+          "train": "112М",
+          "name": "",
+          "firm": false,
+          "hours": 5.4,
+          "departure": "05:00:00",
+          "classes": {
+            "plazcard": 1672,
+            "coupe": 2330
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2060150",
+          "retrieved_at": "2026-12-09T10:32:43.958294+00:00",
+          "status": 200,
+          "sha256": "20545a05f73e3fcaefe83f2c7c2a2f5e2116f59a034e489618158853c48be816",
+          "bytes": 3368,
+          "server_date": "Wed, 09 Dec 2026 10:32:36 GMT",
           "last_modified": null
         }
       ]
@@ -120820,6 +121867,54 @@
     },
     {
       "origin": "Киров",
+      "destination": "Ижевск",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:41.466424+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060600&term2=2060150",
+      "items": [
+        {
+          "train": "132*Г",
+          "name": "",
+          "firm": false,
+          "hours": 7.8,
+          "departure": "10:53:00",
+          "classes": {
+            "plazcard": 1924,
+            "coupe": 2685
+          }
+        },
+        {
+          "train": "368Г",
+          "name": "",
+          "firm": false,
+          "hours": 8.0,
+          "departure": "18:50:00",
+          "classes": {
+            "plazcard": 1747,
+            "coupe": 2638,
+            "lux": 6441
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060600&term2=2060150",
+          "retrieved_at": "2026-12-09T10:32:44.464354+00:00",
+          "status": 200,
+          "sha256": "86d8ffc78aa86818f277d056f01124f563b1b0566b2d783a5faafa507af00f9f",
+          "bytes": 802,
+          "server_date": "Wed, 09 Dec 2026 10:32:36 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Киров",
       "destination": "Иркутск",
       "mode": "bus",
       "currency": "RUB",
@@ -131459,6 +132554,97 @@
           "sha256": "9cf577b44a0e195032dc88635876066d0c9294aac8e3ec9ffbbaca37b4750c9d",
           "bytes": 4362,
           "server_date": "Mon, 07 Dec 2026 11:09:01 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Красноярск",
+      "destination": "Усть-Кут",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:43.460095+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2038000&term2=2054290",
+      "items": [
+        {
+          "train": "092И",
+          "name": "",
+          "firm": true,
+          "hours": 20.8,
+          "departure": "04:12:00",
+          "classes": {
+            "plazcard": 4435,
+            "coupe": 6063
+          }
+        },
+        {
+          "train": "098*С",
+          "name": "",
+          "firm": false,
+          "hours": 19.9,
+          "departure": "13:42:00",
+          "classes": {
+            "plazcard": 2237,
+            "coupe": 4269
+          }
+        },
+        {
+          "train": "236*С",
+          "name": "",
+          "firm": false,
+          "hours": 22.7,
+          "departure": "16:10:00",
+          "classes": {
+            "plazcard": 3642,
+            "coupe": 4222
+          }
+        },
+        {
+          "train": "112Н",
+          "name": "",
+          "firm": false,
+          "hours": 19.9,
+          "departure": "13:42:00",
+          "classes": {
+            "plazcard": 2337,
+            "coupe": 4719
+          }
+        },
+        {
+          "train": "348Н",
+          "name": "",
+          "firm": false,
+          "hours": 24.7,
+          "departure": "22:47:00",
+          "classes": {
+            "plazcard": 2168,
+            "coupe": 3829
+          }
+        },
+        {
+          "train": "376Ы",
+          "name": "",
+          "firm": false,
+          "hours": 20.8,
+          "departure": "04:12:00",
+          "classes": {
+            "plazcard": 3275,
+            "coupe": 4434
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2038000&term2=2054290",
+          "retrieved_at": "2026-12-09T10:32:45.996291+00:00",
+          "status": 200,
+          "sha256": "456b50d5ccfd88647c625dbac00c950cca835de999b6c05f50672f47de0c2a08",
+          "bytes": 2184,
+          "server_date": "Wed, 09 Dec 2026 10:32:38 GMT",
           "last_modified": null
         }
       ]
@@ -146839,6 +148025,98 @@
           "sha256": "defb1ead318711640ff47c232a19ce2a143406e695bd365b4fae19f675baf2a3",
           "bytes": 2472,
           "server_date": "Wed, 11 Nov 2026 15:41:26 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Москва",
+      "destination": "Ижевск",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:43.612555+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2060150",
+      "items": [
+        {
+          "train": "026Г",
+          "name": "Италмас (двухэтажный)",
+          "firm": true,
+          "hours": 17.0,
+          "departure": "17:44:00",
+          "classes": {
+            "sedentary": 3268,
+            "coupe": 2487,
+            "lux": 19934
+          }
+        },
+        {
+          "train": "131Г",
+          "name": "",
+          "firm": false,
+          "hours": 20.7,
+          "departure": "22:01:00",
+          "classes": {
+            "plazcard": 3979,
+            "coupe": 3165
+          }
+        },
+        {
+          "train": "232М",
+          "name": "",
+          "firm": false,
+          "hours": 20.8,
+          "departure": "01:20:00",
+          "classes": {
+            "plazcard": 3032,
+            "coupe": 5431
+          }
+        },
+        {
+          "train": "255В",
+          "name": "",
+          "firm": false,
+          "hours": 22.4,
+          "departure": "16:35:00",
+          "classes": {
+            "plazcard": 2391,
+            "coupe": 6073
+          }
+        },
+        {
+          "train": "294Г",
+          "name": "",
+          "firm": false,
+          "hours": 27.1,
+          "departure": "02:24:00",
+          "classes": {
+            "plazcard": 5295,
+            "coupe": 7484
+          }
+        },
+        {
+          "train": "112М",
+          "name": "",
+          "firm": false,
+          "hours": 18.2,
+          "departure": "16:15:00",
+          "classes": {
+            "plazcard": 2337,
+            "coupe": 4381
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2060150",
+          "retrieved_at": "2026-12-09T10:32:46.083004+00:00",
+          "status": 200,
+          "sha256": "1efd42ed95dbcb432fd7f03983c01b2bf0ea819a30c414430bab343127f98a63",
+          "bytes": 2253,
+          "server_date": "Wed, 09 Dec 2026 10:32:38 GMT",
           "last_modified": null
         }
       ]
@@ -189086,6 +190364,65 @@
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "bytes": 2,
           "server_date": "Wed, 11 Nov 2026 15:46:54 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Пермь",
+      "destination": "Ижевск",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:43.958294+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030120&term2=2060150",
+      "items": [
+        {
+          "train": "353Е",
+          "name": "",
+          "firm": false,
+          "hours": 7.6,
+          "departure": "18:12:00",
+          "classes": {
+            "plazcard": 1189,
+            "coupe": 2189
+          }
+        },
+        {
+          "train": "325Е",
+          "name": "",
+          "firm": false,
+          "hours": 7.1,
+          "departure": "20:17:00",
+          "classes": {
+            "plazcard": 1672,
+            "coupe": 2515,
+            "lux": 6306
+          }
+        },
+        {
+          "train": "365Е",
+          "name": "",
+          "firm": false,
+          "hours": 7.1,
+          "departure": "20:17:00",
+          "classes": {
+            "plazcard": 1189,
+            "coupe": 2460
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030120&term2=2060150",
+          "retrieved_at": "2026-12-09T10:32:46.728807+00:00",
+          "status": 200,
+          "sha256": "3c3c2f54b6a757c8c58c18c55ef1b606d6ab41747cbd8f869e614c3dc3e58dc7",
+          "bytes": 1154,
+          "server_date": "Wed, 09 Dec 2026 10:32:39 GMT",
           "last_modified": null
         }
       ]
@@ -267566,6 +268903,259 @@
       ]
     },
     {
+      "origin": "Усть-Кут",
+      "destination": "Братск",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:44.464354+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2054290&term2=2054775",
+      "items": [
+        {
+          "train": "091И",
+          "name": "",
+          "firm": true,
+          "hours": 6.8,
+          "departure": "19:56:00",
+          "classes": {
+            "plazcard": 2156,
+            "coupe": 3655
+          }
+        },
+        {
+          "train": "273И",
+          "name": "",
+          "firm": false,
+          "hours": 7.3,
+          "departure": "07:26:00",
+          "classes": {
+            "plazcard": 2329,
+            "coupe": 4751
+          }
+        },
+        {
+          "train": "235Э",
+          "name": "",
+          "firm": false,
+          "hours": 6.7,
+          "departure": "15:10:00",
+          "classes": {
+            "plazcard": 1914,
+            "coupe": 3106
+          }
+        },
+        {
+          "train": "097Э",
+          "name": "",
+          "firm": false,
+          "hours": 6.3,
+          "departure": "16:56:00",
+          "classes": {
+            "plazcard": 1221,
+            "coupe": 3236
+          }
+        },
+        {
+          "train": "375Э",
+          "name": "",
+          "firm": false,
+          "hours": 6.3,
+          "departure": "17:08:00",
+          "classes": {
+            "plazcard": 1189,
+            "coupe": 2489
+          }
+        },
+        {
+          "train": "347Н",
+          "name": "",
+          "firm": false,
+          "hours": 7.1,
+          "departure": "20:50:00",
+          "classes": {
+            "plazcard": 1189,
+            "coupe": 2414
+          }
+        },
+        {
+          "train": "381Ы",
+          "name": "",
+          "firm": false,
+          "hours": 7.1,
+          "departure": "20:50:00",
+          "classes": {
+            "plazcard": 1189,
+            "coupe": 2426
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2054290&term2=2054775",
+          "retrieved_at": "2026-12-09T10:32:46.950111+00:00",
+          "status": 200,
+          "sha256": "8ded3496914e0d704b8eccade260c859b90b058f085d914e653ea0ddff852af2",
+          "bytes": 2533,
+          "server_date": "Wed, 09 Dec 2026 10:32:39 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Усть-Кут",
+      "destination": "Иркутск",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:45.996847+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2054290&term2=2054000",
+      "items": [
+        {
+          "train": "381Ы",
+          "name": "",
+          "firm": false,
+          "hours": 28.3,
+          "departure": "20:50:00",
+          "classes": {
+            "plazcard": 2457,
+            "coupe": 5143
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2054290&term2=2054000",
+          "retrieved_at": "2026-12-09T10:32:48.710320+00:00",
+          "status": 200,
+          "sha256": "d319aecadb8cb97eef738687e35f4faa3edd804bafe08695507372abd3c87471",
+          "bytes": 425,
+          "server_date": "Wed, 09 Dec 2026 10:32:41 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Усть-Кут",
+      "destination": "Красноярск",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:46.083004+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2054290&term2=2038000",
+      "items": [
+        {
+          "train": "091И",
+          "name": "",
+          "firm": true,
+          "hours": 20.0,
+          "departure": "19:56:00",
+          "classes": {
+            "plazcard": 4435,
+            "coupe": 6253
+          }
+        },
+        {
+          "train": "273И",
+          "name": "",
+          "firm": false,
+          "hours": 22.1,
+          "departure": "07:26:00",
+          "classes": {
+            "plazcard": 4241,
+            "coupe": 11021
+          }
+        },
+        {
+          "train": "235Э",
+          "name": "",
+          "firm": false,
+          "hours": 19.7,
+          "departure": "15:10:00",
+          "classes": {
+            "plazcard": 3758,
+            "coupe": 5596
+          }
+        },
+        {
+          "train": "097Э",
+          "name": "",
+          "firm": false,
+          "hours": 19.4,
+          "departure": "16:56:00",
+          "classes": {
+            "plazcard": 2237,
+            "coupe": 5237
+          }
+        },
+        {
+          "train": "375Э",
+          "name": "",
+          "firm": false,
+          "hours": 19.4,
+          "departure": "17:08:00",
+          "classes": {
+            "plazcard": 2168,
+            "coupe": 4278
+          }
+        },
+        {
+          "train": "347Н",
+          "name": "",
+          "firm": false,
+          "hours": 25.1,
+          "departure": "20:50:00",
+          "classes": {
+            "plazcard": 2168,
+            "coupe": 3829
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2054290&term2=2038000",
+          "retrieved_at": "2026-12-09T10:32:48.637550+00:00",
+          "status": 200,
+          "sha256": "09ffb9292314f0255c3e13936cb95ea59fe537fd392689ebc98093e241916f2d",
+          "bytes": 2181,
+          "server_date": "Wed, 09 Dec 2026 10:32:40 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Усть-Кут",
+      "destination": "Чита",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:46.729362+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2054290&term2=2050000",
+      "items": [],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "no_priced_services",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2054290&term2=2050000",
+          "retrieved_at": "2026-12-09T10:32:49.412885+00:00",
+          "status": 200,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "bytes": 2,
+          "server_date": "Wed, 09 Dec 2026 10:32:41 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
       "origin": "Уфа",
       "destination": "Оренбург",
       "mode": "bus",
@@ -268402,6 +269992,53 @@
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "bytes": 2,
           "server_date": "Wed, 11 Nov 2026 15:59:23 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Хабаровск",
+      "destination": "Благовещенск",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:46.950111+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2034000&term2=2050300",
+      "items": [
+        {
+          "train": "035Э",
+          "name": "Скорый",
+          "firm": true,
+          "hours": 15.0,
+          "departure": "11:20:00",
+          "classes": {
+            "plazcard": 2128,
+            "coupe": 2427
+          }
+        },
+        {
+          "train": "027Э",
+          "name": "",
+          "firm": false,
+          "hours": 14.2,
+          "departure": "00:23:00",
+          "classes": {
+            "plazcard": 1727,
+            "coupe": 696
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2034000&term2=2050300",
+          "retrieved_at": "2026-12-09T10:32:49.293496+00:00",
+          "status": 200,
+          "sha256": "f288cfae05d31b302894d50bfd804924778c2bd21ad30dfc21a6f3a0cfb3ab25",
+          "bytes": 783,
+          "server_date": "Wed, 09 Dec 2026 10:32:41 GMT",
           "last_modified": null
         }
       ]
@@ -282822,6 +284459,54 @@
     },
     {
       "origin": "Чита",
+      "destination": "Благовещенск",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:48.637550+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2050000&term2=2050300",
+      "items": [
+        {
+          "train": "376Ь",
+          "name": "",
+          "firm": false,
+          "hours": 38.2,
+          "departure": "11:25:00",
+          "classes": {
+            "common": 2779,
+            "plazcard": 4921,
+            "coupe": 6030
+          }
+        },
+        {
+          "train": "002Э",
+          "name": "",
+          "firm": false,
+          "hours": 37.5,
+          "departure": "12:50:00",
+          "classes": {
+            "plazcard": 5294,
+            "coupe": 7610
+          }
+        }
+      ],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "ok",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2050000&term2=2050300",
+          "retrieved_at": "2026-12-09T10:32:50.912974+00:00",
+          "status": 200,
+          "sha256": "819b1a82fe1ff29d6ebe0cc4c895d9017a1c7721da73dfd3eb5e3ef7b4cf3bce",
+          "bytes": 810,
+          "server_date": "Wed, 09 Dec 2026 10:32:43 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Чита",
       "destination": "Брянск",
       "mode": "bus",
       "currency": "RUB",
@@ -286254,6 +287939,30 @@
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "bytes": 2,
           "server_date": "Fri, 13 Nov 2026 12:05:51 GMT",
+          "last_modified": null
+        }
+      ]
+    },
+    {
+      "origin": "Чита",
+      "destination": "Усть-Кут",
+      "mode": "rail",
+      "currency": "RUB",
+      "basis": "one_way",
+      "checked_at": "2026-12-09T10:32:48.710384+00:00",
+      "price_period": "undated_reference_not_monthly_history",
+      "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2050000&term2=2054290",
+      "items": [],
+      "statistic": "minimum_fare_per_train_and_class",
+      "status": "no_priced_services",
+      "receipts": [
+        {
+          "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2050000&term2=2054290",
+          "retrieved_at": "2026-12-09T10:32:51.858263+00:00",
+          "status": 200,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "bytes": 2,
+          "server_date": "Wed, 09 Dec 2026 10:32:44 GMT",
           "last_modified": null
         }
       ]

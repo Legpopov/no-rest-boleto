@@ -248,6 +248,7 @@ def main():
     parser.add_argument('--scenario',type=Path,default=Path('data/planning-scenario.json'))
     parser.add_argument('--air-current',type=Path,default=Path('data/air-current/latest.json'))
     parser.add_argument('--air-expansion',type=Path,action='append')
+    parser.add_argument('--registry',type=Path,default=Path('data/planning-cities.json'))
     parser.add_argument('--indices',type=Path,default=Path('data/planning-indices.json'))
     parser.add_argument('--hotels',type=Path,default=Path('data/planning-hotels.json'))
     args = parser.parse_args()
@@ -258,14 +259,16 @@ def main():
     expansion_files=args.air_expansion or [
         Path('data/air-current/expanded-origins.json'),
         Path('data/air-current/expanded-origins-period.json'),
+        Path('data/air-current/russia-direct.json'),
     ]
     if current_air:
         for path in expansion_files:
             if path.exists():
                 current_air=merge_air_expansion(current_air,json.loads(path.read_text(encoding='utf-8')))
     indices=json.loads(args.indices.read_text(encoding='utf-8'))
+    registry = endpoints(args.registry)
     catalog = build_catalog(read('ator-quotes.json'), read('ator-route-yoy.json'),surface,scenario,
-                            current_air,indices,endpoints(),json.loads(args.hotels.read_text(encoding='utf-8')))
+                            current_air,indices,registry,json.loads(args.hotels.read_text(encoding='utf-8')))
     # Expanded coverage repeats thousands of route/month records. Keep one
     # inspectable JSON object per line instead of multiplying whitespace across
     # every field; the document and schema remain ordinary, unchanged JSON.
@@ -281,7 +284,7 @@ def main():
             stream.write('\n  ]')
         stream.write('\n}\n')
     args.excel_out.write_text(json.dumps(encode_catalog(catalog),ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
-    args.out.with_name('planning-coverage.json').write_text(json.dumps(coverage_report(catalog,endpoints()),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    args.out.with_name('planning-coverage.json').write_text(json.dumps(coverage_report(catalog,registry),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(f"Published {len(catalog['records'])} transport records, "
           f"{len(catalog['hotel_quotes'])} hotel source sets and compact Excel catalog")
 

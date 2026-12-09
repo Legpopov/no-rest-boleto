@@ -39,7 +39,7 @@ def scope(registry, edges, hub_limit=12, preferred_hubs=()):
     return dict(cities=cities, origins=origins, hubs=hubs, unresolved=unresolved)
 
 
-def collect(session, token, origin, month, hubs, source=URL):
+def collect(session, token, origin, month, hubs, source=URL, *, direct_only=False):
     result = dict(origin=origin, month=month, checked_at=now(), source=source, status='ok')
     quotes = []
     start = len(session.receipts)
@@ -52,7 +52,7 @@ def collect(session, token, origin, month, hubs, source=URL):
                                   group_by='directions', show_to_affiliates='false')
                 parse = normalize_period
             else:
-                parameters.update(departure_at=month, unique='true', direct='false')
+                parameters.update(departure_at=month, unique='true', direct='true' if direct_only else 'false')
                 parse = normalize
             response = session.get(
                 source, params=parameters,
@@ -66,7 +66,7 @@ def collect(session, token, origin, month, hubs, source=URL):
             body = response.json()
             receipt = session.receipts[-1]
             for quote in parse(body, origin, month):
-                if quote['destination'] in hubs:
+                if quote['destination'] in hubs and (not direct_only or quote.get('transfers') == 0):
                     quote.update(source=response.url, receipt_sha256=receipt['sha256'],
                                  retrieved_at=receipt['retrieved_at'], baggage_included=None)
                     quote['id'] = hashlib.sha256(json.dumps(quote, sort_keys=True).encode()).hexdigest()
@@ -94,16 +94,27 @@ def main():
     parser.add_argument('--out', type=Path, default=SNAPSHOT)
     parser.add_argument('--workers', type=int, choices=range(1, 9), default=8)
     parser.add_argument('--period-cache', action='store_true')
+    parser.add_argument('--direct-country', metavar='ISO2')
     parser.add_argument('--preferred-hubs', nargs='+', default=())
     parser.add_argument('--retry-errors', action='store_true')
     args = parser.parse_args()
+    if args.direct_country and args.period_cache:
+        parser.error('Direct-only collection uses prices_for_dates')
     read = lambda path: json.loads(path.read_text(encoding='utf-8'))
     catalog, air = read(args.catalog), read(args.air)
     months = semester_months(args.launch, args.cohort, args.semester)
     if any(month < now()[:7] for month in months):
         parser.error('Aviasales expansion requires a current or future semester')
     registry = with_air_destinations(endpoints(), air)
-    area = scope(registry, SemesterRouter(catalog).edges(months), preferred_hubs=args.preferred_hubs)
+    edges = SemesterRouter(catalog).edges(months)
+    if args.direct_country:
+        cities = sorted({edge[key] for edge in edges for key in ('origin','destination')
+                         if catalog['city_countries'].get(edge[key]) == args.direct_country.upper()})
+        mapped = {city: registry[city]['iata'] for city in cities
+                  if re.fullmatch('[A-Z]{3}', registry.get(city, {}).get('iata', ''))}
+        area = dict(cities=cities, origins=mapped, hubs=mapped, unresolved=sorted(set(cities)-mapped.keys()))
+    else:
+        area = scope(registry, edges, preferred_hubs=args.preferred_hubs)
     source = PERIOD_URL if args.period_cache else URL
     hubs = set(area['hubs'].values())
     requested = sorted({(code, month) for code in area['origins'].values() for month in months})
@@ -113,6 +124,8 @@ def main():
                 baseline_at=catalog['retrieved_at'])
     if args.period_cache:
         plan['source'] = source
+    if args.direct_country:
+        plan['direct_country'] = args.direct_country.upper()
     plan_file = state / 'scope.json'
     if plan_file.exists() and read(plan_file) != plan:
         raise ValueError('Saved expansion scope differs; use a new state directory')
@@ -131,7 +144,7 @@ def main():
     def checked(key):
         if not hasattr(local, 'session'):
             local.session = ReceiptSession(state / 'raw')
-        return collect(local.session, token, *key, hubs, source)
+        return collect(local.session, token, *key, hubs, source, direct_only=bool(args.direct_country))
 
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         futures = {pool.submit(checked, key): key for key in pending}

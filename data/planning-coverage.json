@@ -1,10 +1,10 @@
 {
-  "retrieved_at": "2026-12-07T11:09:19.139112+00:00",
+  "retrieved_at": "2026-12-09T10:34:12.160321+00:00",
   "origin_count": 50,
   "catalog_city_count": 1644,
-  "transport_records": 90935,
-  "current_air_pairs": 13868,
-  "air_spring_months_complete": 1826,
+  "transport_records": 91900,
+  "current_air_pairs": 13869,
+  "air_spring_months_complete": 1827,
   "air_autumn_months_complete": 743,
   "origins": [
     {
@@ -67,7 +67,7 @@
       "city": "Чита",
       "priced_destinations": {
         "air": 249,
-        "rail": 12,
+        "rail": 13,
         "bus": 0
       }
     },
@@ -107,7 +107,7 @@
       "city": "Киров",
       "priced_destinations": {
         "air": 205,
-        "rail": 26,
+        "rail": 27,
         "bus": 2
       }
     },
@@ -139,7 +139,7 @@
       "city": "Москва",
       "priced_destinations": {
         "air": 1344,
-        "rail": 47,
+        "rail": 48,
         "bus": 17
       }
     },
@@ -211,7 +211,7 @@
       "city": "Пермь",
       "priced_destinations": {
         "air": 459,
-        "rail": 27,
+        "rail": 28,
         "bus": 2
       }
     },
@@ -219,7 +219,7 @@
       "city": "Владивосток",
       "priced_destinations": {
         "air": 565,
-        "rail": 11,
+        "rail": 12,
         "bus": 1
       }
     },
@@ -267,7 +267,7 @@
       "city": "Екатеринбург",
       "priced_destinations": {
         "air": 683,
-        "rail": 33,
+        "rail": 34,
         "bus": 3
       }
     },
@@ -307,7 +307,7 @@
       "city": "Казань",
       "priced_destinations": {
         "air": 635,
-        "rail": 27,
+        "rail": 28,
         "bus": 6
       }
     },
@@ -339,7 +339,7 @@
       "city": "Хабаровск",
       "priced_destinations": {
         "air": 428,
-        "rail": 11,
+        "rail": 12,
         "bus": 0
       }
     },

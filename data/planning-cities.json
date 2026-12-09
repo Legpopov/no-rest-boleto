@@ -2803,6 +2803,58 @@
       "bus_slug": "Almaty",
       "station_source": "https://www.tutu.ru/suggest/railway_simple/?name=%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B",
       "endpoint_checked_at": "2026-11-11T15:13:25.899245+00:00"
+    },
+    {
+      "city": "Ижевск",
+      "country_code": "RU",
+      "iata": "IJK",
+      "branch_origin": false,
+      "express": "2060150",
+      "bus_slug": "",
+      "iata_source": "https://api.travelpayouts.com/data/ru/cities.json",
+      "express_label": "Ижевск",
+      "express_source": "https://www.tutu.ru/suggest/railway_simple/?name=%D0%98%D0%B6%D0%B5%D0%B2%D1%81%D0%BA",
+      "express_checked_at": "2026-12-09T10:31:24.217889+00:00",
+      "express_receipt_sha256": "debe030bbd014bc02abaaab4bb6bef0350923296c63180f34d70bd8bd59e5882"
+    },
+    {
+      "city": "Усть-Кут",
+      "country_code": "RU",
+      "iata": "UKX",
+      "branch_origin": false,
+      "express": "2054290",
+      "bus_slug": "",
+      "iata_source": "https://api.travelpayouts.com/data/ru/cities.json",
+      "express_label": "Усть-Кут (Лена)",
+      "express_source": "https://www.tutu.ru/suggest/railway_simple/?name=%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D1%83%D1%82",
+      "express_checked_at": "2026-12-09T10:31:25.364143+00:00",
+      "express_receipt_sha256": "cf8e7d0ca55489ba2decbee3729a76d7973760716828dac083660b8aaa987d6b"
+    },
+    {
+      "city": "Благовещенск",
+      "country_code": "RU",
+      "iata": "BQS",
+      "branch_origin": false,
+      "express": "2050300",
+      "bus_slug": "",
+      "iata_source": "https://api.travelpayouts.com/data/ru/cities.json",
+      "express_label": "Благовещенск",
+      "express_source": "https://www.tutu.ru/suggest/railway_simple/?name=%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D1%81%D0%BA",
+      "express_checked_at": "2026-12-09T10:31:27.759185+00:00",
+      "express_receipt_sha256": "005493ea083a34bad8dec76dd814b06b89d53175df198987318cc3c121da63d2"
+    },
+    {
+      "city": "Братск",
+      "country_code": "RU",
+      "iata": "BTK",
+      "branch_origin": false,
+      "express": "2054775",
+      "bus_slug": "",
+      "iata_source": "https://api.travelpayouts.com/data/ru/cities.json",
+      "express_label": "Братск",
+      "express_source": "https://www.tutu.ru/suggest/railway_simple/?name=%D0%91%D1%80%D0%B0%D1%82%D1%81%D0%BA",
+      "express_checked_at": "2026-12-09T10:31:28.909176+00:00",
+      "express_receipt_sha256": "4bc46b27624f3d2ef08f99dd082d3242c725cad3119071bb22522ba08df7b0d2"
     }
   ]
 }

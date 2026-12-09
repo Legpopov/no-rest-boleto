@@ -17,7 +17,7 @@ class CatalogTests(unittest.TestCase):
         cls.scenario = json.loads((base/'planning-scenario.json').read_text(encoding='utf-8'))
         cls.indices = json.loads((base/'planning-indices.json').read_text(encoding='utf-8'))
         cls.current = json.loads((base/'air-current/latest.json').read_text(encoding='utf-8'))
-        for name in ('expanded-origins.json', 'expanded-origins-period.json'):
+        for name in ('expanded-origins.json', 'expanded-origins-period.json', 'russia-direct.json'):
             path = base/'air-current'/name
             if path.exists():
                 cls.current = merge_air_expansion(cls.current, json.loads(path.read_text(encoding='utf-8')))

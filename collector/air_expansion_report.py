@@ -10,7 +10,7 @@ from .common import DATA_DIR
 from .routing import SemesterRouter, best_route
 
 
-def reachable(edges, cities, max_transfers=2):
+def transfer_distances(edges, origins, max_transfers=2):
     graph = defaultdict(dict)
     for edge in edges:
         # A path of k tickets has k-1 inter-ticket transfers. Positive weights
@@ -22,7 +22,7 @@ def reachable(edges, cities, max_transfers=2):
         neighbours[target] = min(cost, neighbours.get(target, cost))
     cap = max_transfers + 1
     result = {}
-    for origin in cities:
+    for origin in origins:
         best = {origin: 0}
         pending = [(0, origin)]
         while pending:
@@ -34,8 +34,13 @@ def reachable(edges, cities, max_transfers=2):
                 if total <= cap and total < best.get(target, cap + 1):
                     best[target] = total
                     heapq.heappush(pending, (total, target))
-        result[origin] = (best.keys() & cities) - {origin}
+        result[origin] = best
     return result
+
+
+def reachable(edges, cities, max_transfers=2):
+    return {origin: (best.keys() & cities) - {origin}
+            for origin, best in transfer_distances(edges, cities, max_transfers).items()}
 
 
 def counts(edges, cities):
