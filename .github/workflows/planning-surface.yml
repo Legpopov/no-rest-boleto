@@ -105,10 +105,11 @@ jobs:
           python -m collector.planning_catalog
           python -m collector.route_coverage
           python -m collector.routing_report
+          python -m collector.coverage_map
           python -m unittest discover -s tests -q
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/surface/latest.json data/surface/connecting.json data/air-current/latest.json data/planning-hotels.json data/planning.json data/planning-excel.json data/planning-coverage.json data/route-coverage
+          git add data/surface/latest.json data/surface/connecting.json data/air-current/latest.json data/planning-hotels.json data/planning.json data/planning-excel.json data/planning-coverage.json data/route-coverage site/coverage/graph.json
           git diff --cached --quiet && exit 0
           git commit -m "Refresh branch-origin planning references"
           git pull --rebase
