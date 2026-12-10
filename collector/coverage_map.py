@@ -9,6 +9,13 @@ from .branch_scope import city_key
 from .routing import SemesterRouter
 
 
+MAP_MODES = {
+    'air': ('Авиа', '#238636'),
+    'rail': ('Поезд', '#0969da'),
+    'bus': ('Автобус', '#bc4c00'),
+}
+
+
 def read(path):
     return json.loads(path.read_text(encoding='utf-8'))
 
@@ -28,6 +35,39 @@ def add_coordinates(geography, city_countries, provider):
         matches = by_name[city_key(city.removesuffix(suffix)), country]
         if city not in geography and len(matches) == 1:
             geography[city] = list(next(iter(matches)))
+
+
+def route_segments(start, end):
+    lon1, lat1 = start
+    lon2, lat2 = end
+    if abs(lon2 - lon1) <= 180:
+        return [[start, end]]
+    # Cut at the antimeridian so a short connection does not span the map.
+    boundary = 180 if lon1 > lon2 else -180
+    wrapped_lon = lon2 + 2 * boundary
+    if wrapped_lon == lon1:
+        return [[start, [boundary, lat2]]]
+    crossing_lat = lat1 + (lat2 - lat1) * (boundary - lon1) / (wrapped_lon - lon1)
+    return [[start, [boundary, crossing_lat]], [[-boundary, crossing_lat], end]]
+
+
+def route_features(coordinates, mapped_edges):
+    connections = defaultdict(set)
+    for origin, destination, mode in mapped_edges:
+        connections[mode].add(tuple(sorted((origin, destination))))
+
+    for mode, (title, color) in MAP_MODES.items():
+        segments = [
+            segment
+            for origin, destination in sorted(connections[mode])
+            for segment in route_segments(coordinates[origin], coordinates[destination])
+        ]
+        if segments:
+            yield {
+                'type': 'Feature',
+                'geometry': {'type': 'MultiLineString', 'coordinates': segments},
+                'properties': {'title': title, 'stroke': color, 'stroke-width': 2, 'stroke-opacity': 0.6},
+            }
 
 
 def main():
@@ -56,7 +96,6 @@ def main():
         report['months'], baggage=report['baggage'], rail_classes=report['rail_classes'],
     )
     limit = report['max_known_transfers']
-    priced = reachable(edges, visible, limit)
     cities = sorted(set(catalog['cities']))
     city_id = {city: index for index, city in enumerate(cities)}
     result = {
@@ -78,9 +117,13 @@ def main():
         json.dumps(result, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8',
     )
     if args.readme:
-        origins = {row['origin'] for row in report['routes']} & visible
-        features = []
-        for city in sorted(origins):
+        points = result['coordinates']
+        mapped_edges = [(a, b, mode) for a, b, mode, *_ in result['edges'] if points[a] and points[b]]
+        displayed = {row['origin'] for row in report['routes']} & visible
+        displayed.update(cities[index] for a, b, _ in mapped_edges for index in (a, b))
+        priced = reachable(edges, displayed, limit)
+        features = list(route_features(points, mapped_edges))
+        for city in sorted(displayed):
             outbound = priced[city]
             round_trip = sum(city in priced[other] for other in outbound)
             features.append({
@@ -89,7 +132,7 @@ def main():
                 'properties': {
                     'title': city,
                     'description': f'Туда: {len(outbound)}. Туда и обратно: {round_trip}. '
-                                   f'Других городов на карте: {len(visible) - 1}.',
+                                   f'Других городов на карте: {len(displayed) - 1}.',
                     'marker-color': '#0969da' if round_trip else '#57606a',
                 },
             })
@@ -102,7 +145,7 @@ def main():
         metadata = (
             f"Снимок `{report['snapshot_at'][:19]} UTC`. Семестр "
             f"`{report['months'][0]} — {report['months'][-1]}`. "
-            f"Городов на карте — {len(visible):,}.".replace(',', ' ')
+            f"Городов на карте — {len(displayed):,}.".replace(',', ' ')
         )
         block = f'{start}\n{metadata}\n\n```geojson\n{geojson}\n```\n{end}'
         args.readme.write_text(before + block + after, encoding='utf-8')
