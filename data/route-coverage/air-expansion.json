@@ -1,0 +1,143 @@
+{
+  "months": [
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06"
+  ],
+  "baseline_at": "2026-11-14T02:54:03.433199+00:00",
+  "checked_at": "2026-12-07T10:47:56.843292+00:00",
+  "query_statuses": {
+    "ok": 1358,
+    "no_hub_fare": 77
+  },
+  "campaigns": [
+    {
+      "source": "https://api.travelpayouts.com/aviasales/v3/prices_for_dates",
+      "statuses": {
+        "ok": 1223,
+        "no_hub_fare": 42
+      },
+      "origins": 253,
+      "hubs": {
+        "Москва": "MOW",
+        "Санкт-Петербург": "LED",
+        "Казань": "KZN",
+        "Екатеринбург": "SVX",
+        "Самара": "KUF",
+        "Новосибирск": "OVB",
+        "Волгоград": "VOG",
+        "Нижний Новгород": "GOJ",
+        "Челябинск": "CEK",
+        "Пермь": "PEE",
+        "Ростов-на-Дону": "ROV",
+        "Омск": "OMS"
+      }
+    },
+    {
+      "source": "https://api.travelpayouts.com/aviasales/v3/get_latest_prices",
+      "statuses": {
+        "ok": 135,
+        "no_hub_fare": 35
+      },
+      "origins": 34,
+      "hubs": {
+        "Ереван": "EVN",
+        "Ташкент": "TAS",
+        "Стамбул": "IST",
+        "Баку": "BAK",
+        "Дубай": "DXB",
+        "Белград": "BEG",
+        "Алматы": "ALA",
+        "Доха": "DOH",
+        "Москва": "MOW",
+        "Санкт-Петербург": "LED",
+        "Новосибирск": "OVB",
+        "Екатеринбург": "SVX"
+      }
+    }
+  ],
+  "candidate_origins": 253,
+  "hub_count": 20,
+  "unresolved": [],
+  "before": {
+    "cities": 305,
+    "outgoing_cities": 52,
+    "directed_pairs": 92720,
+    "directed_priced": 9645,
+    "two_way_priced": 1272
+  },
+  "after": {
+    "cities": 305,
+    "outgoing_cities": 275,
+    "directed_pairs": 92720,
+    "directed_priced": 20787,
+    "two_way_priced": 7679
+  },
+  "control_before": {
+    "status": "insufficient_data",
+    "price": null,
+    "legs": [],
+    "reason": "No complete priced path within the known-transfer limit"
+  },
+  "control_after": {
+    "status": "ok",
+    "price": 38944.5,
+    "legs": [
+      {
+        "origin": "Душанбе",
+        "destination": "Москва",
+        "mode": "air",
+        "price": 19923.2,
+        "transfers": 1,
+        "transfers_unknown": false,
+        "sources": [
+          "https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=DYU&departure_at=2027-02&one_way=true&unique=true&direct=false&market=ru&currency=rub&sorting=route&limit=1000&page=1",
+          "https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=DYU&departure_at=2027-03&one_way=true&unique=true&direct=false&market=ru&currency=rub&sorting=route&limit=1000&page=1",
+          "https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=DYU&departure_at=2027-04&one_way=true&unique=true&direct=false&market=ru&currency=rub&sorting=route&limit=1000&page=1",
+          "https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=DYU&departure_at=2027-05&one_way=true&unique=true&direct=false&market=ru&currency=rub&sorting=route&limit=1000&page=1",
+          "https://api.travelpayouts.com/aviasales/v3/prices_for_dates?origin=DYU&departure_at=2027-06&one_way=true&unique=true&direct=false&market=ru&currency=rub&sorting=route&limit=1000&page=1"
+        ],
+        "months": [
+          "2027-02",
+          "2027-03",
+          "2027-04",
+          "2027-05",
+          "2027-06"
+        ]
+      },
+      {
+        "origin": "Москва",
+        "destination": "Чита",
+        "mode": "rail",
+        "price": 19021.3,
+        "transfers": 0,
+        "transfers_unknown": false,
+        "sources": [
+          "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2050000"
+        ],
+        "months": [
+          "2027-02",
+          "2027-03",
+          "2027-04",
+          "2027-05",
+          "2027-06"
+        ]
+      }
+    ],
+    "cities": [
+      "Душанбе",
+      "Москва",
+      "Чита"
+    ],
+    "known_transfers": 2,
+    "transfer_limit_verified": true,
+    "max_transfers": 2,
+    "ticket_sum_only": true,
+    "warnings": [
+      "Ticket sum only: local transfer expenses, connection times and overnight needs are not assessed"
+    ],
+    "ranking": "avoid_less_preferred_modes_then_known_transfer_lower_bound_then_ticket_sum"
+  }
+}

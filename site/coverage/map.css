@@ -1,0 +1,49 @@
+.coverage-page { padding-block: 24px 40px; }
+.world-head h1 { margin: 12px 0 4px; font-size: clamp(24px, 5vw, 36px); }
+.world-meta, .world-caption { color: var(--muted); margin: 4px 0 12px; }
+.world-controls, .world-key, .world-tools { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.world-controls label { flex: 1 1 160px; min-width: 0; font-weight: 600; }
+.world-controls select {
+  display: block;
+  width: 100%;
+  padding: 7px 9px;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-btn);
+  background: var(--panel);
+}
+.world-key { margin-block: 12px 8px; color: var(--muted); font-size: .9rem; }
+.world-key span { display: inline-flex; align-items: center; gap: 5px; }
+.world-key svg { width: 22px; height: 12px; }
+.world-map {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  background: var(--panel);
+  user-select: none;
+}
+.world-sea { fill: var(--blue-soft); }
+.world-land { fill: var(--panel); stroke: var(--line-2); stroke-width: .65; }
+.world-grid { fill: none; stroke: var(--line-2); stroke-width: .5; opacity: .6; }
+.world-link { fill: none; stroke: currentColor; stroke-linecap: round; pointer-events: none; }
+.world-link[data-mode="rail"] { color: var(--blue); }
+.world-link[data-mode="air"] { color: var(--red-text); stroke-dasharray: 4 2; }
+.world-link[data-mode="bus"] { color: var(--good); stroke-dasharray: 1 2; }
+.world-node { fill: var(--panel); stroke: var(--text); cursor: pointer; }
+.world-node.world-origin { fill: var(--text); }
+.world-node.world-active { fill: var(--red-text); stroke: var(--panel); }
+.world-label {
+  fill: var(--text);
+  stroke: var(--panel);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  pointer-events: none;
+  font-size: 12px;
+}
+.world-tools { justify-content: flex-end; margin-block: 8px; }
+.world-tools button { min-width: 40px; }
+.world-info { min-height: 1.5em; margin-block: 10px; overflow-wrap: anywhere; }
+.world-info p { margin: 5px 0; }
+.world-info p:last-child { font-weight: 600; }

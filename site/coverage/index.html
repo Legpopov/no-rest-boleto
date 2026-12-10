@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Граф транспортных связей — no-rest-boleto</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="network.css">
+  <script type="module" src="network.mjs"></script>
+</head>
+<body>
+<main class="wrap network-page">
+  <nav class="network-nav">
+    <a href="../">Цены на поездки</a>
+    <a href="world.html">Карта мира</a>
+  </nav>
+  <h1>Граф транспортных связей</h1>
+  <p class="network-meta" data-meta>Загрузка снимка…</p>
+  <div class="network-controls">
+    <label>Откуда <select data-field="origin"></select></label>
+    <label>Куда <select data-field="destination"></select></label>
+    <label>Транспорт
+      <select data-field="mode">
+        <option value="">Все виды</option><option value="rail">Поезд</option>
+        <option value="air">Авиа</option><option value="bus">Автобус</option>
+      </select>
+    </label>
+    <button type="button" class="btn" data-swap>Поменять местами</button>
+  </div>
+  <div class="network-legend" aria-label="Виды транспорта">
+    <span><svg aria-hidden="true"><line data-mode="rail" x1="0" x2="23" y1="6" y2="6"/></svg>Поезд</span>
+    <span><svg aria-hidden="true"><line data-mode="air" x1="0" x2="23" y1="6" y2="6"/></svg>Авиа</span>
+    <span><svg aria-hidden="true"><line data-mode="bus" x1="0" x2="23" y1="6" y2="6"/></svg>Автобус</span>
+  </div>
+  <div class="network-result" aria-live="polite"></div>
+  <p class="network-direct"></p>
+  <svg class="network-graph" role="group" aria-label="Маршрут и ответвления"></svg>
+  <p class="network-foot"></p>
+</main>
+</body>
+</html>
