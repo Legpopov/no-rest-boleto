@@ -48,6 +48,28 @@ function connection(start, end, mode, emphasis, offset = 0) {
   }));
 }
 
+function buildNetworkView(data, outgoing, from, to, preferences) {
+  const neighbors = new Map();
+  for (const index of outgoing.get(from) ?? []) {
+    const edge = data.edges[index];
+    if (!preferences.includes(edge[2])) continue;
+    const city = edge[1];
+    if (!neighbors.has(city)) neighbors.set(city, []);
+    neighbors.get(city).push(edge);
+  }
+
+  const there = bestRoute(data.edges, outgoing, from, to, preferences, data.max_transfers);
+  const back = bestRoute(data.edges, outgoing, to, from, preferences, data.max_transfers);
+  const legs = (there?.path ?? []).map(index => data.edges[index]);
+  const routeTail = legs.length ? legs.map(edge => edge[1]) : [to];
+  const same = from === to;
+  const waypoints = same ? [from] : [from, ...routeTail];
+  const selected = new Set(waypoints);
+  const branches = [...neighbors.keys()].filter(city => !selected.has(city)).sort((a, b) => a - b);
+  const offers = neighbors.get(to) ?? [];
+  return { same, neighbors, there, back, legs, waypoints, branches, offers };
+}
+
 async function init() {
   const response = await fetch('graph.json');
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -77,24 +99,9 @@ async function init() {
   function render() {
     const from = Number(origin.value);
     const to = Number(destination.value);
-    const same = from === to;
     const preferences = transport.value ? [transport.value] : data.preferences;
-    const neighbors = new Map();
-    for (const index of outgoing.get(from) ?? []) {
-      const edge = data.edges[index];
-      if (!preferences.includes(edge[2])) continue;
-      if (!neighbors.has(edge[1])) neighbors.set(edge[1], []);
-      neighbors.get(edge[1]).push(edge);
-    }
-
-    const there = bestRoute(data.edges, outgoing, from, to, preferences, data.max_transfers);
-    const back = bestRoute(data.edges, outgoing, to, from, preferences, data.max_transfers);
-    const legs = (there?.path ?? []).map(index => data.edges[index]);
-    const routeTail = legs.length ? legs.map(edge => edge[1]) : [to];
-    const waypoints = same ? [from] : [from, ...routeTail];
-    const selected = new Set(waypoints);
-    const branches = [...neighbors.keys()].filter(city => !selected.has(city)).sort((a, b) => a - b);
-    const offers = neighbors.get(to) ?? [];
+    const { same, neighbors, there, back, legs, waypoints, branches, offers } =
+      buildNetworkView(data, outgoing, from, to, preferences);
     const total = there && back ? fmt(there.price + back.price) : 'нет полной оценки';
     result.replaceChildren(...(same ? [paragraph('Выберите два разных города.')] : [
       summary('Туда', from, there), summary('Обратно', to, back), paragraph(`Туда и обратно · ${total}`),

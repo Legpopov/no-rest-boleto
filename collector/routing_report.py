@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 from .planning import semester_months
-from .routing import SemesterRouter,best_route
+from .routing import RouteFinder, SemesterRouter
 from .route_campaign import read,write
 from .route_scope import route_scope
 from .branch_scope import endpoints
@@ -21,24 +21,23 @@ def main():
     args=parser.parse_args()
     catalog=read(args.catalog);scope=route_scope(endpoints())
     months=semester_months(args.launch,args.cohort,args.semester)
-    router=SemesterRouter(catalog);edges=router.edges(months)
-    direct=defaultdict(list)
-    for edge in edges:direct[edge['origin'],edge['destination']].append(edge)
     preferences=['rail','air','bus']
+    finder = RouteFinder(SemesterRouter(catalog).edges(months), preferences)
     observed={(r['origin'],r['destination']) for r in catalog['records']}
     counts=Counter();rows=[]
     for a,b in scope['directed_pairs']:
-        single=best_route(direct.get((a,b),[]),a,b,preferences)
-        result=best_route(edges,a,b,preferences)
+        result = finder.find(a, b)
+        # A complete single ticket always wins over a multi-ticket path.
+        direct_complete = len(result['legs']) == 1
         counts['requested']+=1
-        if single['status']=='ok':counts['direct_complete_semester']+=1
+        if direct_complete:counts['direct_complete_semester']+=1
         if result['status']=='ok':
             counts['priced_path']+=1
-            if single['status']!='ok':counts['new_vs_direct_complete_semester']+=1
+            if not direct_complete:counts['new_vs_direct_complete_semester']+=1
             if (a,b) not in observed:counts['new_vs_no_reference_at_all']+=1
             if not result['transfer_limit_verified']:counts['unverified_transfer_limit']+=1
         else:counts['no_priced_path']+=1
-        rows.append(dict(origin=a,destination=b,direct_complete=single['status']=='ok',**result))
+        rows.append(dict(origin=a,destination=b,direct_complete=direct_complete,**result))
     root=dict(snapshot_at=catalog['retrieved_at'],months=months,preferences=preferences,
               baggage=False,rail_classes=['coupe'],max_known_transfers=2,
               scope='50 official origins and the reviewed 60 destinations; directed pairs',
