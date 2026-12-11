@@ -4,16 +4,8 @@ from collections import defaultdict
 import json
 from pathlib import Path
 
-from .air_expansion_report import reachable
 from .branch_scope import city_key
 from .routing import SemesterRouter
-
-
-MAP_MODES = {
-    'air': ('Авиа', '#238636'),
-    'rail': ('Поезд', '#0969da'),
-    'bus': ('Автобус', '#bc4c00'),
-}
 
 
 def read(path):
@@ -37,46 +29,13 @@ def add_coordinates(geography, city_countries, provider):
             geography[city] = list(next(iter(matches)))
 
 
-def route_segments(start, end):
-    lon1, lat1 = start
-    lon2, lat2 = end
-    if abs(lon2 - lon1) <= 180:
-        return [[start, end]]
-    # Cut at the antimeridian so a short connection does not span the map.
-    boundary = 180 if lon1 > lon2 else -180
-    wrapped_lon = lon2 + 2 * boundary
-    if wrapped_lon == lon1:
-        return [[start, [boundary, lat2]]]
-    crossing_lat = lat1 + (lat2 - lat1) * (boundary - lon1) / (wrapped_lon - lon1)
-    return [[start, [boundary, crossing_lat]], [[-boundary, crossing_lat], end]]
-
-
-def route_features(coordinates, mapped_edges):
-    connections = defaultdict(set)
-    for origin, destination, mode in mapped_edges:
-        connections[mode].add(tuple(sorted((origin, destination))))
-
-    for mode, (title, color) in MAP_MODES.items():
-        segments = [
-            segment
-            for origin, destination in sorted(connections[mode])
-            for segment in route_segments(coordinates[origin], coordinates[destination])
-        ]
-        if segments:
-            yield {
-                'type': 'Feature',
-                'geometry': {'type': 'MultiLineString', 'coordinates': segments},
-                'properties': {'title': title, 'stroke': color, 'stroke-width': 2, 'stroke-opacity': 0.6},
-            }
-
-
 def main():
     parser = argparse.ArgumentParser(__doc__)
     parser.add_argument('--catalog', type=Path, default=Path('data/planning.json'))
     parser.add_argument('--report', type=Path, default=Path('data/route-coverage/routing.json'))
     parser.add_argument('--site', type=Path, default=Path('site/coverage'))
     parser.add_argument('--provider-cities', type=Path, help='Optional local Travelpayouts RU city directory')
-    parser.add_argument('--readme', type=Path, help='Refresh the embedded GitHub map as well')
+    parser.add_argument('--readme', type=Path, help='Refresh the coverage counts in the README')
     args = parser.parse_args()
     catalog, report = read(args.catalog), read(args.report)
     if catalog['retrieved_at'] != report['snapshot_at']:
@@ -118,36 +77,22 @@ def main():
     )
     if args.readme:
         points = result['coordinates']
-        mapped_edges = [(a, b, mode) for a, b, mode, *_ in result['edges'] if points[a] and points[b]]
-        displayed = {row['origin'] for row in report['routes']} & visible
-        displayed.update(cities[index] for a, b, _ in mapped_edges for index in (a, b))
-        priced = reachable(edges, displayed, limit)
-        features = list(route_features(points, mapped_edges))
-        for city in sorted(displayed):
-            outbound = priced[city]
-            round_trip = sum(city in priced[other] for other in outbound)
-            features.append({
-                'type': 'Feature',
-                'geometry': {'type': 'Point', 'coordinates': geography[city]},
-                'properties': {
-                    'title': city,
-                    'description': f'Туда: {len(outbound)}. Туда и обратно: {round_trip}. '
-                                   f'Других городов на карте: {len(displayed) - 1}.',
-                    'marker-color': '#0969da' if round_trip else '#57606a',
-                },
-            })
-        lines = [json.dumps(feature, ensure_ascii=False, separators=(',', ':')) for feature in features]
-        geojson = '{"type":"FeatureCollection","features":[\n' + ',\n'.join(lines) + '\n]}'
+        mapped_edges = sum(1 for a, b, *_ in result['edges'] if points[a] and points[b])
         start, end = '<!-- coverage-map:start -->', '<!-- coverage-map:end -->'
         readme = args.readme.read_text(encoding='utf-8')
         before, rest = readme.split(start, 1)
         _, after = rest.split(end, 1)
+        counts = report['counts']
         metadata = (
             f"Снимок `{report['snapshot_at'][:19]} UTC`. Семестр "
             f"`{report['months'][0]} — {report['months'][-1]}`. "
-            f"Городов на карте — {len(displayed):,}.".replace(',', ' ')
-        )
-        block = f'{start}\n{metadata}\n\n```geojson\n{geojson}\n```\n{end}'
+            f"Города — {len(cities):_} в каталоге и {len(visible):_} с координатами на карте. "
+            f"Направленные ценовые участки на весь семестр — {mapped_edges:_}.\n\n"
+            f"В проверяемом контуре оценка найдена для {counts.get('priced_path', 0):_} "
+            f"из {counts.get('requested', 0):_} направленных пар. "
+            f"Из них одним билетом — {counts.get('direct_complete_semester', 0):_}."
+        ).replace('_', ' ')
+        block = f'{start}\n{metadata}\n{end}'
         args.readme.write_text(before + block + after, encoding='utf-8')
 
 
