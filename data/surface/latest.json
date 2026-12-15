@@ -2,7 +2,7 @@
   "schema_version": 2,
   "complete": true,
   "started_at": "2026-11-10T23:07:10.636824+00:00",
-  "updated_at": "2026-12-09T10:32:51.868022+00:00",
+  "updated_at": "2026-12-14T10:26:40.906205+00:00",
   "scope": [
     "Алматы",
     "Астана",
@@ -96286,7 +96286,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:10.436177+00:00",
+      "checked_at": "2026-12-14T10:25:11.788699+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Ekaterinburg/gorod_Kazan/",
       "items": [],
@@ -96295,11 +96295,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Ekaterinburg/gorod_Kazan/",
-          "retrieved_at": "2026-12-09T07:26:10.713659+00:00",
+          "retrieved_at": "2026-12-14T10:25:12.072434+00:00",
           "status": 200,
-          "sha256": "3ef241d5c6b917d2de586a6160486538d196515d469932e8f1aee932fa6024ce",
-          "bytes": 170971,
-          "server_date": "Wed, 09 Dec 2026 07:26:10 GMT",
+          "sha256": "62b16681d1f144b17b525fdf5ced89919741e13b344e9e705cd5d378ac1522cf",
+          "bytes": 167396,
+          "server_date": "Mon, 14 Dec 2026 10:25:11 GMT",
           "last_modified": null
         }
       ]
@@ -96310,7 +96310,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:08.398763+00:00",
+      "checked_at": "2026-12-14T10:25:09.545517+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2060615",
       "items": [
@@ -96360,6 +96360,17 @@
           }
         },
         {
+          "train": "117Н",
+          "name": "",
+          "firm": false,
+          "hours": 14.3,
+          "departure": "01:52:00",
+          "classes": {
+            "plazcard": 1812,
+            "coupe": 3594
+          }
+        },
+        {
           "train": "107Е",
           "name": "",
           "firm": false,
@@ -96391,7 +96402,7 @@
           "classes": {
             "plazcard": 2902,
             "coupe": 4284,
-            "lux": 15612
+            "lux": 15735
           }
         },
         {
@@ -96423,7 +96434,7 @@
           "departure": "16:42:00",
           "classes": {
             "plazcard": 3001,
-            "coupe": 6751
+            "coupe": 6724
           }
         },
         {
@@ -96435,7 +96446,7 @@
           "classes": {
             "plazcard": 2262,
             "coupe": 1902,
-            "lux": 14553
+            "lux": 13100
           }
         },
         {
@@ -96467,11 +96478,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2060615",
-          "retrieved_at": "2026-12-09T07:26:10.431714+00:00",
+          "retrieved_at": "2026-12-14T10:25:11.783929+00:00",
           "status": 200,
-          "sha256": "6c8c31f670b49a328a9fc531cbf72a8c7c768ad61ccc0f536a973357364c8924",
-          "bytes": 4767,
-          "server_date": "Wed, 09 Dec 2026 07:26:10 GMT",
+          "sha256": "b099f8926ac8c5673705b762dc0b7f43d919ad74044dd143c4a089ecc0823634",
+          "bytes": 5118,
+          "server_date": "Mon, 14 Dec 2026 10:25:11 GMT",
           "last_modified": null
         }
       ]
@@ -96482,7 +96493,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:19.653778+00:00",
+      "checked_at": "2026-12-14T10:25:19.996432+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Ekaterinburg/gorod_Kaliningrad/",
       "status": "source_page_missing",
@@ -96491,11 +96502,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Ekaterinburg/gorod_Kaliningrad/",
-          "retrieved_at": "2026-12-09T07:26:20.331363+00:00",
+          "retrieved_at": "2026-12-14T10:25:20.807440+00:00",
           "status": 404,
-          "sha256": "3f21d9d3e0f34f9b2e83f8d02983a97cdbd468a22d90e068cefb4927b01c8b0c",
-          "bytes": 68570,
-          "server_date": "Wed, 09 Dec 2026 07:26:20 GMT",
+          "sha256": "aa618d7449c6188a88973abdc23ca71bb4c74b51508b5005660c011529f87362",
+          "bytes": 68628,
+          "server_date": "Mon, 14 Dec 2026 10:25:20 GMT",
           "last_modified": null
         }
       ]
@@ -96506,7 +96517,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:17.443151+00:00",
+      "checked_at": "2026-12-14T10:25:18.334331+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2058000",
       "items": [],
@@ -96515,11 +96526,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2058000",
-          "retrieved_at": "2026-12-09T07:26:19.649051+00:00",
+          "retrieved_at": "2026-12-14T10:25:19.991548+00:00",
           "status": 200,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "bytes": 2,
-          "server_date": "Wed, 09 Dec 2026 07:26:19 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:19 GMT",
           "last_modified": null
         }
       ]
@@ -97247,7 +97258,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:17.150687+00:00",
+      "checked_at": "2026-12-14T10:25:18.038924+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Ekaterinburg/gorod_Mineralnye-Vody/",
       "items": [],
@@ -97256,11 +97267,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Ekaterinburg/gorod_Mineralnye-Vody/",
-          "retrieved_at": "2026-12-09T07:26:17.430204+00:00",
+          "retrieved_at": "2026-12-14T10:25:18.321718+00:00",
           "status": 200,
-          "sha256": "1eecde3baafa5002a94633620cf79fa653a0a1b80cdfd517f3955f934f5c7fa7",
-          "bytes": 114415,
-          "server_date": "Wed, 09 Dec 2026 07:26:17 GMT",
+          "sha256": "d8b6d7cfc9cc1be651b8fd0e66fa53dd1efdc50fb81d7bdb1b1cc1f4b50cf285",
+          "bytes": 116217,
+          "server_date": "Mon, 14 Dec 2026 10:25:18 GMT",
           "last_modified": null
         }
       ]
@@ -97271,7 +97282,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:14.938606+00:00",
+      "checked_at": "2026-12-14T10:25:16.447972+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2064170",
       "items": [
@@ -97292,11 +97303,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2064170",
-          "retrieved_at": "2026-12-09T07:26:17.145891+00:00",
+          "retrieved_at": "2026-12-14T10:25:18.034033+00:00",
           "status": 200,
           "sha256": "0ab9b31d7bc74c846cd4454ef814ef937c537d5a2027630a661276c198c9af1a",
           "bytes": 426,
-          "server_date": "Wed, 09 Dec 2026 07:26:17 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:18 GMT",
           "last_modified": null
         }
       ]
@@ -97372,7 +97383,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:05.465834+00:00",
+      "checked_at": "2026-12-14T10:25:06.613987+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Ekaterinburg/gorod_Moskva/",
       "items": [],
@@ -97381,11 +97392,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Ekaterinburg/gorod_Moskva/",
-          "retrieved_at": "2026-12-09T07:26:06.209383+00:00",
+          "retrieved_at": "2026-12-14T10:25:06.895149+00:00",
           "status": 200,
-          "sha256": "514ed32ca0b0b90f99b9b480e6ce08a1453a5f7a024c91ad7f6bf7a9c2ef7d98",
-          "bytes": 142881,
-          "server_date": "Wed, 09 Dec 2026 07:26:06 GMT",
+          "sha256": "e7675fd342c19be60cdf70ed52b0ba6cd6ef3dbe2b81addb7c26593f72c41068",
+          "bytes": 145509,
+          "server_date": "Mon, 14 Dec 2026 10:25:06 GMT",
           "last_modified": null
         }
       ]
@@ -97396,7 +97407,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:04.492992+00:00",
+      "checked_at": "2026-12-14T10:25:04.094947+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2000000",
       "items": [
@@ -97502,6 +97513,28 @@
           }
         },
         {
+          "train": "117Н",
+          "name": "",
+          "firm": false,
+          "hours": 27.3,
+          "departure": "01:52:00",
+          "classes": {
+            "plazcard": 2978,
+            "coupe": 5043
+          }
+        },
+        {
+          "train": "207И",
+          "name": "",
+          "firm": false,
+          "hours": 26.4,
+          "departure": "11:41:00",
+          "classes": {
+            "plazcard": 6105,
+            "coupe": 6124
+          }
+        },
+        {
           "train": "009Н",
           "name": "",
           "firm": false,
@@ -97520,7 +97553,7 @@
           "departure": "11:45:00",
           "classes": {
             "plazcard": 6105,
-            "coupe": 6995
+            "coupe": 5792
           }
         },
         {
@@ -97587,8 +97620,8 @@
           "departure": "02:57:00",
           "classes": {
             "plazcard": 3204,
-            "coupe": 5398,
-            "lux": 19296
+            "coupe": 4760,
+            "lux": 17695
           }
         },
         {
@@ -97618,11 +97651,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2000000",
-          "retrieved_at": "2026-12-09T07:26:05.461614+00:00",
+          "retrieved_at": "2026-12-14T10:25:06.609572+00:00",
           "status": 200,
-          "sha256": "c05ba13b137bb26af932b1dd2eded0a69c231c1fc84c156a2362a1afefc02d71",
-          "bytes": 6884,
-          "server_date": "Wed, 09 Dec 2026 07:26:05 GMT",
+          "sha256": "4ca311ef37ce06a6b3c10359cd155764c151c1ae4ac9b2476ad043dc1c8e2be5",
+          "bytes": 7588,
+          "server_date": "Mon, 14 Dec 2026 10:25:06 GMT",
           "last_modified": null
         }
       ]
@@ -97897,7 +97930,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:12.640333+00:00",
+      "checked_at": "2026-12-14T10:25:13.865745+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Ekaterinburg/gorod_Novosibirsk/",
       "items": [],
@@ -97906,11 +97939,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Ekaterinburg/gorod_Novosibirsk/",
-          "retrieved_at": "2026-12-09T07:26:12.915807+00:00",
+          "retrieved_at": "2026-12-14T10:25:14.146012+00:00",
           "status": 200,
-          "sha256": "217ee2c4d4b0f9d189980755854cf9f7fc6281cdeab53a02a6b8de7a2a05b401",
-          "bytes": 113486,
-          "server_date": "Wed, 09 Dec 2026 07:26:12 GMT",
+          "sha256": "2d1e249c65748f014ad782a1e2b8797d10f0c9eb93bfa3694b9bf86b4979e314",
+          "bytes": 113585,
+          "server_date": "Mon, 14 Dec 2026 10:25:13 GMT",
           "last_modified": null
         }
       ]
@@ -97921,7 +97954,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:10.729101+00:00",
+      "checked_at": "2026-12-14T10:25:12.087152+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2044000",
       "items": [
@@ -98001,7 +98034,7 @@
           "classes": {
             "plazcard": 4397,
             "coupe": 6394,
-            "lux": 23002
+            "lux": 24510
           }
         },
         {
@@ -98054,11 +98087,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2044000",
-          "retrieved_at": "2026-12-09T07:26:12.635655+00:00",
+          "retrieved_at": "2026-12-14T10:25:13.860939+00:00",
           "status": 200,
-          "sha256": "6535d926ff0bdd3eb04b75a8ba6613deae8eccf020a32b008afb7c8aad1e12be",
+          "sha256": "8644c1a8043ffb539f8f4775d08a50473de30418422196a16eca5296f7afee9d",
           "bytes": 4027,
-          "server_date": "Wed, 09 Dec 2026 07:26:12 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:13 GMT",
           "last_modified": null
         }
       ]
@@ -99283,7 +99316,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:08.104654+00:00",
+      "checked_at": "2026-12-14T10:25:09.244863+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Ekaterinburg/gorod_Sankt-Peterburg/",
       "items": [],
@@ -99292,11 +99325,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Ekaterinburg/gorod_Sankt-Peterburg/",
-          "retrieved_at": "2026-12-09T07:26:08.386441+00:00",
+          "retrieved_at": "2026-12-14T10:25:09.533567+00:00",
           "status": 200,
-          "sha256": "acf8ab76e13133717b3c8013751e1126ed9c7cf81c1fefbbb294bc608bb57c52",
-          "bytes": 112907,
-          "server_date": "Wed, 09 Dec 2026 07:26:08 GMT",
+          "sha256": "8e6b3346f924a405786e58f94416654342d4baef00ff8097c07aa1b7441a52de",
+          "bytes": 113006,
+          "server_date": "Mon, 14 Dec 2026 10:25:09 GMT",
           "last_modified": null
         }
       ]
@@ -99307,7 +99340,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:06.224137+00:00",
+      "checked_at": "2026-12-14T10:25:06.910290+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2004000",
       "items": [
@@ -99364,7 +99397,7 @@
           "departure": "19:06:00",
           "classes": {
             "plazcard": 6626,
-            "coupe": 9949
+            "coupe": 6396
           }
         },
         {
@@ -99384,11 +99417,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2004000",
-          "retrieved_at": "2026-12-09T07:26:08.100131+00:00",
+          "retrieved_at": "2026-12-14T10:25:09.240438+00:00",
           "status": 200,
-          "sha256": "700c6df44d7b7576417cabfc01974cc3af94aae1e30b72634c7fc4293ca46198",
+          "sha256": "6b12c56716f68be84cd105faa882cb6e6f8c808657efbc295562125beda83782",
           "bytes": 2272,
-          "server_date": "Wed, 09 Dec 2026 07:26:08 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:09 GMT",
           "last_modified": null
         }
       ]
@@ -99598,7 +99631,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:14.584181+00:00",
+      "checked_at": "2026-12-14T10:25:16.154081+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Ekaterinburg/gorod_Sochi/",
       "items": [],
@@ -99607,11 +99640,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Ekaterinburg/gorod_Sochi/",
-          "retrieved_at": "2026-12-09T07:26:14.925873+00:00",
+          "retrieved_at": "2026-12-14T10:25:16.435469+00:00",
           "status": 200,
-          "sha256": "af5a5527f9dea7502e43fc17700ad4388ce480a3b8587084b99ac60884318c08",
-          "bytes": 113859,
-          "server_date": "Wed, 09 Dec 2026 07:26:14 GMT",
+          "sha256": "177088351d817289dfc7e58a95a194ce8635f253976e3138b07cd737e8216682",
+          "bytes": 114262,
+          "server_date": "Mon, 14 Dec 2026 10:25:16 GMT",
           "last_modified": null
         }
       ]
@@ -99622,7 +99655,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:12.929189+00:00",
+      "checked_at": "2026-12-14T10:25:14.158412+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2064130",
       "items": [
@@ -99659,7 +99692,7 @@
           "classes": {
             "plazcard": 8778,
             "coupe": 11252,
-            "lux": 34749
+            "lux": 34872
           }
         },
         {
@@ -99670,7 +99703,7 @@
           "departure": "16:13:00",
           "classes": {
             "plazcard": 9241,
-            "coupe": 13098
+            "coupe": 13589
           }
         }
       ],
@@ -99679,11 +99712,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2064130",
-          "retrieved_at": "2026-12-09T07:26:14.579479+00:00",
+          "retrieved_at": "2026-12-14T10:25:16.149239+00:00",
           "status": 200,
-          "sha256": "1026791e8dcbd8e5cbb53b61f2217ec504ebf68ac7aa5282623c12316c870afc",
+          "sha256": "f746d16bf5b86f6ca668c67468aa1fe67dfa0bea48f1aa101e9136e444671bac",
           "bytes": 1575,
-          "server_date": "Wed, 09 Dec 2026 07:26:14 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:16 GMT",
           "last_modified": null
         }
       ]
@@ -107577,7 +107610,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:25.101116+00:00",
+      "checked_at": "2026-12-14T10:25:27.409454+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Kazan/gorod_Ekaterinburg/",
       "items": [
@@ -107585,7 +107618,7 @@
           "price": 3846,
           "provider": "Эком-Авто",
           "number": "10944",
-          "departure": "2026-12-06T09:55:00+03:00",
+          "departure": "2026-12-13T09:55:00+03:00",
           "departure_stop": "Автовокзал Казань-2 (Северный)",
           "arrival_stop": "Автовокзал Северный"
         }
@@ -107595,11 +107628,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Kazan/gorod_Ekaterinburg/",
-          "retrieved_at": "2026-12-09T07:26:25.689394+00:00",
+          "retrieved_at": "2026-12-14T10:25:27.690634+00:00",
           "status": 200,
-          "sha256": "d614bedf44d5c359e010badabea6f96c289dead08a3f587292f5d5c0427626a8",
-          "bytes": 142284,
-          "server_date": "Wed, 09 Dec 2026 07:26:25 GMT",
+          "sha256": "84a0df9fc77b503f4d8571ac5c3e78a70048b67d8139cbbc99ce589678f14feb",
+          "bytes": 145251,
+          "server_date": "Mon, 14 Dec 2026 10:25:27 GMT",
           "last_modified": null
         }
       ]
@@ -107610,7 +107643,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:23.859527+00:00",
+      "checked_at": "2026-12-14T10:25:24.560066+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2030000",
       "items": [
@@ -107623,7 +107656,7 @@
           "classes": {
             "plazcard": 1861,
             "coupe": 2269,
-            "lux": 19662
+            "lux": 19031
           }
         },
         {
@@ -107713,7 +107746,7 @@
           "departure": "00:46:00",
           "classes": {
             "plazcard": 2902,
-            "coupe": 4297,
+            "coupe": 4388,
             "lux": 12820
           }
         },
@@ -107726,7 +107759,7 @@
           "classes": {
             "plazcard": 2902,
             "coupe": 4508,
-            "lux": 16668
+            "lux": 17600
           }
         },
         {
@@ -107741,17 +107774,6 @@
           }
         },
         {
-          "train": "076С",
-          "name": "Таврия",
-          "firm": false,
-          "hours": 13.5,
-          "departure": "00:46:00",
-          "classes": {
-            "plazcard": 4134,
-            "coupe": 8166
-          }
-        },
-        {
           "train": "114Ц",
           "name": "",
           "firm": false,
@@ -107759,7 +107781,7 @@
           "departure": "14:20:00",
           "classes": {
             "plazcard": 2994,
-            "coupe": 6750
+            "coupe": 6724
           }
         },
         {
@@ -107790,11 +107812,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2030000",
-          "retrieved_at": "2026-12-09T07:26:25.095739+00:00",
+          "retrieved_at": "2026-12-14T10:25:27.403916+00:00",
           "status": 200,
-          "sha256": "a90377b851102f047f9feb9f4775ac25a683b1152347bcec96fcfd42992f7439",
-          "bytes": 5525,
-          "server_date": "Wed, 09 Dec 2026 07:26:25 GMT",
+          "sha256": "fee27ffb22626f520cb1cf833f6341f194484fa7894dcfdd6f2262f43fc3c4ba",
+          "bytes": 5162,
+          "server_date": "Mon, 14 Dec 2026 10:25:27 GMT",
           "last_modified": null
         }
       ]
@@ -108134,7 +108156,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:34.565014+00:00",
+      "checked_at": "2026-12-14T10:25:35.998314+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Kazan/gorod_Kaliningrad/",
       "status": "source_page_missing",
@@ -108143,11 +108165,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Kazan/gorod_Kaliningrad/",
-          "retrieved_at": "2026-12-09T07:26:35.407899+00:00",
+          "retrieved_at": "2026-12-14T10:25:36.744508+00:00",
           "status": 404,
-          "sha256": "9a863062912e04d3000cb8be370b0bd9c5b3aaa3b1fa172496825cecf439c8f7",
-          "bytes": 68447,
-          "server_date": "Wed, 09 Dec 2026 07:26:35 GMT",
+          "sha256": "37fd88e2f1f90574989116f7a1750b8e0c491720f3064076e2874597fdb61f50",
+          "bytes": 68152,
+          "server_date": "Mon, 14 Dec 2026 10:25:36 GMT",
           "last_modified": null
         }
       ]
@@ -108158,7 +108180,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:32.527009+00:00",
+      "checked_at": "2026-12-14T10:25:34.521576+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2058000",
       "items": [],
@@ -108167,11 +108189,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2058000",
-          "retrieved_at": "2026-12-09T07:26:34.559447+00:00",
+          "retrieved_at": "2026-12-14T10:25:35.992559+00:00",
           "status": 200,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "bytes": 2,
-          "server_date": "Wed, 09 Dec 2026 07:26:34 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:35 GMT",
           "last_modified": null
         }
       ]
@@ -108696,7 +108718,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:32.232431+00:00",
+      "checked_at": "2026-12-14T10:25:33.679459+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Kazan/gorod_Mineralnye-Vody/",
       "items": [],
@@ -108705,11 +108727,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Kazan/gorod_Mineralnye-Vody/",
-          "retrieved_at": "2026-12-09T07:26:32.511988+00:00",
+          "retrieved_at": "2026-12-14T10:25:34.506748+00:00",
           "status": 200,
-          "sha256": "c0dcc1dad60239dce33bcfd147507d0afc53a9d4ae13bfe4d1178760ede26b13",
-          "bytes": 142430,
-          "server_date": "Wed, 09 Dec 2026 07:26:32 GMT",
+          "sha256": "5dc6359be2ce6e45137b48e6415120db7f80f57da377bd26c4544da9bf9adfc4",
+          "bytes": 142833,
+          "server_date": "Mon, 14 Dec 2026 10:25:34 GMT",
           "last_modified": null
         }
       ]
@@ -108720,7 +108742,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:30.007515+00:00",
+      "checked_at": "2026-12-14T10:25:32.627815+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2064170",
       "items": [
@@ -108754,7 +108776,7 @@
           "hours": 41.2,
           "departure": "11:50:00",
           "classes": {
-            "plazcard": 5302,
+            "plazcard": 3209,
             "coupe": 6373
           }
         }
@@ -108764,11 +108786,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2064170",
-          "retrieved_at": "2026-12-09T07:26:32.226849+00:00",
+          "retrieved_at": "2026-12-14T10:25:33.673681+00:00",
           "status": 200,
-          "sha256": "5ca5939a08f9b29d1ae6c13a8090b0e4549f0e6380f68f25bdd9100dd44e413b",
+          "sha256": "eb551862a6dac5a8cb1f8e298d23f10f835ff52a0364e81b7ba06529380d300c",
           "bytes": 1161,
-          "server_date": "Wed, 09 Dec 2026 07:26:32 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:33 GMT",
           "last_modified": null
         }
       ]
@@ -108844,7 +108866,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:20.769141+00:00",
+      "checked_at": "2026-12-14T10:25:22.468742+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Kazan/gorod_Moskva/",
       "items": [
@@ -108852,31 +108874,31 @@
           "price": 3966,
           "provider": "ТК АКМА",
           "number": "4328",
-          "departure": "2026-12-09T16:00:00+03:00",
+          "departure": "2026-12-13T16:00:00+03:00",
           "departure_stop": "Автовокзал Казань-2 (Северный)",
           "arrival_stop": "Автовокзал Котельники"
         },
         {
-          "price": 2644,
+          "price": 2404,
           "provider": "Транспортный Мир",
           "number": "9466",
-          "departure": "2026-12-09T19:00:00+03:00",
+          "departure": "2026-12-13T19:00:00+03:00",
           "departure_stop": "Ж/д станция Восстание",
           "arrival_stop": "Автовокзал Котельники"
         },
         {
-          "price": 3723,
+          "price": 3633,
           "provider": "Транспортный Мир",
           "number": "8819",
-          "departure": "2026-12-09T19:00:00+03:00",
+          "departure": "2026-12-13T19:00:00+03:00",
           "departure_stop": "Автовокзал Казань-2 (Северный)",
           "arrival_stop": "Автовокзал Центральный (Щёлковский)"
         },
         {
-          "price": 3822,
+          "price": 3730,
           "provider": "Амельченко А.С.",
           "number": "2972",
-          "departure": "2026-12-09T19:50:00+03:00",
+          "departure": "2026-12-13T19:50:00+03:00",
           "departure_stop": "Автовокзал Столичный (Центральный)",
           "arrival_stop": "Автовокзал Котельники"
         },
@@ -108884,23 +108906,23 @@
           "price": 3360,
           "provider": "Амельченко А.С.",
           "number": "2972",
-          "departure": "2026-12-09T20:00:00+03:00",
+          "departure": "2026-12-13T20:00:00+03:00",
           "departure_stop": "Автовокзал Восточный",
           "arrival_stop": "Автовокзал Котельники"
         },
         {
-          "price": 3756,
+          "price": 3665,
           "provider": "ДенЛеДа",
           "number": "9035",
-          "departure": "2026-12-09T21:00:00+03:00",
+          "departure": "2026-12-13T21:00:00+03:00",
           "departure_stop": "Автовокзал Восточный",
           "arrival_stop": "Автовокзал Центральный (Щёлковский)"
         },
         {
-          "price": 3822,
+          "price": 3730,
           "provider": "ДенЛеДа",
           "number": "9242",
-          "departure": "2026-12-09T03:40:00+03:00",
+          "departure": "2026-12-13T03:40:00+03:00",
           "departure_stop": "Автовокзал Казань-2 (Северный)",
           "arrival_stop": "Автовокзал Центральный (Щёлковский)"
         }
@@ -108910,11 +108932,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Kazan/gorod_Moskva/",
-          "retrieved_at": "2026-12-09T07:26:21.927600+00:00",
+          "retrieved_at": "2026-12-14T10:25:22.883249+00:00",
           "status": 200,
-          "sha256": "80aabbba1df09a36b0aa7cfec22c6dbe917f231469fd7df4f0ba7adecd1d6b22",
-          "bytes": 349701,
-          "server_date": "Wed, 09 Dec 2026 07:26:21 GMT",
+          "sha256": "05fb412d101f6337dbf34d523138f06234bdf19867cb8d87848aeb0ad333a22f",
+          "bytes": 353418,
+          "server_date": "Mon, 14 Dec 2026 10:25:22 GMT",
           "last_modified": null
         }
       ]
@@ -108925,7 +108947,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:20.336082+00:00",
+      "checked_at": "2026-12-14T10:25:20.812338+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2000000",
       "items": [
@@ -108949,7 +108971,7 @@
           "departure": "22:15:00",
           "classes": {
             "sedentary": 2728,
-            "coupe": 2137,
+            "coupe": 2130,
             "lux": 8128
           }
         },
@@ -109005,7 +109027,18 @@
           "departure": "00:10:00",
           "classes": {
             "plazcard": 2028,
-            "coupe": 4220
+            "coupe": 2458
+          }
+        },
+        {
+          "train": "117Н",
+          "name": "",
+          "firm": false,
+          "hours": 12.7,
+          "departure": "16:29:00",
+          "classes": {
+            "plazcard": 1683,
+            "coupe": 2137
           }
         },
         {
@@ -109016,7 +109049,7 @@
           "departure": "18:27:00",
           "classes": {
             "plazcard": 2422,
-            "coupe": 4708
+            "coupe": 3663
           }
         },
         {
@@ -109027,7 +109060,7 @@
           "departure": "19:58:00",
           "classes": {
             "plazcard": 2442,
-            "coupe": 4701
+            "coupe": 2749
           }
         },
         {
@@ -109060,7 +109093,7 @@
           "departure": "15:00:00",
           "classes": {
             "plazcard": 2028,
-            "coupe": 4220
+            "coupe": 2458
           }
         },
         {
@@ -109070,9 +109103,9 @@
           "hours": 16.4,
           "departure": "23:35:00",
           "classes": {
-            "plazcard": 3123,
-            "coupe": 3536,
-            "lux": 11967
+            "plazcard": 2990,
+            "coupe": 2008,
+            "lux": 8845
           }
         },
         {
@@ -109096,8 +109129,8 @@
           "classes": {
             "sedentary": 1778,
             "plazcard": 1683,
-            "coupe": 3070,
-            "lux": 8910
+            "coupe": 2298,
+            "lux": 8529
           }
         },
         {
@@ -109108,8 +109141,8 @@
           "departure": "21:53:00",
           "classes": {
             "plazcard": 1683,
-            "coupe": 3024,
-            "lux": 10707
+            "coupe": 2458,
+            "lux": 9689
           }
         },
         {
@@ -109120,7 +109153,7 @@
           "departure": "05:30:00",
           "classes": {
             "plazcard": 2045,
-            "coupe": 4220
+            "coupe": 2458
           }
         }
       ],
@@ -109129,11 +109162,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2000000",
-          "retrieved_at": "2026-12-09T07:26:20.764068+00:00",
+          "retrieved_at": "2026-12-14T10:25:22.463491+00:00",
           "status": 200,
-          "sha256": "f740278659e62e9701fe8c700203c7747ab26195e9cac8c31687734c46dfba12",
-          "bytes": 6330,
-          "server_date": "Wed, 09 Dec 2026 07:26:20 GMT",
+          "sha256": "107c7ea520d1bcc06a4c6708e91ee4a88a45e750758bd343e24924e6aec37252",
+          "bytes": 6679,
+          "server_date": "Mon, 14 Dec 2026 10:25:22 GMT",
           "last_modified": null
         }
       ]
@@ -109363,7 +109396,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:27.034140+00:00",
+      "checked_at": "2026-12-14T10:25:29.855723+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Kazan/gorod_Novosibirsk/",
       "status": "source_page_missing",
@@ -109372,11 +109405,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Kazan/gorod_Novosibirsk/",
-          "retrieved_at": "2026-12-09T07:26:28.272074+00:00",
+          "retrieved_at": "2026-12-14T10:25:30.592759+00:00",
           "status": 404,
-          "sha256": "9e5c4193082d86de2e3787d5bc9901c26f688b2b17c7e5430445865eeb269f40",
-          "bytes": 68430,
-          "server_date": "Wed, 09 Dec 2026 07:26:28 GMT",
+          "sha256": "92676925b4cf9e6d66fc3f6886783d36969c2e030afe3de7f8feb30361e38129",
+          "bytes": 68139,
+          "server_date": "Mon, 14 Dec 2026 10:25:30 GMT",
           "last_modified": null
         }
       ]
@@ -109387,7 +109420,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:25.705067+00:00",
+      "checked_at": "2026-12-14T10:25:27.706093+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2044000",
       "items": [
@@ -109434,7 +109467,7 @@
           "classes": {
             "plazcard": 6366,
             "coupe": 11403,
-            "lux": 30689
+            "lux": 32710
           }
         },
         {
@@ -109454,11 +109487,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2044000",
-          "retrieved_at": "2026-12-09T07:26:27.027530+00:00",
+          "retrieved_at": "2026-12-14T10:25:29.850085+00:00",
           "status": 200,
-          "sha256": "1dc1ea2ffffa3b86272b1e852f9e4e7fadacfa819ae161d06d853fe8334c1dfa",
+          "sha256": "8a6e5de7276589843c45100070a6fe12f591dbb192207e97917330bdd5cf277e",
           "bytes": 1890,
-          "server_date": "Wed, 09 Dec 2026 07:26:27 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:29 GMT",
           "last_modified": null
         }
       ]
@@ -110420,7 +110453,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:22.851609+00:00",
+      "checked_at": "2026-12-14T10:25:24.266076+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Kazan/gorod_Sankt-Peterburg/",
       "items": [],
@@ -110429,11 +110462,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Kazan/gorod_Sankt-Peterburg/",
-          "retrieved_at": "2026-12-09T07:26:23.844700+00:00",
+          "retrieved_at": "2026-12-14T10:25:24.545886+00:00",
           "status": 200,
-          "sha256": "ab4fef8c933c54192f2f961453103cc45b561d4f4401dc069380239ab007326a",
-          "bytes": 144210,
-          "server_date": "Wed, 09 Dec 2026 07:26:23 GMT",
+          "sha256": "1ccab3d081209a8508c72598547217814d39be9c31238d67c52e5e0e4bcfd39c",
+          "bytes": 144309,
+          "server_date": "Mon, 14 Dec 2026 10:25:24 GMT",
           "last_modified": null
         }
       ]
@@ -110444,7 +110477,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:21.953143+00:00",
+      "checked_at": "2026-12-14T10:25:22.907998+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2004000",
       "items": [
@@ -110468,7 +110501,7 @@
           "departure": "18:27:00",
           "classes": {
             "plazcard": 3384,
-            "coupe": 6099
+            "coupe": 5333
           }
         },
         {
@@ -110479,7 +110512,7 @@
           "departure": "19:58:00",
           "classes": {
             "plazcard": 3516,
-            "coupe": 6423
+            "coupe": 3551
           }
         }
       ],
@@ -110488,11 +110521,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2004000",
-          "retrieved_at": "2026-12-09T07:26:22.846533+00:00",
+          "retrieved_at": "2026-12-14T10:25:24.260780+00:00",
           "status": 200,
-          "sha256": "a8336b0b80985684d976380e009f4608eb606e67cce549f376bb4a95db342181",
+          "sha256": "bbd7088ee01023b474a81486c8d9a3b43f85da46bad4586b76733ce9915d875b",
           "bytes": 1171,
-          "server_date": "Wed, 09 Dec 2026 07:26:22 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:24 GMT",
           "last_modified": null
         }
       ]
@@ -110700,7 +110733,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:29.715359+00:00",
+      "checked_at": "2026-12-14T10:25:31.776936+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Kazan/gorod_Sochi/",
       "items": [],
@@ -110709,11 +110742,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Kazan/gorod_Sochi/",
-          "retrieved_at": "2026-12-09T07:26:29.993179+00:00",
+          "retrieved_at": "2026-12-14T10:25:32.613615+00:00",
           "status": 200,
-          "sha256": "d458f17e4ac659c5e6abfcfc87f3efa1b4efd6483eebcbb4676c5ff9fb590c7e",
-          "bytes": 129535,
-          "server_date": "Wed, 09 Dec 2026 07:26:29 GMT",
+          "sha256": "71eff491aa5f25629a932283828397b7210921ff8dfa95957d6e7012f3684914",
+          "bytes": 131515,
+          "server_date": "Mon, 14 Dec 2026 10:25:32 GMT",
           "last_modified": null
         }
       ]
@@ -110724,7 +110757,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:28.277422+00:00",
+      "checked_at": "2026-12-14T10:25:30.598366+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2064130",
       "items": [
@@ -110782,7 +110815,7 @@
           "departure": "14:00:00",
           "classes": {
             "plazcard": 5778,
-            "coupe": 5967,
+            "coupe": 5327,
             "lux": 22769
           }
         }
@@ -110792,11 +110825,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2060615&term2=2064130",
-          "retrieved_at": "2026-12-09T07:26:29.709772+00:00",
+          "retrieved_at": "2026-12-14T10:25:31.771256+00:00",
           "status": 200,
-          "sha256": "255db8cb8d5b7cafe088810a25632f10e17916e6cb69b7b97ed76fc7ae539b32",
+          "sha256": "e96966776a8bc17f9f33605ccd5dc4faddef20a65575027d43be75104a4c1c97",
           "bytes": 1922,
-          "server_date": "Wed, 09 Dec 2026 07:26:29 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:31 GMT",
           "last_modified": null
         }
       ]
@@ -112888,7 +112921,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:26.624288+00:00",
+      "checked_at": "2026-12-14T10:26:30.821931+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Kaliningrad/gorod_Ekaterinburg/",
       "status": "source_page_missing",
@@ -112897,11 +112930,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Kaliningrad/gorod_Ekaterinburg/",
-          "retrieved_at": "2026-12-09T07:27:27.390874+00:00",
+          "retrieved_at": "2026-12-14T10:26:31.622668+00:00",
           "status": 404,
-          "sha256": "8170d51d4d231383af6383d6b909fd3362e272dc6c7a5d0782d15f4e7429c972",
-          "bytes": 68928,
-          "server_date": "Wed, 09 Dec 2026 07:27:27 GMT",
+          "sha256": "ee87c1b7ad1b3cb9551e4f6a0b1a4e3727efbcfa920e2383f3787609f77bcf8d",
+          "bytes": 68985,
+          "server_date": "Mon, 14 Dec 2026 10:26:31 GMT",
           "last_modified": null
         }
       ]
@@ -112912,7 +112945,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:24.732422+00:00",
+      "checked_at": "2026-12-14T10:26:28.713809+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2058000&term2=2030000",
       "items": [],
@@ -112921,11 +112954,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2058000&term2=2030000",
-          "retrieved_at": "2026-12-09T07:27:26.616626+00:00",
+          "retrieved_at": "2026-12-14T10:26:30.814017+00:00",
           "status": 200,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "bytes": 2,
-          "server_date": "Wed, 09 Dec 2026 07:27:26 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:30 GMT",
           "last_modified": null
         }
       ]
@@ -113120,7 +113153,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:28.855517+00:00",
+      "checked_at": "2026-12-14T10:26:33.216480+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Kaliningrad/gorod_Kazan/",
       "status": "source_page_missing",
@@ -113129,11 +113162,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Kaliningrad/gorod_Kazan/",
-          "retrieved_at": "2026-12-09T07:27:29.576168+00:00",
+          "retrieved_at": "2026-12-14T10:26:34.006314+00:00",
           "status": 404,
-          "sha256": "45ffd225797c9612cd19f9d8c9ee4dac1ce5fc7edcc8afd23e1eeb638fb57914",
-          "bytes": 68089,
-          "server_date": "Wed, 09 Dec 2026 07:27:29 GMT",
+          "sha256": "30e820c824b44289f8eb9e98f57ff50aa52dac50d32bf424e32a3b2d22ec2452",
+          "bytes": 68146,
+          "server_date": "Mon, 14 Dec 2026 10:26:33 GMT",
           "last_modified": null
         }
       ]
@@ -113144,7 +113177,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:27.399711+00:00",
+      "checked_at": "2026-12-14T10:26:31.630771+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2058000&term2=2060615",
       "items": [],
@@ -113153,11 +113186,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2058000&term2=2060615",
-          "retrieved_at": "2026-12-09T07:27:28.847888+00:00",
+          "retrieved_at": "2026-12-14T10:26:33.208431+00:00",
           "status": 200,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "bytes": 2,
-          "server_date": "Wed, 09 Dec 2026 07:27:28 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:33 GMT",
           "last_modified": null
         }
       ]
@@ -113531,7 +113564,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:35.532264+00:00",
+      "checked_at": "2026-12-14T10:26:39.622360+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Kaliningrad/gorod_Mineralnye-Vody/",
       "status": "source_page_missing",
@@ -113540,11 +113573,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Kaliningrad/gorod_Mineralnye-Vody/",
-          "retrieved_at": "2026-12-09T07:27:36.857474+00:00",
+          "retrieved_at": "2026-12-14T10:26:40.906155+00:00",
           "status": 404,
-          "sha256": "ebc277d9b5439a5517fd8bf9ebb4799212772b6c88a777c04aff2b072da96b53",
-          "bytes": 68782,
-          "server_date": "Wed, 09 Dec 2026 07:27:36 GMT",
+          "sha256": "0a224a16044581200e62266554d69dd18ecac7a67fca35c75bd458835799dc20",
+          "bytes": 68839,
+          "server_date": "Mon, 14 Dec 2026 10:26:40 GMT",
           "last_modified": null
         }
       ]
@@ -113555,7 +113588,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:34.682665+00:00",
+      "checked_at": "2026-12-14T10:26:38.327246+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2058000&term2=2064170",
       "items": [],
@@ -113564,11 +113597,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2058000&term2=2064170",
-          "retrieved_at": "2026-12-09T07:27:35.524416+00:00",
+          "retrieved_at": "2026-12-14T10:26:39.614159+00:00",
           "status": 200,
           "sha256": "6db1e98d8706fb9c0efe1610a5233a8f4ab9e545379d92253dff7702aae7b245",
           "bytes": 61,
-          "server_date": "Wed, 09 Dec 2026 07:27:35 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:39 GMT",
           "last_modified": null
         }
       ]
@@ -113651,7 +113684,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:22.051100+00:00",
+      "checked_at": "2026-12-14T10:26:26.263543+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Kaliningrad/gorod_Moskva/",
       "items": [],
@@ -113660,11 +113693,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Kaliningrad/gorod_Moskva/",
-          "retrieved_at": "2026-12-09T07:27:22.792387+00:00",
+          "retrieved_at": "2026-12-14T10:26:26.891589+00:00",
           "status": 200,
-          "sha256": "7284d365ef73832efca5f0120f7a81e0d56880c7f9dec2712b14ff08955fb02b",
-          "bytes": 112871,
-          "server_date": "Wed, 09 Dec 2026 07:27:22 GMT",
+          "sha256": "6e90349293cbe7210550148bca96e371235f918939c49b7a06e1305db9758c24",
+          "bytes": 114991,
+          "server_date": "Mon, 14 Dec 2026 10:26:26 GMT",
           "last_modified": null
         }
       ]
@@ -113675,7 +113708,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:21.257415+00:00",
+      "checked_at": "2026-12-14T10:26:25.171607+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2058000&term2=2000000",
       "items": [],
@@ -113684,11 +113717,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2058000&term2=2000000",
-          "retrieved_at": "2026-12-09T07:27:22.043587+00:00",
+          "retrieved_at": "2026-12-14T10:26:26.255716+00:00",
           "status": 200,
           "sha256": "a598952425d64192b03a8049c0bdc03fb260c3148689a57a95d9dca4891dcae4",
           "bytes": 61,
-          "server_date": "Wed, 09 Dec 2026 07:27:22 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:26 GMT",
           "last_modified": null
         }
       ]
@@ -113829,7 +113862,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:30.627910+00:00",
+      "checked_at": "2026-12-14T10:26:35.442131+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Kaliningrad/gorod_Novosibirsk/",
       "status": "source_page_missing",
@@ -113838,11 +113871,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Kaliningrad/gorod_Novosibirsk/",
-          "retrieved_at": "2026-12-09T07:27:32.403653+00:00",
+          "retrieved_at": "2026-12-14T10:26:36.243322+00:00",
           "status": 404,
-          "sha256": "e67cf5b4781b70c63355234bfce54127e0249815875a511429773a38d215b80b",
-          "bytes": 68574,
-          "server_date": "Wed, 09 Dec 2026 07:27:32 GMT",
+          "sha256": "97d6ad11198332d01f8d4f877150e607d48317209621ddb39235811bc3052940",
+          "bytes": 68629,
+          "server_date": "Mon, 14 Dec 2026 10:26:36 GMT",
           "last_modified": null
         }
       ]
@@ -113853,7 +113886,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:29.583769+00:00",
+      "checked_at": "2026-12-14T10:26:34.014318+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2058000&term2=2044000",
       "items": [],
@@ -113862,11 +113895,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2058000&term2=2044000",
-          "retrieved_at": "2026-12-09T07:27:30.620301+00:00",
+          "retrieved_at": "2026-12-14T10:26:35.433933+00:00",
           "status": 200,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "bytes": 2,
-          "server_date": "Wed, 09 Dec 2026 07:27:30 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:35 GMT",
           "last_modified": null
         }
       ]
@@ -114465,7 +114498,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:24.433736+00:00",
+      "checked_at": "2026-12-14T10:26:28.417210+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Kaliningrad/gorod_Sankt-Peterburg/",
       "items": [],
@@ -114474,11 +114507,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Kaliningrad/gorod_Sankt-Peterburg/",
-          "retrieved_at": "2026-12-09T07:27:24.716757+00:00",
+          "retrieved_at": "2026-12-14T10:26:28.698077+00:00",
           "status": 200,
-          "sha256": "ec26eb5dbdaebec2604ea3fdaf30ef70955bce8c2f6d0260f681db36bd7a9dfa",
-          "bytes": 106868,
-          "server_date": "Wed, 09 Dec 2026 07:27:24 GMT",
+          "sha256": "21e65cddd15c69fbc897dbd0dcf87cc634c821fcdc072dd86d5971aadba484f0",
+          "bytes": 108290,
+          "server_date": "Mon, 14 Dec 2026 10:26:28 GMT",
           "last_modified": null
         }
       ]
@@ -114489,7 +114522,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:22.808264+00:00",
+      "checked_at": "2026-12-14T10:26:26.907450+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2058000&term2=2004000",
       "items": [],
@@ -114498,11 +114531,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2058000&term2=2004000",
-          "retrieved_at": "2026-12-09T07:27:24.426089+00:00",
+          "retrieved_at": "2026-12-14T10:26:28.409200+00:00",
           "status": 200,
           "sha256": "c6759a67abdf5a042507c202546725216c9c384fc9afc1e4891663a4ec23a48a",
           "bytes": 61,
-          "server_date": "Wed, 09 Dec 2026 07:27:24 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:28 GMT",
           "last_modified": null
         }
       ]
@@ -114644,7 +114677,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:33.275686+00:00",
+      "checked_at": "2026-12-14T10:26:37.255979+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Kaliningrad/gorod_Sochi/",
       "status": "source_page_missing",
@@ -114653,11 +114686,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Kaliningrad/gorod_Sochi/",
-          "retrieved_at": "2026-12-09T07:27:34.674882+00:00",
+          "retrieved_at": "2026-12-14T10:26:38.319131+00:00",
           "status": 404,
-          "sha256": "64cc78009bec212510132207aeeba428f802583c6845f7d03f82cb2bb00c93f2",
-          "bytes": 67954,
-          "server_date": "Wed, 09 Dec 2026 07:27:34 GMT",
+          "sha256": "41b7a10ddfe3c0a3263e964f17ca337457f9a4f50952167f9932800922eb2166",
+          "bytes": 68351,
+          "server_date": "Mon, 14 Dec 2026 10:26:38 GMT",
           "last_modified": null
         }
       ]
@@ -114668,7 +114701,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:32.411294+00:00",
+      "checked_at": "2026-12-14T10:26:36.251397+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2058000&term2=2064130",
       "items": [],
@@ -114677,11 +114710,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2058000&term2=2064130",
-          "retrieved_at": "2026-12-09T07:27:33.267935+00:00",
+          "retrieved_at": "2026-12-14T10:26:37.247878+00:00",
           "status": 200,
           "sha256": "51ee9b3e00783db40ed9e76535186f1011c79246d0be0c6b01a3ad556b8181f5",
           "bytes": 61,
-          "server_date": "Wed, 09 Dec 2026 07:27:33 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:37 GMT",
           "last_modified": null
         }
       ]
@@ -143144,7 +143177,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:11.890946+00:00",
+      "checked_at": "2026-12-14T10:26:15.240921+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Mineralnye-Vody/gorod_Ekaterinburg/",
       "items": [],
@@ -143153,11 +143186,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Mineralnye-Vody/gorod_Ekaterinburg/",
-          "retrieved_at": "2026-12-09T07:27:12.169320+00:00",
+          "retrieved_at": "2026-12-14T10:26:15.520582+00:00",
           "status": 200,
-          "sha256": "70aaca2d589030288e8456037cd7b3033edce80d4d6d684bdb945a62648d228c",
-          "bytes": 118636,
-          "server_date": "Wed, 09 Dec 2026 07:27:11 GMT",
+          "sha256": "4b5f4eb5142f819cd6f4bb31e2fe3ac44a6757d2063d40b161ef6d067a6ce860",
+          "bytes": 120474,
+          "server_date": "Mon, 14 Dec 2026 10:26:15 GMT",
           "last_modified": null
         }
       ]
@@ -143168,7 +143201,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:10.075823+00:00",
+      "checked_at": "2026-12-14T10:26:13.667790+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064170&term2=2030000",
       "items": [
@@ -143189,11 +143222,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064170&term2=2030000",
-          "retrieved_at": "2026-12-09T07:27:11.883684+00:00",
+          "retrieved_at": "2026-12-14T10:26:15.233403+00:00",
           "status": 200,
           "sha256": "c9e7519083df1c799c73e243cd8236419f0f3ef65893219cabd1364ef911d7f6",
           "bytes": 426,
-          "server_date": "Wed, 09 Dec 2026 07:27:11 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:15 GMT",
           "last_modified": null
         }
       ]
@@ -143245,7 +143278,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:13.739062+00:00",
+      "checked_at": "2026-12-14T10:26:17.482907+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Mineralnye-Vody/gorod_Kazan/",
       "items": [],
@@ -143254,11 +143287,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Mineralnye-Vody/gorod_Kazan/",
-          "retrieved_at": "2026-12-09T07:27:14.016034+00:00",
+          "retrieved_at": "2026-12-14T10:26:17.767011+00:00",
           "status": 200,
-          "sha256": "c04501dfa5572b48d3b201265f55fe12c19487e9d6a0f41b74a42b05b1d4ec05",
-          "bytes": 160849,
-          "server_date": "Wed, 09 Dec 2026 07:27:13 GMT",
+          "sha256": "867876703ee34d8d244eb675b7323ec1c9850d6f3db84397daa786bc141d35d1",
+          "bytes": 160948,
+          "server_date": "Mon, 14 Dec 2026 10:26:17 GMT",
           "last_modified": null
         }
       ]
@@ -143269,7 +143302,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:12.185128+00:00",
+      "checked_at": "2026-12-14T10:26:15.536196+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064170&term2=2060615",
       "items": [
@@ -143313,11 +143346,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064170&term2=2060615",
-          "retrieved_at": "2026-12-09T07:27:13.731665+00:00",
+          "retrieved_at": "2026-12-14T10:26:17.475260+00:00",
           "status": 200,
           "sha256": "ef561e790243b10dd4e11b763e8a22d70f37b8ab6073bb18dfb4d76aa301d1a2",
           "bytes": 1160,
-          "server_date": "Wed, 09 Dec 2026 07:27:13 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:17 GMT",
           "last_modified": null
         }
       ]
@@ -143328,7 +143361,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:20.465435+00:00",
+      "checked_at": "2026-12-14T10:26:24.405484+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Mineralnye-Vody/gorod_Kaliningrad/",
       "status": "source_page_missing",
@@ -143337,11 +143370,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Mineralnye-Vody/gorod_Kaliningrad/",
-          "retrieved_at": "2026-12-09T07:27:21.249897+00:00",
+          "retrieved_at": "2026-12-14T10:26:25.163811+00:00",
           "status": 404,
-          "sha256": "00221289af912a140966f95d184d5bafcbeb68fb50af6ac7aeddc57430a4059e",
-          "bytes": 69136,
-          "server_date": "Wed, 09 Dec 2026 07:27:21 GMT",
+          "sha256": "8bd7d68328bbf0b831f3b5a30900740e276262104bc7cc73369a872e8495fe38",
+          "bytes": 68833,
+          "server_date": "Mon, 14 Dec 2026 10:26:25 GMT",
           "last_modified": null
         }
       ]
@@ -143352,7 +143385,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:18.564575+00:00",
+      "checked_at": "2026-12-14T10:26:22.794830+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064170&term2=2058000",
       "items": [],
@@ -143361,11 +143394,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064170&term2=2058000",
-          "retrieved_at": "2026-12-09T07:27:20.457983+00:00",
+          "retrieved_at": "2026-12-14T10:26:24.397652+00:00",
           "status": 200,
           "sha256": "76956b3481e5c89b61682a3ced350e1e60825aa0d97067fb760db59854f97bfa",
           "bytes": 61,
-          "server_date": "Wed, 09 Dec 2026 07:27:20 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:24 GMT",
           "last_modified": null
         }
       ]
@@ -143490,7 +143523,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:07.101365+00:00",
+      "checked_at": "2026-12-14T10:26:11.445769+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Mineralnye-Vody/gorod_Moskva/",
       "items": [
@@ -143498,103 +143531,103 @@
           "price": 5623,
           "provider": "Белицкая Е.В.",
           "number": null,
-          "departure": "2026-12-06T10:25:00+03:00",
+          "departure": "2026-12-13T10:25:00+03:00",
           "departure_stop": "Автовокзал Новый",
           "arrival_stop": "Международный автовокзал Саларьево"
         },
         {
-          "price": 5387,
+          "price": 6396,
           "provider": "Кожаев А.Т.",
           "number": null,
-          "departure": "2026-12-06T11:05:00+03:00",
+          "departure": "2026-12-13T11:05:00+03:00",
           "departure_stop": "ост. Красный Пахарь (магазин Мир Техники, Автомолл)",
           "arrival_stop": "метро Лесопарковая"
         },
         {
-          "price": 5387,
+          "price": 6396,
           "provider": "BUStour23",
           "number": null,
-          "departure": "2026-12-06T11:15:00+03:00",
+          "departure": "2026-12-13T11:15:00+03:00",
           "departure_stop": "ост. Красный Пахарь",
           "arrival_stop": "Автовокзал Котельники"
         },
         {
-          "price": 3745,
+          "price": 5500,
           "provider": "Евротранс",
           "number": null,
-          "departure": "2026-12-06T12:10:00+03:00",
+          "departure": "2026-12-13T12:10:00+03:00",
           "departure_stop": "ост. Автосервис Кавказ",
           "arrival_stop": "Международный автовокзал Саларьево"
         },
         {
-          "price": 5387,
+          "price": 6396,
           "provider": "Щербаков Д.Д.",
           "number": null,
-          "departure": "2026-12-06T19:30:00+03:00",
+          "departure": "2026-12-13T19:30:00+03:00",
           "departure_stop": "ост. Красный Пахарь",
           "arrival_stop": "ТЦ Люблино"
         },
         {
-          "price": 5387,
+          "price": 6396,
           "provider": "Насиров М.М.",
           "number": null,
-          "departure": "2026-12-06T20:52:00+03:00",
+          "departure": "2026-12-13T20:52:00+03:00",
           "departure_stop": "ост. Красный Пахарь",
           "arrival_stop": "ост. Метро Лесопарковая"
         },
         {
-          "price": 5387,
+          "price": 6396,
           "provider": "Баслаинс",
           "number": "1929 ",
-          "departure": "2026-12-06T22:30:00+03:00",
+          "departure": "2026-12-13T22:30:00+03:00",
           "departure_stop": "Автовокзал Новый",
           "arrival_stop": "м. Котельники, ТЦ Грант"
         },
         {
-          "price": 5387,
+          "price": 6396,
           "provider": "Форсаж Авиа",
           "number": null,
-          "departure": "2026-12-06T07:00:00+03:00",
+          "departure": "2026-12-13T07:00:00+03:00",
           "departure_stop": "магазин Магнит",
           "arrival_stop": "трасса М-4 Дон, 33-й километр"
         },
         {
-          "price": 5387,
+          "price": 6396,
           "provider": "Авазар Бус",
           "number": null,
-          "departure": "2026-12-06T08:00:00+03:00",
+          "departure": "2026-12-13T08:00:00+03:00",
           "departure_stop": "АЗС Роснефть № 111, развилка перед аэропортом",
           "arrival_stop": "трасса М-4 Дон, 33-й километр"
         },
         {
-          "price": 5387,
+          "price": 6396,
           "provider": "Бус Вояж",
           "number": null,
-          "departure": "2026-12-06T08:00:00+03:00",
+          "departure": "2026-12-13T08:00:00+03:00",
           "departure_stop": "магазин Магнит (парковка у автовокзала)",
           "arrival_stop": "кафе KFC (д. Калиновка)"
         },
         {
-          "price": 5387,
+          "price": 6396,
           "provider": "Форсаж Авиа",
           "number": null,
-          "departure": "2026-12-06T08:00:00+03:00",
+          "departure": "2026-12-13T08:00:00+03:00",
           "departure_stop": "магазин Магнит",
           "arrival_stop": "трасса М-4 Дон, 33-й километр"
         },
         {
-          "price": 5387,
+          "price": 6396,
           "provider": "Меликян Т.М.",
           "number": null,
-          "departure": "2026-12-06T08:45:00+03:00",
+          "departure": "2026-12-13T08:45:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "трасса М-4 Дон, 33-й километр"
         },
         {
-          "price": 5387,
+          "price": 6396,
           "provider": "Меликян Т.М.",
           "number": null,
-          "departure": "2026-12-06T08:50:00+03:00",
+          "departure": "2026-12-13T08:50:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "трасса М-4 Дон, 33-й километр"
         }
@@ -143604,11 +143637,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Mineralnye-Vody/gorod_Moskva/",
-          "retrieved_at": "2026-12-09T07:27:08.306222+00:00",
+          "retrieved_at": "2026-12-14T10:26:11.864821+00:00",
           "status": 200,
-          "sha256": "450647fe27c9fca48fa49987faa61f785981b8c532f68f14feac221947536092",
-          "bytes": 464482,
-          "server_date": "Wed, 09 Dec 2026 07:27:07 GMT",
+          "sha256": "a9134f222c6eaf7369a3d60e70aa9ae3f0efd9c35c64fc85a7c61a1a7ba85af5",
+          "bytes": 473481,
+          "server_date": "Mon, 14 Dec 2026 10:26:11 GMT",
           "last_modified": null
         }
       ]
@@ -143619,7 +143652,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:06.387352+00:00",
+      "checked_at": "2026-12-14T10:26:10.019914+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064170&term2=2000000",
       "items": [
@@ -143627,7 +143660,7 @@
           "train": "003С",
           "name": "Кавказ (двухэтажный)",
           "firm": true,
-          "hours": 22.5,
+          "hours": 22.1,
           "departure": "22:19:00",
           "classes": {
             "coupe": 2545,
@@ -143702,7 +143735,7 @@
           "departure": "04:00:00",
           "classes": {
             "plazcard": 5757,
-            "coupe": 6258
+            "coupe": 5696
           }
         },
         {
@@ -143736,7 +143769,7 @@
           "departure": "04:00:00",
           "classes": {
             "plazcard": 6327,
-            "coupe": 5294
+            "coupe": 5929
           }
         },
         {
@@ -143759,7 +143792,7 @@
           "departure": "15:51:00",
           "classes": {
             "plazcard": 3120,
-            "coupe": 4565
+            "coupe": 5064
           }
         },
         {
@@ -143780,11 +143813,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064170&term2=2000000",
-          "retrieved_at": "2026-12-09T07:27:07.094268+00:00",
+          "retrieved_at": "2026-12-14T10:26:11.438322+00:00",
           "status": 200,
-          "sha256": "1dd70ef374ce4a277441a043dde6c8e130b01683f3951235e22e0bb158e2ac63",
+          "sha256": "e574d561a9ff4af6033b3d595c0143c8f48a841147cf5811dc838e93ff082777",
           "bytes": 4956,
-          "server_date": "Wed, 09 Dec 2026 07:27:07 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:11 GMT",
           "last_modified": null
         }
       ]
@@ -143795,7 +143828,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:16.073063+00:00",
+      "checked_at": "2026-12-14T10:26:19.933503+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Mineralnye-Vody/gorod_Novosibirsk/",
       "status": "source_page_missing",
@@ -143804,11 +143837,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Mineralnye-Vody/gorod_Novosibirsk/",
-          "retrieved_at": "2026-12-09T07:27:16.769066+00:00",
+          "retrieved_at": "2026-12-14T10:26:20.731747+00:00",
           "status": 404,
-          "sha256": "138fdaa90f5ae395c19d3b71440f036632df92fd060f6889f8984a8bf058912f",
-          "bytes": 68759,
-          "server_date": "Wed, 09 Dec 2026 07:27:16 GMT",
+          "sha256": "a1a989088e94f39d2bdcc7a613fd5379519782f1f6884440d80fbdb801b90626",
+          "bytes": 68820,
+          "server_date": "Mon, 14 Dec 2026 10:26:20 GMT",
           "last_modified": null
         }
       ]
@@ -143819,7 +143852,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:14.033552+00:00",
+      "checked_at": "2026-12-14T10:26:17.784467+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064170&term2=2044000",
       "items": [
@@ -143852,11 +143885,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064170&term2=2044000",
-          "retrieved_at": "2026-12-09T07:27:16.065650+00:00",
+          "retrieved_at": "2026-12-14T10:26:19.925392+00:00",
           "status": 200,
           "sha256": "33eec277c7ef5a8b8e6ee642a8d476e9239d6fad9790c76d0572ce41f651a4ab",
           "bytes": 806,
-          "server_date": "Wed, 09 Dec 2026 07:27:16 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:19 GMT",
           "last_modified": null
         }
       ]
@@ -143867,7 +143900,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:09.492844+00:00",
+      "checked_at": "2026-12-14T10:26:13.364849+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Mineralnye-Vody/gorod_Sankt-Peterburg/",
       "items": [],
@@ -143876,11 +143909,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Mineralnye-Vody/gorod_Sankt-Peterburg/",
-          "retrieved_at": "2026-12-09T07:27:10.057450+00:00",
+          "retrieved_at": "2026-12-14T10:26:13.649086+00:00",
           "status": 200,
-          "sha256": "e1b246f89bbb0ecfab38199f71651b9d5836fd8da0922c1c57a74013249931f2",
-          "bytes": 184297,
-          "server_date": "Wed, 09 Dec 2026 07:27:09 GMT",
+          "sha256": "1f6338a296fcc6f69bb6dc1f9704a8957fd73ca57469a2cfc846c71f38faffa4",
+          "bytes": 187708,
+          "server_date": "Mon, 14 Dec 2026 10:26:13 GMT",
           "last_modified": null
         }
       ]
@@ -143891,7 +143924,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:08.337811+00:00",
+      "checked_at": "2026-12-14T10:26:11.895525+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064170&term2=2004000",
       "items": [
@@ -143926,7 +143959,7 @@
           "departure": "15:51:00",
           "classes": {
             "plazcard": 4091,
-            "coupe": 5699
+            "coupe": 6206
           }
         }
       ],
@@ -143935,11 +143968,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064170&term2=2004000",
-          "retrieved_at": "2026-12-09T07:27:09.485634+00:00",
+          "retrieved_at": "2026-12-14T10:26:13.357318+00:00",
           "status": 200,
-          "sha256": "142c2fb26dcb7865cab9497b243ba534bad8e17b39fbb43b9424225c78083d3b",
+          "sha256": "999a646ab7ee247eb09864549ff21fa47e8e3b5d379e447ee3201378d2215883",
           "bytes": 1158,
-          "server_date": "Wed, 09 Dec 2026 07:27:09 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:13 GMT",
           "last_modified": null
         }
       ]
@@ -143950,7 +143983,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:18.269118+00:00",
+      "checked_at": "2026-12-14T10:26:22.497329+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Mineralnye-Vody/gorod_Sochi/",
       "items": [
@@ -143958,7 +143991,7 @@
           "price": 3159,
           "provider": "Лакнея-Сервис",
           "number": null,
-          "departure": "2026-12-06T19:50:00+03:00",
+          "departure": "2026-12-13T19:50:00+03:00",
           "departure_stop": "Автовокзал Новый",
           "arrival_stop": "Автовокзал"
         }
@@ -143968,11 +144001,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Mineralnye-Vody/gorod_Sochi/",
-          "retrieved_at": "2026-12-09T07:27:18.547020+00:00",
+          "retrieved_at": "2026-12-14T10:26:22.777001+00:00",
           "status": 200,
-          "sha256": "f91ff3931bac6e396a74b0accc284acdfee1fffbb98564f3e814a8301c3bb2ec",
-          "bytes": 136045,
-          "server_date": "Wed, 09 Dec 2026 07:27:18 GMT",
+          "sha256": "34f307bc156da21ee39d3812353308bd6e15354a68ab87e03d7d64900146cbb7",
+          "bytes": 138790,
+          "server_date": "Mon, 14 Dec 2026 10:26:22 GMT",
           "last_modified": null
         }
       ]
@@ -143983,7 +144016,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:16.776475+00:00",
+      "checked_at": "2026-12-14T10:26:20.739450+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064170&term2=2064130",
       "items": [
@@ -143996,7 +144029,7 @@
           "classes": {
             "sedentary": 1538,
             "plazcard": 1981,
-            "coupe": 2671,
+            "coupe": 2150,
             "lux": 6582
           }
         },
@@ -144008,8 +144041,8 @@
           "departure": "19:06:00",
           "classes": {
             "plazcard": 1981,
-            "coupe": 2518,
-            "lux": 13202
+            "coupe": 2443,
+            "lux": 13160
           }
         }
       ],
@@ -144018,11 +144051,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064170&term2=2064130",
-          "retrieved_at": "2026-12-09T07:27:18.261669+00:00",
+          "retrieved_at": "2026-12-14T10:26:22.489480+00:00",
           "status": 200,
-          "sha256": "36339674f825a8f69eceba87464464aea880ca2a174e09ba872b320ad8e70a0d",
+          "sha256": "e71ac6df5c7f06b809085a4d4f6a0876099ddf68711a6a8d0d059c0f09e11db6",
           "bytes": 868,
-          "server_date": "Wed, 09 Dec 2026 07:27:18 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:22 GMT",
           "last_modified": null
         }
       ]
@@ -147656,7 +147689,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:39.396299+00:00",
+      "checked_at": "2026-12-14T10:24:34.973674+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Ekaterinburg/",
       "items": [],
@@ -147665,11 +147698,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Ekaterinburg/",
-          "retrieved_at": "2026-12-09T07:25:40.938632+00:00",
+          "retrieved_at": "2026-12-14T10:24:35.256553+00:00",
           "status": 200,
-          "sha256": "dddb238a23567c6a52dca7eaaaba23ec1863f6c9a2024b0cb930342bd76896b5",
-          "bytes": 168034,
-          "server_date": "Wed, 09 Dec 2026 07:25:40 GMT",
+          "sha256": "b5b63fe79388100b96d2e1bc0f2f1eb233bf43e31a92a035344b5d939d6e0622",
+          "bytes": 171663,
+          "server_date": "Mon, 14 Dec 2026 10:24:35 GMT",
           "last_modified": null
         }
       ]
@@ -147680,7 +147713,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:39.130582+00:00",
+      "checked_at": "2026-12-14T10:24:33.728476+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2030000",
       "items": [
@@ -147827,8 +147860,8 @@
           "hours": 26.6,
           "departure": "21:05:00",
           "classes": {
-            "plazcard": 5439,
-            "coupe": 6524
+            "plazcard": 6105,
+            "coupe": 7285
           }
         },
         {
@@ -147857,11 +147890,22 @@
           "train": "078Ы",
           "name": "",
           "firm": false,
-          "hours": 28.3,
-          "departure": "23:20:00",
+          "hours": 28.4,
+          "departure": "23:15:00",
           "classes": {
             "plazcard": 3353,
             "coupe": 4415
+          }
+        },
+        {
+          "train": "206Е",
+          "name": "",
+          "firm": false,
+          "hours": 26.6,
+          "departure": "21:05:00",
+          "classes": {
+            "plazcard": 6105,
+            "coupe": 7575
           }
         },
         {
@@ -147895,6 +147939,17 @@
           "classes": {
             "plazcard": 5640
           }
+        },
+        {
+          "train": "208И",
+          "name": "",
+          "firm": false,
+          "hours": 32.8,
+          "departure": "13:40:00",
+          "classes": {
+            "plazcard": 6105,
+            "coupe": 7285
+          }
         }
       ],
       "statistic": "minimum_fare_per_train_and_class",
@@ -147902,11 +147957,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2030000",
-          "retrieved_at": "2026-12-09T07:25:39.394504+00:00",
+          "retrieved_at": "2026-12-14T10:24:34.971933+00:00",
           "status": 200,
-          "sha256": "0bc7f2969d0eede00c2a88a142aad588bf0e34a18122db43c2c9634b54390c0a",
-          "bytes": 6870,
-          "server_date": "Wed, 09 Dec 2026 07:25:39 GMT",
+          "sha256": "9ce99d3bc07a27ead20ce85664ece119aeb6f551deec2f3773758515364733ea",
+          "bytes": 7577,
+          "server_date": "Mon, 14 Dec 2026 10:24:34 GMT",
           "last_modified": null
         }
       ]
@@ -148317,31 +148372,31 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:40.980811+00:00",
+      "checked_at": "2026-12-14T10:24:37.951723+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Kazan/",
       "items": [
         {
-          "price": 3909,
+          "price": 4120,
           "provider": "Зарипов И.И.",
           "number": null,
-          "departure": "2026-12-06T11:30:00+03:00",
+          "departure": "2026-12-13T11:30:00+03:00",
           "departure_stop": "Автовокзал Центральный (Щёлковский)",
           "arrival_stop": "Автовокзал Восточный"
         },
         {
-          "price": 2990,
+          "price": 3450,
           "provider": "Транспортный Мир",
           "number": null,
-          "departure": "2026-12-06T17:30:00+03:00",
+          "departure": "2026-12-13T17:30:00+03:00",
           "departure_stop": "Автовокзал Центральный (Щёлковский)",
           "arrival_stop": "Автовокзал Казань-2 (Северный)"
         },
         {
-          "price": 3909,
+          "price": 4120,
           "provider": "Транспортный Мир",
           "number": null,
-          "departure": "2026-12-06T17:30:00+03:00",
+          "departure": "2026-12-13T17:30:00+03:00",
           "departure_stop": "Автовокзал Центральный (Щёлковский)",
           "arrival_stop": "Казань"
         },
@@ -148349,15 +148404,15 @@
           "price": 3795,
           "provider": "ТК АКМА",
           "number": "4328",
-          "departure": "2026-12-06T19:45:00+03:00",
+          "departure": "2026-12-13T19:45:00+03:00",
           "departure_stop": "Автовокзал Котельники",
           "arrival_stop": "Автовокзал Столичный (Центральный)"
         },
         {
-          "price": 2990,
+          "price": 3450,
           "provider": "ДенЛеДа",
           "number": "9242",
-          "departure": "2026-12-06T21:00:00+03:00",
+          "departure": "2026-12-13T21:00:00+03:00",
           "departure_stop": "Автовокзал Центральный (Щёлковский)",
           "arrival_stop": "кафе Подкова"
         },
@@ -148365,7 +148420,7 @@
           "price": 3537,
           "provider": "Амельченко А.С.",
           "number": "2972",
-          "departure": "2026-12-06T22:30:00+03:00",
+          "departure": "2026-12-13T22:30:00+03:00",
           "departure_stop": "Автовокзал Котельники",
           "arrival_stop": "Автовокзал Восточный"
         },
@@ -148373,23 +148428,23 @@
           "price": 3680,
           "provider": "Нева",
           "number": "7384",
-          "departure": "2026-12-06T22:30:00+03:00",
+          "departure": "2026-12-13T22:30:00+03:00",
           "departure_stop": "Автовокзал Котельники",
           "arrival_stop": "Автовокзал Восточный"
         },
         {
-          "price": 3807,
+          "price": 4013,
           "provider": "Евротранс",
           "number": null,
-          "departure": "2026-12-06T22:45:00+03:00",
+          "departure": "2026-12-13T22:45:00+03:00",
           "departure_stop": "Международный автовокзал Саларьево",
           "arrival_stop": "Автовокзал Южный"
         },
         {
-          "price": 3909,
+          "price": 4120,
           "provider": "Бовкун С.В.",
           "number": null,
-          "departure": "2026-12-06T07:00:00+03:00",
+          "departure": "2026-12-13T07:00:00+03:00",
           "departure_stop": "почта (ст. м. Щелковская)",
           "arrival_stop": "кафе Вкусно - и точка"
         }
@@ -148399,11 +148454,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Kazan/",
-          "retrieved_at": "2026-12-09T07:25:43.009120+00:00",
+          "retrieved_at": "2026-12-14T10:24:38.367817+00:00",
           "status": 200,
-          "sha256": "92e11fa419f20382085e5de0d68e6438ac222624448368629e90e8257ba987a0",
-          "bytes": 435489,
-          "server_date": "Wed, 09 Dec 2026 07:25:42 GMT",
+          "sha256": "d32ea2fbe5c143a7b49c1e245edd5ded4ffe330a7fdd0b3ff47d62683d71d022",
+          "bytes": 442845,
+          "server_date": "Mon, 14 Dec 2026 10:24:38 GMT",
           "last_modified": null
         }
       ]
@@ -148414,7 +148469,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:40.952771+00:00",
+      "checked_at": "2026-12-14T10:24:35.269939+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2060615",
       "items": [
@@ -148506,7 +148561,7 @@
           "departure": "21:27:00",
           "classes": {
             "plazcard": 2028,
-            "coupe": 4220
+            "coupe": 2458
           }
         },
         {
@@ -148517,7 +148572,7 @@
           "departure": "16:15:00",
           "classes": {
             "plazcard": 1727,
-            "coupe": 3740
+            "coupe": 3639
           }
         },
         {
@@ -148551,7 +148606,7 @@
           "departure": "10:51:00",
           "classes": {
             "plazcard": 2422,
-            "coupe": 4708
+            "coupe": 3663
           }
         },
         {
@@ -148562,7 +148617,7 @@
           "departure": "01:20:00",
           "classes": {
             "plazcard": 2028,
-            "coupe": 4220
+            "coupe": 2458
           }
         },
         {
@@ -148584,7 +148639,7 @@
           "departure": "16:35:00",
           "classes": {
             "plazcard": 1935,
-            "coupe": 5177
+            "coupe": 3051
           }
         },
         {
@@ -148628,7 +148683,7 @@
           "departure": "21:10:00",
           "classes": {
             "plazcard": 2028,
-            "coupe": 4220
+            "coupe": 2458
           }
         },
         {
@@ -148651,7 +148706,7 @@
           "departure": "09:20:00",
           "classes": {
             "plazcard": 2028,
-            "coupe": 4220
+            "coupe": 2458
           }
         },
         {
@@ -148674,8 +148729,8 @@
           "classes": {
             "sedentary": 1778,
             "plazcard": 2978,
-            "coupe": 3070,
-            "lux": 9911
+            "coupe": 2406,
+            "lux": 8927
           }
         },
         {
@@ -148686,8 +148741,8 @@
           "departure": "00:20:00",
           "classes": {
             "plazcard": 1683,
-            "coupe": 2368,
-            "lux": 8805
+            "coupe": 2109,
+            "lux": 8465
           }
         },
         {
@@ -148697,8 +148752,8 @@
           "hours": 17.2,
           "departure": "21:05:00",
           "classes": {
-            "plazcard": 3123,
-            "coupe": 3536,
+            "plazcard": 2990,
+            "coupe": 2828,
             "lux": 11231
           }
         }
@@ -148708,11 +148763,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2060615",
-          "retrieved_at": "2026-12-09T07:25:40.978828+00:00",
+          "retrieved_at": "2026-12-14T10:24:37.949632+00:00",
           "status": 200,
-          "sha256": "d4595109430bcf3806e26e22a61bda92ddc92cf98796db3b3b516fe3ba885f1e",
+          "sha256": "29c92ebeffa1f3efc9a277b5159a3fb78a529f2d8a570a925d9ab468d5461d19",
           "bytes": 9207,
-          "server_date": "Wed, 09 Dec 2026 07:25:40 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:24:37 GMT",
           "last_modified": null
         }
       ]
@@ -148723,7 +148778,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:48.489236+00:00",
+      "checked_at": "2026-12-14T10:24:46.687361+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Kaliningrad/",
       "items": [],
@@ -148732,11 +148787,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Kaliningrad/",
-          "retrieved_at": "2026-12-09T07:25:50.366739+00:00",
+          "retrieved_at": "2026-12-14T10:24:47.235093+00:00",
           "status": 200,
-          "sha256": "52d856150485cf01ea5a49e099ded7adbe11d7ae22437cdb42d72d76d428d491",
-          "bytes": 116910,
-          "server_date": "Wed, 09 Dec 2026 07:25:50 GMT",
+          "sha256": "c54092dbe65c0ea0c2fc04f6dca5d510b0cf39772b7cd26da82d4b646e19c699",
+          "bytes": 118770,
+          "server_date": "Mon, 14 Dec 2026 10:24:47 GMT",
           "last_modified": null
         }
       ]
@@ -148747,7 +148802,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:48.460556+00:00",
+      "checked_at": "2026-12-14T10:24:45.177967+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2058000",
       "items": [],
@@ -148756,11 +148811,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2058000",
-          "retrieved_at": "2026-12-09T07:25:48.486670+00:00",
+          "retrieved_at": "2026-12-14T10:24:46.684746+00:00",
           "status": 200,
           "sha256": "64ab24dc492ee063668345017fc24ccdae6494f188e03dfb281fac09c12a19dd",
           "bytes": 61,
-          "server_date": "Wed, 09 Dec 2026 07:25:48 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:24:46 GMT",
           "last_modified": null
         }
       ]
@@ -149941,85 +149996,20 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:46.659374+00:00",
+      "checked_at": "2026-12-14T10:24:44.739369+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Mineralnye-Vody/",
-      "items": [
-        {
-          "price": 5290,
-          "provider": "BUStour23",
-          "number": null,
-          "departure": "2026-12-09T08:30:00+03:00",
-          "departure_stop": "Рынок Синдика, ТЦ Ашан",
-          "arrival_stop": "р-н Новый Баку"
-        },
-        {
-          "price": 5290,
-          "provider": "BUStour23",
-          "number": null,
-          "departure": "2026-12-09T09:00:00+03:00",
-          "departure_stop": "Автовокзал Котельники",
-          "arrival_stop": "р-н Новый Баку"
-        },
-        {
-          "price": 5198,
-          "provider": "Коротченко Р.В.",
-          "number": null,
-          "departure": "2026-12-09T12:00:00+03:00",
-          "departure_stop": "Автовокзал Котельники",
-          "arrival_stop": "Минеральные Воды"
-        },
-        {
-          "price": 5290,
-          "provider": "Форсаж Авиа",
-          "number": null,
-          "departure": "2026-12-09T15:00:00+03:00",
-          "departure_stop": "гостиница Дон, Бургер Кинг",
-          "arrival_stop": "магазин Магнит"
-        },
-        {
-          "price": 5290,
-          "provider": "Мега Тур",
-          "number": null,
-          "departure": "2026-12-09T19:15:00+03:00",
-          "departure_stop": "Автовокзал Красногвардейский",
-          "arrival_stop": "Автовокзал Новый"
-        },
-        {
-          "price": 5290,
-          "provider": "Евротранс",
-          "number": null,
-          "departure": "2026-12-09T20:30:00+03:00",
-          "departure_stop": "Международный автовокзал Саларьево",
-          "arrival_stop": "ост. Автосервис Кавказ"
-        },
-        {
-          "price": 4600,
-          "provider": "ПО Автотур",
-          "number": "0478",
-          "departure": "2026-12-09T23:30:00+03:00",
-          "departure_stop": "Автовокзал Котельники",
-          "arrival_stop": "Автовокзал Новый"
-        },
-        {
-          "price": 5290,
-          "provider": "ПО Автотур",
-          "number": null,
-          "departure": "2026-12-09T23:30:00+03:00",
-          "departure_stop": "Автовокзал Котельники",
-          "arrival_stop": "Автовокзал Новый"
-        }
-      ],
+      "items": [],
       "statistic": "timetable_indicative_offer_price",
-      "status": "ok",
+      "status": "no_priced_services",
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Mineralnye-Vody/",
-          "retrieved_at": "2026-12-09T07:25:48.439510+00:00",
+          "retrieved_at": "2026-12-14T10:24:45.156156+00:00",
           "status": 200,
-          "sha256": "28b7869c93702e35b2aa547dd5dde4ac1eedc47c883613771b877bb6c1522e9c",
-          "bytes": 317959,
-          "server_date": "Wed, 09 Dec 2026 07:25:48 GMT",
+          "sha256": "2fd01289c73f052ba424bfeff685ee7bcd5b524a6c09c086ac40c2177f8e38de",
+          "bytes": 346252,
+          "server_date": "Mon, 14 Dec 2026 10:24:44 GMT",
           "last_modified": null
         }
       ]
@@ -150030,7 +150020,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:46.334580+00:00",
+      "checked_at": "2026-12-14T10:24:43.084768+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2064170",
       "items": [
@@ -150099,7 +150089,7 @@
           "departure": "22:05:00",
           "classes": {
             "plazcard": 5472,
-            "coupe": 5670
+            "coupe": 4815
           }
         },
         {
@@ -150118,11 +150108,11 @@
           "train": "004М",
           "name": "Кавказ (двухэтажный)",
           "firm": true,
-          "hours": 22.0,
+          "hours": 21.9,
           "departure": "08:22:00",
           "classes": {
             "coupe": 3567,
-            "lux": 20729,
+            "lux": 22122,
             "soft": 26200
           }
         },
@@ -150130,7 +150120,7 @@
           "train": "143М",
           "name": "",
           "firm": false,
-          "hours": 33.4,
+          "hours": 33.2,
           "departure": "07:35:00",
           "classes": {
             "plazcard": 3377,
@@ -150158,7 +150148,7 @@
           "departure": "22:05:00",
           "classes": {
             "plazcard": 6327,
-            "coupe": 6565
+            "coupe": 5929
           }
         },
         {
@@ -150170,7 +150160,7 @@
           "classes": {
             "plazcard": 5294,
             "coupe": 8136,
-            "lux": 25214
+            "lux": 25825
           }
         }
       ],
@@ -150179,11 +150169,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2064170",
-          "retrieved_at": "2026-12-09T07:25:46.656741+00:00",
+          "retrieved_at": "2026-12-14T10:24:44.736724+00:00",
           "status": 200,
-          "sha256": "1419d536e4937642772a34fa640c0fec0700f71ca7b96055d4a60e0a6f290d3b",
+          "sha256": "9354f6827adfcb7dd19e3311cc596b428c47fbe21f80136ff7b008c34a7d86a8",
           "bytes": 4560,
-          "server_date": "Wed, 09 Dec 2026 07:25:46 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:24:44 GMT",
           "last_modified": null
         }
       ]
@@ -151143,7 +151133,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:43.120586+00:00",
+      "checked_at": "2026-12-14T10:24:39.891767+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Novosibirsk/",
       "items": [],
@@ -151152,11 +151142,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Novosibirsk/",
-          "retrieved_at": "2026-12-09T07:25:44.555041+00:00",
+          "retrieved_at": "2026-12-14T10:24:40.420987+00:00",
           "status": 200,
-          "sha256": "0c41ffa2ca620e915380468ebc530f5367775263b9f2932f7cc647a0e57f5add",
-          "bytes": 105709,
-          "server_date": "Wed, 09 Dec 2026 07:25:44 GMT",
+          "sha256": "a8c3df09bec758ca135ed7bb1ad115d794f642033858d0934a5b6f54d1fa94ee",
+          "bytes": 107449,
+          "server_date": "Mon, 14 Dec 2026 10:24:40 GMT",
           "last_modified": null
         }
       ]
@@ -151167,7 +151157,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:43.036233+00:00",
+      "checked_at": "2026-12-14T10:24:38.394158+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2044000",
       "items": [
@@ -151247,6 +151237,17 @@
             "plazcard": 5902,
             "coupe": 7789
           }
+        },
+        {
+          "train": "208И",
+          "name": "",
+          "firm": false,
+          "hours": 54.4,
+          "departure": "13:40:00",
+          "classes": {
+            "plazcard": 10932,
+            "coupe": 12767
+          }
         }
       ],
       "statistic": "minimum_fare_per_train_and_class",
@@ -151254,11 +151255,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2044000",
-          "retrieved_at": "2026-12-09T07:25:43.118342+00:00",
+          "retrieved_at": "2026-12-14T10:24:39.889537+00:00",
           "status": 200,
-          "sha256": "2a8c9c63b437388dd27effe36eb0bf6afd1d0fd4c00da88a310478cb7ca7fd27",
-          "bytes": 2550,
-          "server_date": "Wed, 09 Dec 2026 07:25:43 GMT",
+          "sha256": "b6835c870ff26a8fad17453486a7032e7c9c528b8b2603650adfd1a7f34a018c",
+          "bytes": 2906,
+          "server_date": "Mon, 14 Dec 2026 10:24:39 GMT",
           "last_modified": null
         }
       ]
@@ -153735,215 +153736,215 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:38.147568+00:00",
+      "checked_at": "2026-12-14T10:24:32.361956+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Sankt-Peterburg/",
       "items": [
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "Славянский Экспресс",
           "number": "5193 ",
-          "departure": "2026-12-06T00:30:00+03:00",
+          "departure": "2026-12-13T00:30:00+03:00",
           "departure_stop": "Международный автовокзал Северные Ворота",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "Асеева Е.В.",
           "number": "9569",
-          "departure": "2026-12-06T04:15:00+03:00",
+          "departure": "2026-12-13T04:15:00+03:00",
           "departure_stop": "Международный автовокзал Саларьево",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "VolgaLine",
           "number": "4750",
-          "departure": "2026-12-06T07:00:00+03:00",
+          "departure": "2026-12-13T07:00:00+03:00",
           "departure_stop": "Автовокзал Котельники",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "Мегабус-61",
           "number": "10986",
-          "departure": "2026-12-06T07:30:00+03:00",
+          "departure": "2026-12-13T07:30:00+03:00",
           "departure_stop": "Автовокзал Красногвардейский",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "Евротранс",
           "number": "10585",
-          "departure": "2026-12-06T08:30:00+03:00",
+          "departure": "2026-12-13T08:30:00+03:00",
           "departure_stop": "Международный автовокзал Саларьево",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "Астория",
           "number": "5470",
-          "departure": "2026-12-06T09:30:00+03:00",
+          "departure": "2026-12-13T09:30:00+03:00",
           "departure_stop": "Международный автовокзал Саларьево",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1724,
+          "price": 3210,
           "provider": "Евротранс",
           "number": null,
-          "departure": "2026-12-06T09:30:00+03:00",
+          "departure": "2026-12-13T09:30:00+03:00",
           "departure_stop": "Международный автовокзал Саларьево",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "Круиз 21",
           "number": "8194",
-          "departure": "2026-12-06T19:30:00+03:00",
+          "departure": "2026-12-13T19:30:00+03:00",
           "departure_stop": "Автовокзал Центральный (Щёлковский)",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "Круиз 21",
           "number": "9074",
-          "departure": "2026-12-06T20:00:00+03:00",
+          "departure": "2026-12-13T20:00:00+03:00",
           "departure_stop": "Международный автовокзал Северные Ворота",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1703,
+          "price": 1838,
           "provider": "Ecolines",
           "number": "5406 ",
-          "departure": "2026-12-06T21:00:00+03:00",
+          "departure": "2026-12-13T21:00:00+03:00",
           "departure_stop": "Международный автовокзал Северные Ворота",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1485,
+          "price": 1496,
           "provider": "ТТК Глобус",
           "number": "11108",
-          "departure": "2026-12-06T22:00:00+03:00",
+          "departure": "2026-12-13T22:00:00+03:00",
           "departure_stop": "Международный автовокзал Северные Ворота",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "Бус-Тур 161",
           "number": "4468",
-          "departure": "2026-12-06T22:15:00+03:00",
+          "departure": "2026-12-13T22:15:00+03:00",
           "departure_stop": "Международный автовокзал Южные Ворота",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1740,
+          "price": 1871,
           "provider": "Бус-Тур 161",
           "number": null,
-          "departure": "2026-12-06T22:15:00+03:00",
+          "departure": "2026-12-13T22:15:00+03:00",
           "departure_stop": "Международный автовокзал Южные Ворота",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "Беркут",
           "number": "4571",
-          "departure": "2026-12-06T22:30:00+03:00",
+          "departure": "2026-12-13T22:30:00+03:00",
           "departure_stop": "Автовокзал Центральный (Щёлковский)",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "Пальмира",
           "number": null,
-          "departure": "2026-12-06T22:30:00+03:00",
+          "departure": "2026-12-13T22:30:00+03:00",
           "departure_stop": "Автовокзал Центральный (Щёлковский)",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "Пальмира",
           "number": "10761",
-          "departure": "2026-12-06T22:30:00+03:00",
+          "departure": "2026-12-13T22:30:00+03:00",
           "departure_stop": "Автовокзал Центральный (Щёлковский)",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1700,
+          "price": 1000,
           "provider": "VolgaLine",
           "number": "4359 ",
-          "departure": "2026-12-06T23:00:00+03:00",
+          "departure": "2026-12-13T23:00:00+03:00",
           "departure_stop": "Автовокзал Котельники",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "ФТК Сотранс",
           "number": "8845",
-          "departure": "2026-12-06T23:00:00+03:00",
+          "departure": "2026-12-13T23:00:00+03:00",
           "departure_stop": "Международный автовокзал Северные Ворота",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "ФТК Сотранс",
           "number": "8844",
-          "departure": "2026-12-06T23:30:00+03:00",
+          "departure": "2026-12-13T23:30:00+03:00",
           "departure_stop": "Международный автовокзал Северные Ворота",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1755,
+          "price": 1887,
           "provider": "Илюнин А.Г.",
           "number": null,
-          "departure": "2026-12-06T02:30:00+03:00",
+          "departure": "2026-12-13T02:30:00+03:00",
           "departure_stop": "ост. Метро Аннино (кафе Вкусно - и точка)",
           "arrival_stop": "ст. м. Озерки"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "Асеева Е.В.",
           "number": "10491",
-          "departure": "2026-12-06T04:15:00+03:00",
+          "departure": "2026-12-13T04:15:00+03:00",
           "departure_stop": "Международный автовокзал Саларьево",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "Мегабус-61",
           "number": null,
-          "departure": "2026-12-06T07:00:00+03:00",
+          "departure": "2026-12-13T07:00:00+03:00",
           "departure_stop": "Автовокзал Красногвардейский",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1777,
+          "price": 1854,
           "provider": "Некрасов И.А.",
           "number": null,
-          "departure": "2026-12-06T13:30:00+03:00",
+          "departure": "2026-12-13T13:30:00+03:00",
           "departure_stop": "Автостанция Новоясеневская",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "Большой Мир",
           "number": "560Ан",
-          "departure": "2026-12-06T13:30:00+03:00",
+          "departure": "2026-12-13T13:30:00+03:00",
           "departure_stop": "Автостанция Новоясеневская",
           "arrival_stop": "Автовокзал"
         },
         {
-          "price": 1709,
+          "price": 1838,
           "provider": "Насиров М.М.",
           "number": null,
-          "departure": "2026-12-06T20:30:00+03:00",
+          "departure": "2026-12-13T20:30:00+03:00",
           "departure_stop": "ост. Метро Лесопарковая",
           "arrival_stop": "АЗС Татнефть"
         },
         {
-          "price": 963,
+          "price": 856,
           "provider": "Евротранс",
           "number": "9181",
-          "departure": "2026-12-06T20:45:00+03:00",
+          "departure": "2026-12-13T20:45:00+03:00",
           "departure_stop": "Международный автовокзал Саларьево",
           "arrival_stop": "Автовокзал"
         }
@@ -153953,11 +153954,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Sankt-Peterburg/",
-          "retrieved_at": "2026-12-09T07:25:39.076457+00:00",
+          "retrieved_at": "2026-12-14T10:24:33.675930+00:00",
           "status": 200,
-          "sha256": "7690abd2fedf49113f2be538c2217ad0220fd74b631b8cc0716c44d3a5bb4883",
-          "bytes": 832268,
-          "server_date": "Wed, 09 Dec 2026 07:25:38 GMT",
+          "sha256": "b4922aa203164ffaf5d081cbda33b92861371e966de4d270db060c7dfa27cbb1",
+          "bytes": 850016,
+          "server_date": "Mon, 14 Dec 2026 10:24:33 GMT",
           "last_modified": null
         }
       ]
@@ -153968,7 +153969,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:37.957310+00:00",
+      "checked_at": "2026-12-14T10:24:29.854040+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2004000",
       "items": [
@@ -154025,7 +154026,7 @@
           "departure": "22:08:00",
           "classes": {
             "plazcard": 1290,
-            "coupe": 2113,
+            "coupe": 2079,
             "lux": 5110
           }
         },
@@ -154087,6 +154088,17 @@
           }
         },
         {
+          "train": "242А",
+          "name": "",
+          "firm": false,
+          "hours": 9.2,
+          "departure": "14:20:00",
+          "classes": {
+            "plazcard": 1911,
+            "coupe": 3340
+          }
+        },
+        {
           "train": "482С",
           "name": "",
           "firm": false,
@@ -154105,6 +154117,18 @@
           "departure": "15:15:00",
           "classes": {
             "sedentary": 3228
+          }
+        },
+        {
+          "train": "258А",
+          "name": "",
+          "firm": false,
+          "hours": 12.1,
+          "departure": "01:25:00",
+          "classes": {
+            "sedentary": 1953,
+            "plazcard": 2937,
+            "coupe": 5076
           }
         },
         {
@@ -154197,7 +154221,7 @@
           "classes": {
             "plazcard": 2699,
             "coupe": 3142,
-            "lux": 8355
+            "lux": 7529
           }
         },
         {
@@ -154232,7 +154256,7 @@
           "departure": "00:46:00",
           "classes": {
             "plazcard": 4961,
-            "lux": 22613
+            "coupe": 8511
           }
         },
         {
@@ -154243,7 +154267,7 @@
           "departure": "11:33:00",
           "classes": {
             "plazcard": 3126,
-            "coupe": 3493
+            "coupe": 3279
           }
         },
         {
@@ -154253,8 +154277,8 @@
           "hours": 8.1,
           "departure": "22:14:00",
           "classes": {
-            "plazcard": 2998,
-            "coupe": 3390
+            "plazcard": 1790,
+            "coupe": 2449
           }
         },
         {
@@ -154265,7 +154289,7 @@
           "departure": "23:12:00",
           "classes": {
             "plazcard": 2956,
-            "coupe": 2678
+            "coupe": 2784
           }
         },
         {
@@ -154299,7 +154323,19 @@
           "departure": "12:15:00",
           "classes": {
             "plazcard": 3126,
-            "coupe": 4249
+            "coupe": 2507
+          }
+        },
+        {
+          "train": "268А",
+          "name": "",
+          "firm": false,
+          "hours": 9.2,
+          "departure": "00:40:00",
+          "classes": {
+            "sedentary": 1753,
+            "plazcard": 1504,
+            "coupe": 3243
           }
         },
         {
@@ -154419,7 +154455,7 @@
           "train": "120В",
           "name": "",
           "firm": false,
-          "hours": 9.7,
+          "hours": 9.8,
           "departure": "21:28:00",
           "classes": {
             "plazcard": 1109,
@@ -154467,7 +154503,7 @@
           "departure": "08:20:00",
           "classes": {
             "plazcard": 2966,
-            "coupe": 4538
+            "coupe": 4656
           }
         },
         {
@@ -154481,25 +154517,15 @@
           }
         },
         {
-          "train": "738В",
-          "name": "Ласточка ЭС2ГП",
-          "firm": false,
-          "hours": 6.6,
-          "departure": "16:50:00",
-          "classes": {
-            "sedentary": 1253
-          }
-        },
-        {
           "train": "276А",
           "name": "",
           "firm": false,
           "hours": 7.8,
           "departure": "10:35:00",
           "classes": {
-            "plazcard": 3350,
-            "coupe": 6365,
-            "lux": 10714
+            "plazcard": 3351,
+            "coupe": 6366,
+            "lux": 10715
           }
         },
         {
@@ -154509,8 +154535,8 @@
           "hours": 7.4,
           "departure": "08:10:00",
           "classes": {
-            "plazcard": 2956,
-            "coupe": 4716
+            "plazcard": 1648,
+            "coupe": 3010
           }
         },
         {
@@ -154549,14 +154575,14 @@
           }
         },
         {
-          "train": "090*Ж",
+          "train": "184А",
           "name": "",
           "firm": false,
           "hours": 9.2,
-          "departure": "02:55:00",
+          "departure": "14:20:00",
           "classes": {
-            "plazcard": 1321,
-            "coupe": 1814
+            "plazcard": 1911,
+            "coupe": 2342
           }
         },
         {
@@ -154673,21 +154699,10 @@
           }
         },
         {
-          "train": "254А",
-          "name": "",
-          "firm": false,
-          "hours": 11.2,
-          "departure": "00:40:00",
-          "classes": {
-            "plazcard": 2956,
-            "coupe": 3901
-          }
-        },
-        {
           "train": "104А",
           "name": "",
           "firm": false,
-          "hours": 11.1,
+          "hours": 10.9,
           "departure": "11:56:00",
           "classes": {
             "sedentary": 1818,
@@ -154748,7 +154763,7 @@
           "departure": "06:30:00",
           "classes": {
             "sedentary": 647,
-            "coupe": 3665,
+            "coupe": 3676,
             "lux": 9871
           }
         },
@@ -154761,6 +154776,26 @@
           "classes": {
             "coupe": 11499
           }
+        },
+        {
+          "train": "738В",
+          "name": "Ласточка ЭС2ГП",
+          "firm": false,
+          "hours": 6.6,
+          "departure": "16:50:00",
+          "classes": {
+            "sedentary": 1253
+          }
+        },
+        {
+          "train": "738В",
+          "name": "Ласточка ЭС2ГП",
+          "firm": false,
+          "hours": 6.4,
+          "departure": "06:30:00",
+          "classes": {
+            "sedentary": 1253
+          }
         }
       ],
       "statistic": "minimum_fare_per_train_and_class",
@@ -154768,11 +154803,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2004000",
-          "retrieved_at": "2026-12-09T07:25:38.145900+00:00",
+          "retrieved_at": "2026-12-14T10:24:32.360278+00:00",
           "status": 200,
-          "sha256": "8c662da8ee9c7228c0bb00ba9d04ee07a2fdedeea9a5ccf660a8da59de7cf5ed",
-          "bytes": 25715,
-          "server_date": "Wed, 09 Dec 2026 07:25:38 GMT",
+          "sha256": "f004b69d1ff0120e2ac31df077d92adb325960216bc91d7a3613cb4cfcc5e59e",
+          "bytes": 26833,
+          "server_date": "Mon, 14 Dec 2026 10:24:32 GMT",
           "last_modified": null
         }
       ]
@@ -155294,7 +155329,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:44.810383+00:00",
+      "checked_at": "2026-12-14T10:24:42.648482+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Sochi/",
       "items": [
@@ -155302,7 +155337,7 @@
           "price": 6642,
           "provider": "Автобусный Туризм",
           "number": null,
-          "departure": "2026-12-06T09:00:00+03:00",
+          "departure": "2026-12-13T09:00:00+03:00",
           "departure_stop": "Автовокзал Котельники",
           "arrival_stop": "Сочи"
         },
@@ -155310,7 +155345,7 @@
           "price": 6642,
           "provider": "Блэк Си Бас",
           "number": "10135",
-          "departure": "2026-12-06T16:00:00+03:00",
+          "departure": "2026-12-13T16:00:00+03:00",
           "departure_stop": "Международный автовокзал Южные Ворота",
           "arrival_stop": "ост. Вокзал Адлер"
         },
@@ -155318,7 +155353,7 @@
           "price": 5775,
           "provider": "Горизон-Тур",
           "number": "7408",
-          "departure": "2026-12-06T16:30:00+03:00",
+          "departure": "2026-12-13T16:30:00+03:00",
           "departure_stop": "Автовокзал Центральный (Щёлковский)",
           "arrival_stop": "Автовокзал"
         },
@@ -155326,7 +155361,7 @@
           "price": 6642,
           "provider": "Автобусный Туризм",
           "number": null,
-          "departure": "2026-12-06T19:00:00+03:00",
+          "departure": "2026-12-13T19:00:00+03:00",
           "departure_stop": "Автовокзал Котельники",
           "arrival_stop": "Автовокзал"
         }
@@ -155336,11 +155371,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Sochi/",
-          "retrieved_at": "2026-12-09T07:25:46.313178+00:00",
+          "retrieved_at": "2026-12-14T10:24:43.064479+00:00",
           "status": 200,
-          "sha256": "53f0fa3f91ca6f01ab3a644d6de9ac0f52da8b1d04b80757b212d4004a71a6bf",
-          "bytes": 323472,
-          "server_date": "Wed, 09 Dec 2026 07:25:45 GMT",
+          "sha256": "816babde9307edaf8d98de697697fc824d5742b937538f5d38fc2c60796354e9",
+          "bytes": 328870,
+          "server_date": "Mon, 14 Dec 2026 10:24:42 GMT",
           "last_modified": null
         }
       ]
@@ -155351,7 +155386,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:44.565234+00:00",
+      "checked_at": "2026-12-14T10:24:40.430914+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2064130",
       "items": [
@@ -155371,19 +155406,19 @@
           "train": "102М",
           "name": "",
           "firm": true,
-          "hours": 22.9,
+          "hours": 22.8,
           "departure": "14:32:00",
           "classes": {
             "coupe": 3787,
             "lux": 17656,
-            "soft": 33627
+            "soft": 33807
           }
         },
         {
           "train": "104В",
           "name": "Двухэтажный",
           "firm": true,
-          "hours": 23.6,
+          "hours": 23.1,
           "departure": "10:40:00",
           "classes": {
             "coupe": 2464,
@@ -155434,7 +155469,7 @@
           "classes": {
             "plazcard": 3163,
             "coupe": 4250,
-            "lux": 20781
+            "lux": 20528
           }
         },
         {
@@ -155445,7 +155480,7 @@
           "departure": "15:34:00",
           "classes": {
             "plazcard": 3163,
-            "coupe": 4749
+            "coupe": 4561
           }
         },
         {
@@ -155455,8 +155490,8 @@
           "hours": 40.5,
           "departure": "01:30:00",
           "classes": {
-            "plazcard": 5302,
-            "coupe": 5117
+            "plazcard": 3209,
+            "coupe": 4810
           }
         },
         {
@@ -155483,6 +155518,18 @@
           }
         },
         {
+          "train": "533Х",
+          "name": "",
+          "firm": false,
+          "hours": 43.5,
+          "departure": "10:10:00",
+          "classes": {
+            "plazcard": 4921,
+            "coupe": 4505,
+            "lux": 17528
+          }
+        },
+        {
           "train": "196Х",
           "name": "",
           "firm": false,
@@ -155490,7 +155537,7 @@
           "departure": "17:20:00",
           "classes": {
             "coupe": 8488,
-            "lux": 28052
+            "lux": 29468
           }
         },
         {
@@ -155535,7 +155582,7 @@
           "departure": "16:35:00",
           "classes": {
             "plazcard": 2954,
-            "coupe": 4749,
+            "coupe": 3695,
             "lux": 17497
           }
         },
@@ -155556,11 +155603,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2064130",
-          "retrieved_at": "2026-12-09T07:25:44.808011+00:00",
+          "retrieved_at": "2026-12-14T10:24:42.645936+00:00",
           "status": 200,
-          "sha256": "264f5a0c00e15a607f368df0b53b1760bbf1526cdd23611809a465b7aeb0fc48",
-          "bytes": 6329,
-          "server_date": "Wed, 09 Dec 2026 07:25:44 GMT",
+          "sha256": "fab3e81709b005d9fc9bea0fc65e15f4831b165a8edbe3fff948a0ec697cf5fe",
+          "bytes": 6712,
+          "server_date": "Mon, 14 Dec 2026 10:24:42 GMT",
           "last_modified": null
         }
       ]
@@ -169837,7 +169884,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:41.694223+00:00",
+      "checked_at": "2026-12-14T10:25:43.143890+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Novosibirsk/gorod_Ekaterinburg/",
       "items": [],
@@ -169846,11 +169893,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Novosibirsk/gorod_Ekaterinburg/",
-          "retrieved_at": "2026-12-09T07:26:41.975833+00:00",
+          "retrieved_at": "2026-12-14T10:25:43.424449+00:00",
           "status": 200,
-          "sha256": "64ac7a3fa62a6f4e5416e7c473ac4fb17caa0c664712b1815a6c0bf3f2469e89",
-          "bytes": 109517,
-          "server_date": "Wed, 09 Dec 2026 07:26:41 GMT",
+          "sha256": "5ea7cfa9ebff8f2d74b085f3683cc0fdfbbc34c77df6bf199ad02db812d9df3c",
+          "bytes": 111587,
+          "server_date": "Mon, 14 Dec 2026 10:25:43 GMT",
           "last_modified": null
         }
       ]
@@ -169861,7 +169908,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:39.996765+00:00",
+      "checked_at": "2026-12-14T10:25:41.897087+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2030000",
       "items": [
@@ -169921,6 +169968,28 @@
           }
         },
         {
+          "train": "117Н",
+          "name": "",
+          "firm": false,
+          "hours": 22.8,
+          "departure": "02:18:00",
+          "classes": {
+            "plazcard": 2263,
+            "coupe": 5547
+          }
+        },
+        {
+          "train": "207И",
+          "name": "",
+          "firm": false,
+          "hours": 22.3,
+          "departure": "12:37:00",
+          "classes": {
+            "plazcard": 5125,
+            "coupe": 3893
+          }
+        },
+        {
           "train": "115Н",
           "name": "",
           "firm": false,
@@ -169929,7 +169998,7 @@
           "classes": {
             "plazcard": 4997,
             "coupe": 4619,
-            "lux": 23721
+            "lux": 26821
           }
         },
         {
@@ -169952,7 +170021,7 @@
           "classes": {
             "plazcard": 4290,
             "coupe": 5960,
-            "lux": 21371
+            "lux": 21494
           }
         },
         {
@@ -169963,7 +170032,7 @@
           "departure": "18:54:00",
           "classes": {
             "plazcard": 5125,
-            "coupe": 5063
+            "coupe": 7457
           }
         },
         {
@@ -169983,11 +170052,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2030000",
-          "retrieved_at": "2026-12-09T07:26:41.688283+00:00",
+          "retrieved_at": "2026-12-14T10:25:43.137699+00:00",
           "status": 200,
-          "sha256": "c312ec6fb37b0d0e2f34e21c2b16e102f59e3e6855e84f9f772c7c8c9c10e012",
-          "bytes": 3678,
-          "server_date": "Wed, 09 Dec 2026 07:26:41 GMT",
+          "sha256": "a5e4b52d0fa74efe3e6dcd2c54be8e1d940c6b9d70d217b547bb8351cc3bdc0d",
+          "bytes": 4382,
+          "server_date": "Mon, 14 Dec 2026 10:25:43 GMT",
           "last_modified": null
         }
       ]
@@ -170239,7 +170308,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:44.112473+00:00",
+      "checked_at": "2026-12-14T10:25:45.762597+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Novosibirsk/gorod_Kazan/",
       "status": "source_page_missing",
@@ -170248,11 +170317,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Novosibirsk/gorod_Kazan/",
-          "retrieved_at": "2026-12-09T07:26:45.042302+00:00",
+          "retrieved_at": "2026-12-14T10:25:46.496580+00:00",
           "status": 404,
-          "sha256": "84556e4b8710164bacb6d0d5b27dbd67a89a784bbd5e68c412ea1b6f900528cd",
-          "bytes": 68418,
-          "server_date": "Wed, 09 Dec 2026 07:26:44 GMT",
+          "sha256": "e83f42f1070ea9ff92e4afd85bbbbe8fe5f2933f0ede936d57801ce3c7b3e252",
+          "bytes": 68133,
+          "server_date": "Mon, 14 Dec 2026 10:25:46 GMT",
           "last_modified": null
         }
       ]
@@ -170263,7 +170332,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:41.989682+00:00",
+      "checked_at": "2026-12-14T10:25:43.438249+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2060615",
       "items": [
@@ -170276,6 +170345,17 @@
           "classes": {
             "plazcard": 4091,
             "coupe": 5361
+          }
+        },
+        {
+          "train": "117Н",
+          "name": "",
+          "firm": false,
+          "hours": 37.8,
+          "departure": "02:18:00",
+          "classes": {
+            "plazcard": 6366,
+            "coupe": 7435
           }
         },
         {
@@ -170319,11 +170399,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2060615",
-          "retrieved_at": "2026-12-09T07:26:44.106447+00:00",
+          "retrieved_at": "2026-12-14T10:25:45.756288+00:00",
           "status": 200,
-          "sha256": "9343fa36a068f3dbc3cfc720aac1137256ae6b7403a15705c5e8da8d4fb44ec4",
-          "bytes": 1541,
-          "server_date": "Wed, 09 Dec 2026 07:26:44 GMT",
+          "sha256": "27aca163af1aaeb92e5f373810626ba9b464c4069ff0b0cbd6b7b01826f9af1c",
+          "bytes": 1893,
+          "server_date": "Mon, 14 Dec 2026 10:25:45 GMT",
           "last_modified": null
         }
       ]
@@ -170334,7 +170414,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:50.340139+00:00",
+      "checked_at": "2026-12-14T10:25:53.385866+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Novosibirsk/gorod_Kaliningrad/",
       "status": "source_page_missing",
@@ -170343,11 +170423,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Novosibirsk/gorod_Kaliningrad/",
-          "retrieved_at": "2026-12-09T07:26:51.679909+00:00",
+          "retrieved_at": "2026-12-14T10:25:54.253847+00:00",
           "status": 404,
-          "sha256": "2236ec3c726f10bfa7fceda9c4b8c46aaa72d183f965154c7f7c1e24b36d07d8",
-          "bytes": 68574,
-          "server_date": "Wed, 09 Dec 2026 07:26:51 GMT",
+          "sha256": "031080b53851281fd8675b9c0ead9167f528cb082a40d8590fb0ad4ddd34e1b4",
+          "bytes": 68985,
+          "server_date": "Mon, 14 Dec 2026 10:25:54 GMT",
           "last_modified": null
         }
       ]
@@ -170358,7 +170438,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:49.483987+00:00",
+      "checked_at": "2026-12-14T10:25:51.640304+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2058000",
       "items": [],
@@ -170367,11 +170447,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2058000",
-          "retrieved_at": "2026-12-09T07:26:50.333957+00:00",
+          "retrieved_at": "2026-12-14T10:25:53.379489+00:00",
           "status": 200,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "bytes": 2,
-          "server_date": "Wed, 09 Dec 2026 07:26:50 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:53 GMT",
           "last_modified": null
         }
       ]
@@ -171092,7 +171172,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:48.640890+00:00",
+      "checked_at": "2026-12-14T10:25:50.933473+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Novosibirsk/gorod_Mineralnye-Vody/",
       "status": "source_page_missing",
@@ -171101,11 +171181,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Novosibirsk/gorod_Mineralnye-Vody/",
-          "retrieved_at": "2026-12-09T07:26:49.477714+00:00",
+          "retrieved_at": "2026-12-14T10:25:51.633781+00:00",
           "status": 404,
-          "sha256": "b6614f47fc3478f8e26ffddafb65801a5d83e63ae59c5224666cc56c634f6915",
-          "bytes": 69127,
-          "server_date": "Wed, 09 Dec 2026 07:26:49 GMT",
+          "sha256": "76d6075767285abfe75793e134b598b496310ca0aa3186181de267dbff5bde42",
+          "bytes": 68826,
+          "server_date": "Mon, 14 Dec 2026 10:25:51 GMT",
           "last_modified": null
         }
       ]
@@ -171116,7 +171196,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:47.620888+00:00",
+      "checked_at": "2026-12-14T10:25:49.109547+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2064170",
       "items": [
@@ -171149,11 +171229,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2064170",
-          "retrieved_at": "2026-12-09T07:26:48.634706+00:00",
+          "retrieved_at": "2026-12-14T10:25:50.926944+00:00",
           "status": 200,
           "sha256": "760546769cf1120d2afce93277429d5d483a3d6674b70fee4f43be38600e4c43",
           "bytes": 806,
-          "server_date": "Wed, 09 Dec 2026 07:26:48 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:50 GMT",
           "last_modified": null
         }
       ]
@@ -171229,7 +171309,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:35.637180+00:00",
+      "checked_at": "2026-12-14T10:25:38.469406+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Novosibirsk/gorod_Moskva/",
       "status": "source_page_missing",
@@ -171238,11 +171318,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Novosibirsk/gorod_Moskva/",
-          "retrieved_at": "2026-12-09T07:26:38.228446+00:00",
+          "retrieved_at": "2026-12-14T10:25:39.245242+00:00",
           "status": 404,
-          "sha256": "bf3c314adc74eaf25ebfe3d59629486a90cbe2d688b041aa5115d9c28ec02188",
-          "bytes": 68131,
-          "server_date": "Wed, 09 Dec 2026 07:26:38 GMT",
+          "sha256": "c1d3e994f37d2d5632b6a76d88556684fccaa6c9b34e29875e468226c3346025",
+          "bytes": 67844,
+          "server_date": "Mon, 14 Dec 2026 10:25:39 GMT",
           "last_modified": null
         }
       ]
@@ -171253,7 +171333,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:35.413478+00:00",
+      "checked_at": "2026-12-14T10:25:36.750350+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2000000",
       "items": [
@@ -171302,6 +171382,28 @@
           }
         },
         {
+          "train": "117Н",
+          "name": "",
+          "firm": false,
+          "hours": 50.9,
+          "departure": "02:18:00",
+          "classes": {
+            "plazcard": 5493,
+            "coupe": 8370
+          }
+        },
+        {
+          "train": "207И",
+          "name": "",
+          "firm": false,
+          "hours": 49.5,
+          "departure": "12:37:00",
+          "classes": {
+            "plazcard": 9465,
+            "coupe": 9025
+          }
+        },
+        {
           "train": "009Н",
           "name": "",
           "firm": false,
@@ -171329,11 +171431,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2000000",
-          "retrieved_at": "2026-12-09T07:26:35.631454+00:00",
+          "retrieved_at": "2026-12-14T10:25:38.463419+00:00",
           "status": 200,
-          "sha256": "11791740e5187430aa76fb9fd61904a7746e4a0f174dc25917bc68140f4be984",
-          "bytes": 2198,
-          "server_date": "Wed, 09 Dec 2026 07:26:35 GMT",
+          "sha256": "35e603c7b6be4a5a09ac8b7f880123073ab693f91b55ce5112c035a14dda94bc",
+          "bytes": 2904,
+          "server_date": "Mon, 14 Dec 2026 10:25:38 GMT",
           "last_modified": null
         }
       ]
@@ -172527,7 +172629,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:38.997442+00:00",
+      "checked_at": "2026-12-14T10:25:40.939165+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Novosibirsk/gorod_Sankt-Peterburg/",
       "status": "source_page_missing",
@@ -172536,11 +172638,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Novosibirsk/gorod_Sankt-Peterburg/",
-          "retrieved_at": "2026-12-09T07:26:39.991104+00:00",
+          "retrieved_at": "2026-12-14T10:25:41.891153+00:00",
           "status": 404,
-          "sha256": "a0fd543fb3d851bc5bf50033a50b13038e096971a8c3353b8c867a04018ef146",
-          "bytes": 68709,
-          "server_date": "Wed, 09 Dec 2026 07:26:39 GMT",
+          "sha256": "f2aad781a81de0d5edcc1edf8e6a892e864f10e1f62c3ea295c7cca84785fd24",
+          "bytes": 68404,
+          "server_date": "Mon, 14 Dec 2026 10:25:41 GMT",
           "last_modified": null
         }
       ]
@@ -172551,7 +172653,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:38.234088+00:00",
+      "checked_at": "2026-12-14T10:25:39.251207+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2004000",
       "items": [
@@ -172572,11 +172674,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2004000",
-          "retrieved_at": "2026-12-09T07:26:38.991661+00:00",
+          "retrieved_at": "2026-12-14T10:25:40.933169+00:00",
           "status": 200,
           "sha256": "f9ba315beb9ef8c7d721380a6607b2c0ae261a3aea32f74f11a875d1a0a1a8ff",
           "bytes": 444,
-          "server_date": "Wed, 09 Dec 2026 07:26:38 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:40 GMT",
           "last_modified": null
         }
       ]
@@ -172773,7 +172875,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:46.586178+00:00",
+      "checked_at": "2026-12-14T10:25:48.347769+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Novosibirsk/gorod_Sochi/",
       "status": "source_page_missing",
@@ -172782,11 +172884,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Novosibirsk/gorod_Sochi/",
-          "retrieved_at": "2026-12-09T07:26:47.614756+00:00",
+          "retrieved_at": "2026-12-14T10:25:49.103208+00:00",
           "status": 404,
-          "sha256": "85740264d12335efcd591766a1f379292a29b54e7103f66f19de74bcc95266db",
-          "bytes": 67937,
-          "server_date": "Wed, 09 Dec 2026 07:26:47 GMT",
+          "sha256": "69aef868e04a451bf44419b64c137038b3f1429b6315a135450486326a0d4b95",
+          "bytes": 67996,
+          "server_date": "Mon, 14 Dec 2026 10:25:49 GMT",
           "last_modified": null
         }
       ]
@@ -172797,7 +172899,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:45.048232+00:00",
+      "checked_at": "2026-12-14T10:25:46.502812+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2064130",
       "items": [
@@ -172832,7 +172934,7 @@
           "classes": {
             "plazcard": 12560,
             "coupe": 20056,
-            "lux": 55877
+            "lux": 59336
           }
         },
         {
@@ -172864,11 +172966,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2064130",
-          "retrieved_at": "2026-12-09T07:26:46.580034+00:00",
+          "retrieved_at": "2026-12-14T10:25:48.341367+00:00",
           "status": 200,
-          "sha256": "aacb78cd9cc58eb8b9b854b29cd4a2618fa9f045e87991e531766bdb6903feb0",
+          "sha256": "feb3fc3c6a6683ee2ee5610b080de83a23641b65c4325060d4a74b60a877b1aa",
           "bytes": 1901,
-          "server_date": "Wed, 09 Dec 2026 07:26:46 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:48 GMT",
           "last_modified": null
         }
       ]
@@ -222364,7 +222466,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:52.978086+00:00",
+      "checked_at": "2026-12-14T10:24:53.101758+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Sankt-Peterburg/gorod_Ekaterinburg/",
       "items": [],
@@ -222373,11 +222475,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Sankt-Peterburg/gorod_Ekaterinburg/",
-          "retrieved_at": "2026-12-09T07:25:53.619074+00:00",
+          "retrieved_at": "2026-12-14T10:24:53.386414+00:00",
           "status": 200,
-          "sha256": "7a530b768efe26e5aa31c2b943c49ea9691aebf1e23390d4b07bd6fd752377c7",
-          "bytes": 116158,
-          "server_date": "Wed, 09 Dec 2026 07:25:53 GMT",
+          "sha256": "1dc4ee7ba7d69fe38d27d5a8e38205575d56ef040ed57ab7e9b5f13708c7a3f7",
+          "bytes": 117980,
+          "server_date": "Mon, 14 Dec 2026 10:24:53 GMT",
           "last_modified": null
         }
       ]
@@ -222388,7 +222490,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:52.118715+00:00",
+      "checked_at": "2026-12-14T10:24:51.054003+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2030000",
       "items": [
@@ -222456,7 +222558,7 @@
           "departure": "16:35:00",
           "classes": {
             "plazcard": 6110,
-            "coupe": 9949
+            "coupe": 10359
           }
         }
       ],
@@ -222465,11 +222567,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2030000",
-          "retrieved_at": "2026-12-09T07:25:52.974472+00:00",
+          "retrieved_at": "2026-12-14T10:24:53.098010+00:00",
           "status": 200,
-          "sha256": "214cc007c95a93ec7a4f9540a1925fc88863aefe9f0dcad38792525efbcd1b23",
-          "bytes": 2272,
-          "server_date": "Wed, 09 Dec 2026 07:25:52 GMT",
+          "sha256": "3c1e845ad26b783db41a5b229e588ae2f7d8a8e4766aab7a7a23fc6e19269fa4",
+          "bytes": 2273,
+          "server_date": "Mon, 14 Dec 2026 10:24:53 GMT",
           "last_modified": null
         }
       ]
@@ -222707,7 +222809,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:54.893165+00:00",
+      "checked_at": "2026-12-14T10:24:55.485778+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Sankt-Peterburg/gorod_Kazan/",
       "items": [],
@@ -222716,11 +222818,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Sankt-Peterburg/gorod_Kazan/",
-          "retrieved_at": "2026-12-09T07:25:55.317625+00:00",
+          "retrieved_at": "2026-12-14T10:24:55.768009+00:00",
           "status": 200,
-          "sha256": "cfed6e474aef2b6ac0b104979d9edfa3706b67e1875b9f76073f06a6c387f525",
-          "bytes": 198690,
-          "server_date": "Wed, 09 Dec 2026 07:25:55 GMT",
+          "sha256": "98d5baad85b79e98c15910c1d297cba3845ca4a7c7f68b0f904d33c898b57376",
+          "bytes": 202629,
+          "server_date": "Mon, 14 Dec 2026 10:24:55 GMT",
           "last_modified": null
         }
       ]
@@ -222731,7 +222833,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:53.630706+00:00",
+      "checked_at": "2026-12-14T10:24:53.398030+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2060615",
       "items": [
@@ -222755,7 +222857,7 @@
           "departure": "00:42:00",
           "classes": {
             "plazcard": 3384,
-            "coupe": 6434
+            "coupe": 5333
           }
         },
         {
@@ -222766,7 +222868,7 @@
           "departure": "06:05:00",
           "classes": {
             "plazcard": 3064,
-            "coupe": 6959
+            "coupe": 5228
           }
         }
       ],
@@ -222775,11 +222877,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2060615",
-          "retrieved_at": "2026-12-09T07:25:54.889505+00:00",
+          "retrieved_at": "2026-12-14T10:24:55.481966+00:00",
           "status": 200,
-          "sha256": "491bc813cad1882c8353684fb27e7cde4e910f03983d881197dcb2fa383ee0d2",
+          "sha256": "e939b4cd633c64b4994331f384631dc771bf9c0d48ebd0ded32202b51c9279b1",
           "bytes": 1171,
-          "server_date": "Wed, 09 Dec 2026 07:25:54 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:24:55 GMT",
           "last_modified": null
         }
       ]
@@ -222790,7 +222892,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:04.200730+00:00",
+      "checked_at": "2026-12-14T10:25:03.803778+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Sankt-Peterburg/gorod_Kaliningrad/",
       "items": [],
@@ -222799,11 +222901,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Sankt-Peterburg/gorod_Kaliningrad/",
-          "retrieved_at": "2026-12-09T07:26:04.480744+00:00",
+          "retrieved_at": "2026-12-14T10:25:04.083330+00:00",
           "status": 200,
-          "sha256": "b72d1901f90157d29fba1cc5a2713f6503880821580fd23a7d66ed8075c5912b",
-          "bytes": 112146,
-          "server_date": "Wed, 09 Dec 2026 07:26:04 GMT",
+          "sha256": "8e15bbf46aeb6ff8ee9a9af59127c31c40e3ee1346526eb489797afe6ea346bc",
+          "bytes": 113944,
+          "server_date": "Mon, 14 Dec 2026 10:25:03 GMT",
           "last_modified": null
         }
       ]
@@ -222814,7 +222916,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:02.196208+00:00",
+      "checked_at": "2026-12-14T10:25:02.159705+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2058000",
       "items": [],
@@ -222823,11 +222925,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2058000",
-          "retrieved_at": "2026-12-09T07:26:04.196732+00:00",
+          "retrieved_at": "2026-12-14T10:25:03.799764+00:00",
           "status": 200,
           "sha256": "de13337a7cc61ba0702fe5a5bf6511343ffa55939c33395b92405063365b214f",
           "bytes": 61,
-          "server_date": "Wed, 09 Dec 2026 07:26:04 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:03 GMT",
           "last_modified": null
         }
       ]
@@ -223419,31 +223521,31 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:01.900896+00:00",
+      "checked_at": "2026-12-14T10:25:01.862568+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Sankt-Peterburg/gorod_Mineralnye-Vody/",
       "items": [
         {
-          "price": 3323,
+          "price": 3077,
           "provider": "BUStour23",
           "number": null,
-          "departure": "2026-12-09T09:30:00+03:00",
+          "departure": "2026-12-13T09:30:00+03:00",
           "departure_stop": "АЗС Татнефть",
           "arrival_stop": "ост. Красный Пахарь"
         },
         {
-          "price": 3323,
+          "price": 3077,
           "provider": "Насиров М.М.",
           "number": null,
-          "departure": "2026-12-09T18:00:00+03:00",
+          "departure": "2026-12-13T18:00:00+03:00",
           "departure_stop": "АЗС Татнефть",
           "arrival_stop": "ост. Красный Пахарь"
         },
         {
-          "price": 2889,
+          "price": 2675,
           "provider": "Евротранс",
           "number": null,
-          "departure": "2026-12-09T23:25:00+03:00",
+          "departure": "2026-12-13T23:25:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "ост. Автосервис Кавказ"
         }
@@ -223453,11 +223555,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Sankt-Peterburg/gorod_Mineralnye-Vody/",
-          "retrieved_at": "2026-12-09T07:26:02.179809+00:00",
+          "retrieved_at": "2026-12-14T10:25:02.143428+00:00",
           "status": 200,
-          "sha256": "893b9027a5654c57089d0effd8f0a8e0e2bccd998b14e8eaa059f59f69cf00df",
-          "bytes": 209715,
-          "server_date": "Wed, 09 Dec 2026 07:26:01 GMT",
+          "sha256": "0b04b70b1d0b1dcec83969b6cc78b2037e97bb34f931ad1d399c50b10a7e7daf",
+          "bytes": 213724,
+          "server_date": "Mon, 14 Dec 2026 10:25:01 GMT",
           "last_modified": null
         }
       ]
@@ -223468,7 +223570,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:59.759905+00:00",
+      "checked_at": "2026-12-14T10:25:00.166252+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2064170",
       "items": [
@@ -223512,11 +223614,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2064170",
-          "retrieved_at": "2026-12-09T07:26:01.896969+00:00",
+          "retrieved_at": "2026-12-14T10:25:01.858587+00:00",
           "status": 200,
           "sha256": "7ec9cae08e6e9383a0e94df421ef87f53704b2646834b9479a9c5eb7a61055b8",
           "bytes": 1156,
-          "server_date": "Wed, 09 Dec 2026 07:26:01 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:01 GMT",
           "last_modified": null
         }
       ]
@@ -223650,119 +223752,119 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:50.436689+00:00",
+      "checked_at": "2026-12-14T10:24:50.605154+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Sankt-Peterburg/gorod_Moskva/",
       "items": [
         {
-          "price": 1543,
+          "price": 1040,
           "provider": "VolgaLine",
           "number": null,
-          "departure": "2026-12-06T06:30:00+03:00",
+          "departure": "2026-12-13T06:30:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Автовокзал Котельники"
         },
         {
-          "price": 1543,
+          "price": 1040,
           "provider": "Евротранс",
           "number": null,
-          "departure": "2026-12-06T11:00:00+03:00",
+          "departure": "2026-12-13T11:00:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Международный автовокзал Саларьево"
         },
         {
-          "price": 1543,
+          "price": 1040,
           "provider": "ФТК Сотранс",
           "number": null,
-          "departure": "2026-12-06T12:00:00+03:00",
+          "departure": "2026-12-13T12:00:00+03:00",
           "departure_stop": "Автовокзал Балтийский",
           "arrival_stop": "Международный автовокзал Северные Ворота"
         },
         {
-          "price": 1543,
+          "price": 1040,
           "provider": "Некрасов И.А.",
           "number": "10360",
-          "departure": "2026-12-06T13:45:00+03:00",
+          "departure": "2026-12-13T13:45:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Автостанция Новоясеневская"
         },
         {
-          "price": 1557,
+          "price": 1049,
           "provider": "Славянский Экспресс",
           "number": "5192",
-          "departure": "2026-12-06T20:00:00+03:00",
+          "departure": "2026-12-13T20:00:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Автовокзал Котельники"
         },
         {
-          "price": 1362,
+          "price": 1040,
           "provider": "Ecolines",
           "number": null,
-          "departure": "2026-12-06T21:00:00+03:00",
+          "departure": "2026-12-13T21:00:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Международный автовокзал Северные Ворота"
         },
         {
-          "price": 1557,
+          "price": 1049,
           "provider": "Невская Широта",
           "number": null,
-          "departure": "2026-12-06T21:00:00+03:00",
+          "departure": "2026-12-13T21:00:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Москва ОП Улица Исаковского"
         },
         {
-          "price": 1543,
+          "price": 1040,
           "provider": "Круиз 21",
           "number": "8194",
-          "departure": "2026-12-06T21:30:00+03:00",
+          "departure": "2026-12-13T21:30:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Автовокзал Центральный (Щёлковский)"
         },
         {
-          "price": 1543,
+          "price": 1040,
           "provider": "Пальмира",
           "number": null,
-          "departure": "2026-12-06T22:30:00+03:00",
+          "departure": "2026-12-13T22:30:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Автовокзал Центральный (Щёлковский)"
         },
         {
-          "price": 1700,
+          "price": 1000,
           "provider": "VolgaLine",
           "number": "4359",
-          "departure": "2026-12-06T23:00:00+03:00",
+          "departure": "2026-12-13T23:00:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Автовокзал Котельники"
         },
         {
-          "price": 1543,
+          "price": 1040,
           "provider": "ФТК Сотранс",
           "number": "11020",
-          "departure": "2026-12-06T23:00:00+03:00",
+          "departure": "2026-12-13T23:00:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Международный автовокзал Северные Ворота"
         },
         {
-          "price": 1070,
+          "price": 856,
           "provider": "Евротранс",
           "number": null,
-          "departure": "2026-12-06T23:25:00+03:00",
+          "departure": "2026-12-13T23:25:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Международный автовокзал Саларьево"
         },
         {
-          "price": 1543,
+          "price": 1040,
           "provider": "Евротранс",
           "number": null,
-          "departure": "2026-12-06T23:25:00+03:00",
+          "departure": "2026-12-13T23:25:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Международный автовокзал Саларьево"
         },
         {
-          "price": 1557,
+          "price": 1049,
           "provider": "Коротков А.А.",
           "number": null,
-          "departure": "2026-12-06T15:00:00+03:00",
+          "departure": "2026-12-13T15:00:00+03:00",
           "departure_stop": "ост. Балтийский вокзал",
           "arrival_stop": "Международный автовокзал Саларьево"
         }
@@ -223772,11 +223874,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Sankt-Peterburg/gorod_Moskva/",
-          "retrieved_at": "2026-12-09T07:25:52.082040+00:00",
+          "retrieved_at": "2026-12-14T10:24:51.021885+00:00",
           "status": 200,
-          "sha256": "7a7aa623c9db4a044b9304b1571fa47ce09d49c9f7bf4f012bde10a35c9500e4",
-          "bytes": 500944,
-          "server_date": "Wed, 09 Dec 2026 07:25:51 GMT",
+          "sha256": "da5a027d302d430ace5731b74fc1131066e2ecf07c1930829726077971aea314",
+          "bytes": 507084,
+          "server_date": "Mon, 14 Dec 2026 10:24:50 GMT",
           "last_modified": null
         }
       ]
@@ -223787,7 +223889,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:50.378236+00:00",
+      "checked_at": "2026-12-14T10:24:47.246010+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2000000",
       "items": [
@@ -223891,7 +223993,7 @@
           "departure": "13:08:00",
           "classes": {
             "plazcard": 1607,
-            "coupe": 2516
+            "coupe": 2496
           }
         },
         {
@@ -223915,6 +224017,28 @@
           "classes": {
             "plazcard": 3019,
             "coupe": 6463
+          }
+        },
+        {
+          "train": "241А",
+          "name": "",
+          "firm": false,
+          "hours": 10.3,
+          "departure": "17:54:00",
+          "classes": {
+            "plazcard": 3071,
+            "coupe": 3340
+          }
+        },
+        {
+          "train": "275А",
+          "name": "",
+          "firm": false,
+          "hours": 13.7,
+          "departure": "00:50:00",
+          "classes": {
+            "plazcard": 3237,
+            "coupe": 5076
           }
         },
         {
@@ -224006,6 +224130,18 @@
           }
         },
         {
+          "train": "257А",
+          "name": "",
+          "firm": false,
+          "hours": 12.1,
+          "departure": "02:25:00",
+          "classes": {
+            "sedentary": 1953,
+            "plazcard": 2937,
+            "coupe": 5076
+          }
+        },
+        {
           "train": "263А",
           "name": "",
           "firm": false,
@@ -224036,8 +224172,8 @@
           "departure": "22:00:00",
           "classes": {
             "plazcard": 2419,
-            "coupe": 3265,
-            "lux": 7287
+            "coupe": 2810,
+            "lux": 6463
           }
         },
         {
@@ -224104,7 +224240,7 @@
           "departure": "00:42:00",
           "classes": {
             "plazcard": 1911,
-            "coupe": 3670
+            "coupe": 3279
           }
         },
         {
@@ -224114,8 +224250,8 @@
           "hours": 7.2,
           "departure": "23:05:00",
           "classes": {
-            "plazcard": 2421,
-            "coupe": 3390
+            "plazcard": 1581,
+            "coupe": 2652
           }
         },
         {
@@ -224167,8 +224303,8 @@
           "departure": "10:20:00",
           "classes": {
             "plazcard": 2941,
-            "coupe": 5429,
-            "lux": 13617
+            "coupe": 5789,
+            "lux": 14987
           }
         },
         {
@@ -224179,7 +224315,7 @@
           "departure": "13:00:00",
           "classes": {
             "sedentary": 1298,
-            "lux": 41221
+            "lux": 79258
           }
         },
         {
@@ -224251,7 +224387,7 @@
           "departure": "11:03:00",
           "classes": {
             "plazcard": 2966,
-            "coupe": 4820
+            "coupe": 5265
           }
         },
         {
@@ -224305,7 +224441,19 @@
           "departure": "06:05:00",
           "classes": {
             "plazcard": 1568,
-            "coupe": 4249
+            "coupe": 3223
+          }
+        },
+        {
+          "train": "267У",
+          "name": "",
+          "firm": false,
+          "hours": 8.8,
+          "departure": "01:21:00",
+          "classes": {
+            "sedentary": 1953,
+            "plazcard": 2937,
+            "coupe": 3097
           }
         },
         {
@@ -224318,17 +224466,6 @@
             "plazcard": 1607,
             "coupe": 2241,
             "lux": 6779
-          }
-        },
-        {
-          "train": "253В",
-          "name": "",
-          "firm": false,
-          "hours": 8.8,
-          "departure": "19:53:00",
-          "classes": {
-            "plazcard": 2956,
-            "coupe": 3901
           }
         },
         {
@@ -224382,17 +224519,6 @@
           "classes": {
             "plazcard": 1607,
             "coupe": 2194
-          }
-        },
-        {
-          "train": "021У",
-          "name": "Двухэтажный",
-          "firm": false,
-          "hours": 10.5,
-          "departure": "23:05:00",
-          "classes": {
-            "coupe": 5172,
-            "lux": 13259
           }
         },
         {
@@ -224591,14 +224717,25 @@
           }
         },
         {
-          "train": "119У",
+          "train": "253В",
           "name": "",
           "firm": false,
-          "hours": 10.0,
-          "departure": "23:46:00",
+          "hours": 8.8,
+          "departure": "19:53:00",
           "classes": {
-            "plazcard": 2956,
-            "coupe": 3125
+            "plazcard": 2966,
+            "coupe": 5070
+          }
+        },
+        {
+          "train": "253В",
+          "name": "",
+          "firm": false,
+          "hours": 8.3,
+          "departure": "01:55:00",
+          "classes": {
+            "plazcard": 2966,
+            "coupe": 5070
           }
         }
       ],
@@ -224607,11 +224744,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2000000",
-          "retrieved_at": "2026-12-09T07:25:50.433140+00:00",
+          "retrieved_at": "2026-12-14T10:24:50.601316+00:00",
           "status": 200,
-          "sha256": "53e4e87e2e93c6260702bd04486cfe4050bcbdebb69d2608e51fc56f121b7383",
-          "bytes": 26394,
-          "server_date": "Wed, 09 Dec 2026 07:25:50 GMT",
+          "sha256": "9885cf4d51866f06ddcf0dd571f629b56702ff5ed57f701a895e1b66beb0eaa6",
+          "bytes": 27497,
+          "server_date": "Mon, 14 Dec 2026 10:24:50 GMT",
           "last_modified": null
         }
       ]
@@ -224892,7 +225029,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:56.943588+00:00",
+      "checked_at": "2026-12-14T10:24:57.674287+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Sankt-Peterburg/gorod_Novosibirsk/",
       "status": "source_page_missing",
@@ -224901,11 +225038,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Sankt-Peterburg/gorod_Novosibirsk/",
-          "retrieved_at": "2026-12-09T07:25:57.852317+00:00",
+          "retrieved_at": "2026-12-14T10:24:58.371744+00:00",
           "status": 404,
-          "sha256": "92ad3380084decf907c6690e20c51ac6b7315aa785be55a72994602088294d2f",
-          "bytes": 68697,
-          "server_date": "Wed, 09 Dec 2026 07:25:57 GMT",
+          "sha256": "960eee6c32fd03de3e4e4fa9fec261b5cfd36513b2aa913013a4d57d4edf1e6e",
+          "bytes": 68760,
+          "server_date": "Mon, 14 Dec 2026 10:24:58 GMT",
           "last_modified": null
         }
       ]
@@ -224916,7 +225053,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:55.334217+00:00",
+      "checked_at": "2026-12-14T10:24:55.784214+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2044000",
       "items": [
@@ -224937,11 +225074,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2044000",
-          "retrieved_at": "2026-12-09T07:25:56.939763+00:00",
+          "retrieved_at": "2026-12-14T10:24:57.670456+00:00",
           "status": 200,
           "sha256": "75161adb595a6d3a9b3d2b8232b4d5adcda41be1ced4dba44551a28f866e6caa",
           "bytes": 445,
-          "server_date": "Wed, 09 Dec 2026 07:25:56 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:24:57 GMT",
           "last_modified": null
         }
       ]
@@ -226205,7 +226342,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:59.465898+00:00",
+      "checked_at": "2026-12-14T10:24:59.871869+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Sankt-Peterburg/gorod_Sochi/",
       "items": [],
@@ -226214,11 +226351,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Sankt-Peterburg/gorod_Sochi/",
-          "retrieved_at": "2026-12-09T07:25:59.745984+00:00",
+          "retrieved_at": "2026-12-14T10:25:00.152588+00:00",
           "status": 200,
-          "sha256": "57acc5e291e4475acec89e384520138ed0040d846500299c5fec98ff5a26713d",
-          "bytes": 142131,
-          "server_date": "Wed, 09 Dec 2026 07:25:59 GMT",
+          "sha256": "91e4e01786ab6c5a79470dee45d7473cdf26899d1d0a3ba3c76dff5de2b9c6ff",
+          "bytes": 145028,
+          "server_date": "Mon, 14 Dec 2026 10:24:59 GMT",
           "last_modified": null
         }
       ]
@@ -226229,7 +226366,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:25:57.856043+00:00",
+      "checked_at": "2026-12-14T10:24:58.375663+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2064130",
       "items": [
@@ -226274,11 +226411,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2064130",
-          "retrieved_at": "2026-12-09T07:25:59.462087+00:00",
+          "retrieved_at": "2026-12-14T10:24:59.867728+00:00",
           "status": 200,
           "sha256": "e40a5c20bc474c94055be663f46a14d8255d188d3498dc290f664450e6e72887",
           "bytes": 1246,
-          "server_date": "Wed, 09 Dec 2026 07:25:59 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:24:59 GMT",
           "last_modified": null
         }
       ]
@@ -238505,7 +238642,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:56.495793+00:00",
+      "checked_at": "2026-12-14T10:26:00.761109+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Sochi/gorod_Ekaterinburg/",
       "items": [],
@@ -238514,11 +238651,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Sochi/gorod_Ekaterinburg/",
-          "retrieved_at": "2026-12-09T07:26:57.004038+00:00",
+          "retrieved_at": "2026-12-14T10:26:01.047850+00:00",
           "status": 200,
-          "sha256": "8f88f02462bd904ecbac206b9dd20178d17d3e8c2e5c6cb94d7b9a3c6af9b38f",
-          "bytes": 114425,
-          "server_date": "Wed, 09 Dec 2026 07:26:56 GMT",
+          "sha256": "c573c2fa835abb77df610aa385efc8b368baf7bc2bb85179ab40eae994b9977e",
+          "bytes": 114224,
+          "server_date": "Mon, 14 Dec 2026 10:26:00 GMT",
           "last_modified": null
         }
       ]
@@ -238529,7 +238666,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:55.214279+00:00",
+      "checked_at": "2026-12-14T10:25:58.731474+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064130&term2=2030000",
       "items": [
@@ -238541,7 +238678,7 @@
           "departure": "19:54:00",
           "classes": {
             "plazcard": 5474,
-            "coupe": 10217,
+            "coupe": 7519,
             "lux": 32907
           }
         },
@@ -238586,11 +238723,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064130&term2=2030000",
-          "retrieved_at": "2026-12-09T07:26:56.489137+00:00",
+          "retrieved_at": "2026-12-14T10:26:00.754213+00:00",
           "status": 200,
-          "sha256": "4a597dd93ee6c10d7bae80a9fce20c3dd468ed116e91149f3fab51449e06ab7c",
-          "bytes": 1571,
-          "server_date": "Wed, 09 Dec 2026 07:26:56 GMT",
+          "sha256": "950ef02eee493e6969e435f0ffe23c9c3e7008bbf2e16294ee32aacaa8e69b30",
+          "bytes": 1570,
+          "server_date": "Mon, 14 Dec 2026 10:26:00 GMT",
           "last_modified": null
         }
       ]
@@ -238601,7 +238738,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:58.654355+00:00",
+      "checked_at": "2026-12-14T10:26:02.692071+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Sochi/gorod_Kazan/",
       "items": [],
@@ -238610,11 +238747,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Sochi/gorod_Kazan/",
-          "retrieved_at": "2026-12-09T07:26:58.931105+00:00",
+          "retrieved_at": "2026-12-14T10:26:02.972889+00:00",
           "status": 200,
-          "sha256": "02b55b53a374014543ceda3d6737c9f0cc269a60b0e632a402430855a0d10cf4",
-          "bytes": 135744,
-          "server_date": "Wed, 09 Dec 2026 07:26:58 GMT",
+          "sha256": "c4fa7c361920280f6472fbfe0d388cc01628e1b6199deb0ba12eab1eb9698261",
+          "bytes": 138068,
+          "server_date": "Mon, 14 Dec 2026 10:26:02 GMT",
           "last_modified": null
         }
       ]
@@ -238625,7 +238762,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:57.018672+00:00",
+      "checked_at": "2026-12-14T10:26:01.062493+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064130&term2=2060615",
       "items": [
@@ -238637,7 +238774,7 @@
           "departure": "23:18:00",
           "classes": {
             "plazcard": 6709,
-            "coupe": 8483,
+            "coupe": 5050,
             "lux": 25155
           }
         },
@@ -238673,7 +238810,7 @@
           "classes": {
             "plazcard": 8543,
             "coupe": 10891,
-            "lux": 35151
+            "lux": 37726
           }
         },
         {
@@ -238693,11 +238830,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064130&term2=2060615",
-          "retrieved_at": "2026-12-09T07:26:58.647587+00:00",
+          "retrieved_at": "2026-12-14T10:26:02.685015+00:00",
           "status": 200,
-          "sha256": "00be40e556e93d3c429ec7e68c87fa31410a32a33e2d680145c53947fe94437d",
+          "sha256": "007136696616f1334595de4934f09d7b5f0321cf862ffa179d63a21d4ce124b8",
           "bytes": 1915,
-          "server_date": "Wed, 09 Dec 2026 07:26:58 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:02 GMT",
           "last_modified": null
         }
       ]
@@ -238708,7 +238845,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:05.467051+00:00",
+      "checked_at": "2026-12-14T10:26:09.219416+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Sochi/gorod_Kaliningrad/",
       "status": "source_page_missing",
@@ -238717,11 +238854,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Sochi/gorod_Kaliningrad/",
-          "retrieved_at": "2026-12-09T07:27:06.380479+00:00",
+          "retrieved_at": "2026-12-14T10:26:10.012684+00:00",
           "status": 404,
-          "sha256": "66721ff25ec16f0c1f10ae7f947222233c1dd1ba6299cb492a9215f678e1e3ca",
-          "bytes": 67966,
-          "server_date": "Wed, 09 Dec 2026 07:27:06 GMT",
+          "sha256": "253df84c1840d356eba22b8c81aab2874137ad3bd3f9d7678a37a9baae1ee479",
+          "bytes": 68357,
+          "server_date": "Mon, 14 Dec 2026 10:26:09 GMT",
           "last_modified": null
         }
       ]
@@ -238732,7 +238869,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:03.919303+00:00",
+      "checked_at": "2026-12-14T10:26:07.437304+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064130&term2=2058000",
       "items": [],
@@ -238741,11 +238878,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064130&term2=2058000",
-          "retrieved_at": "2026-12-09T07:27:05.460092+00:00",
+          "retrieved_at": "2026-12-14T10:26:09.212241+00:00",
           "status": 200,
           "sha256": "4c1f8d36529aa8b1a3953895aa48fda9c863aae385f5784845344b0e0f72c5a7",
           "bytes": 61,
-          "server_date": "Wed, 09 Dec 2026 07:27:05 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:09 GMT",
           "last_modified": null
         }
       ]
@@ -238756,7 +238893,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:03.622637+00:00",
+      "checked_at": "2026-12-14T10:26:07.136176+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Sochi/gorod_Mineralnye-Vody/",
       "items": [
@@ -238764,7 +238901,7 @@
           "price": 3797,
           "provider": "Куренной В.А.",
           "number": "575/3973",
-          "departure": "2026-12-06T12:50:00+03:00",
+          "departure": "2026-12-13T12:50:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Автовокзал Новый"
         },
@@ -238772,7 +238909,7 @@
           "price": 3301,
           "provider": "Лакнея-Сервис",
           "number": "501",
-          "departure": "2026-12-06T17:55:00+03:00",
+          "departure": "2026-12-13T17:55:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Автовокзал Пригородный"
         }
@@ -238782,11 +238919,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Sochi/gorod_Mineralnye-Vody/",
-          "retrieved_at": "2026-12-09T07:27:03.900537+00:00",
+          "retrieved_at": "2026-12-14T10:26:07.418840+00:00",
           "status": 200,
-          "sha256": "d9bca64e9456035970bc5025c5e2ad2c7a1210a7ae2d394dbf78b3bf5974b0a9",
-          "bytes": 179260,
-          "server_date": "Wed, 09 Dec 2026 07:27:03 GMT",
+          "sha256": "200e6686a5f9c3338fc6b3f2aa032bb50eb0c768ab5ef2a19cc74c1465f5f27f",
+          "bytes": 182532,
+          "server_date": "Mon, 14 Dec 2026 10:26:07 GMT",
           "last_modified": null
         }
       ]
@@ -238797,7 +238934,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:01.873049+00:00",
+      "checked_at": "2026-12-14T10:26:05.669663+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064130&term2=2064170",
       "items": [
@@ -238810,7 +238947,7 @@
           "classes": {
             "plazcard": 1981,
             "coupe": 2518,
-            "lux": 13775
+            "lux": 14155
           }
         },
         {
@@ -238821,8 +238958,8 @@
           "departure": "16:31:00",
           "classes": {
             "sedentary": 1538,
-            "plazcard": 1981,
-            "coupe": 2737,
+            "plazcard": 1922,
+            "coupe": 2264,
             "lux": 7155
           }
         }
@@ -238832,11 +238969,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064130&term2=2064170",
-          "retrieved_at": "2026-12-09T07:27:03.615770+00:00",
+          "retrieved_at": "2026-12-14T10:26:07.128952+00:00",
           "status": 200,
-          "sha256": "32d75c702bb96729774183c11bdfddb178fdbf3e2537ec2ab981fe352e0370dd",
+          "sha256": "d2921ed4a8d19a7ecc49b1693f37ee665536dcd1cda7ad3cac5397ac2a02ccff",
           "bytes": 866,
-          "server_date": "Wed, 09 Dec 2026 07:27:03 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:07 GMT",
           "last_modified": null
         }
       ]
@@ -238847,7 +238984,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:51.719114+00:00",
+      "checked_at": "2026-12-14T10:25:56.400650+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Sochi/gorod_Moskva/",
       "items": [
@@ -238855,7 +238992,7 @@
           "price": 6642,
           "provider": "Автобусный Туризм",
           "number": null,
-          "departure": "2026-12-06T06:00:00+03:00",
+          "departure": "2026-12-13T06:00:00+03:00",
           "departure_stop": "парковка возле гостиницы Баден-Баден",
           "arrival_stop": "Автовокзал Котельники"
         },
@@ -238863,7 +239000,7 @@
           "price": 5775,
           "provider": "Горизон-Тур",
           "number": null,
-          "departure": "2026-12-06T12:00:00+03:00",
+          "departure": "2026-12-13T12:00:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Автовокзал Центральный (Щёлковский)"
         },
@@ -238871,7 +239008,7 @@
           "price": 6642,
           "provider": "Автобусный Туризм",
           "number": null,
-          "departure": "2026-12-06T18:30:00+03:00",
+          "departure": "2026-12-13T18:30:00+03:00",
           "departure_stop": "ост. Аэропорт Сочи",
           "arrival_stop": "Автовокзал Котельники"
         },
@@ -238879,7 +239016,7 @@
           "price": 6642,
           "provider": "Автобусный Туризм",
           "number": null,
-          "departure": "2026-12-06T18:35:00+03:00",
+          "departure": "2026-12-13T18:35:00+03:00",
           "departure_stop": "ост. Аэропорт Сочи",
           "arrival_stop": "Автовокзал Котельники"
         },
@@ -238887,7 +239024,7 @@
           "price": 6642,
           "provider": "Автобусный Туризм",
           "number": null,
-          "departure": "2026-12-06T19:45:00+03:00",
+          "departure": "2026-12-13T19:45:00+03:00",
           "departure_stop": "Автовокзал",
           "arrival_stop": "Автовокзал Котельники"
         }
@@ -238897,11 +239034,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Sochi/gorod_Moskva/",
-          "retrieved_at": "2026-12-09T07:26:53.355593+00:00",
+          "retrieved_at": "2026-12-14T10:25:56.680330+00:00",
           "status": 200,
-          "sha256": "7e1d9351267948c5c535d476263f27367f1d28864fab33612922fb54245c1d60",
-          "bytes": 275274,
-          "server_date": "Wed, 09 Dec 2026 07:26:53 GMT",
+          "sha256": "a9a21829c8eb88175c427b356b90d2fb96ed5f0b67aed4bc57976b3dee77d4a2",
+          "bytes": 280751,
+          "server_date": "Mon, 14 Dec 2026 10:25:56 GMT",
           "last_modified": null
         }
       ]
@@ -238912,7 +239049,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:51.686109+00:00",
+      "checked_at": "2026-12-14T10:25:54.260247+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064130&term2=2000000",
       "items": [
@@ -238931,7 +239068,7 @@
           "train": "102С",
           "name": "Премиум",
           "firm": true,
-          "hours": 23.1,
+          "hours": 22.7,
           "departure": "21:35:00",
           "classes": {
             "coupe": 3787,
@@ -238958,7 +239095,7 @@
           "departure": "02:55:00",
           "classes": {
             "plazcard": 6115,
-            "coupe": 5917
+            "coupe": 6151
           }
         },
         {
@@ -238969,7 +239106,7 @@
           "departure": "20:28:00",
           "classes": {
             "coupe": 4390,
-            "lux": 21877
+            "lux": 24255
           }
         },
         {
@@ -239084,7 +239221,7 @@
           "departure": "08:49:00",
           "classes": {
             "plazcard": 3209,
-            "coupe": 5117
+            "coupe": 3164
           }
         },
         {
@@ -239096,7 +239233,7 @@
           "classes": {
             "plazcard": 3421,
             "coupe": 5142,
-            "lux": 27703
+            "lux": 29457
           }
         },
         {
@@ -239118,7 +239255,7 @@
           "departure": "21:48:00",
           "classes": {
             "plazcard": 2954,
-            "coupe": 5052,
+            "coupe": 3695,
             "lux": 20505
           }
         }
@@ -239128,11 +239265,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064130&term2=2000000",
-          "retrieved_at": "2026-12-09T07:26:51.712445+00:00",
+          "retrieved_at": "2026-12-14T10:25:56.393771+00:00",
           "status": 200,
-          "sha256": "52c5944a8e3648d5cb511ea45cd600ca5821db352543b40c963d9341715b20ea",
+          "sha256": "1d152ea9b232c76078cbc290d02d7f942dc23c043ab26d0b715016ff988ea3ee",
           "bytes": 6707,
-          "server_date": "Wed, 09 Dec 2026 07:26:51 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:56 GMT",
           "last_modified": null
         }
       ]
@@ -239143,7 +239280,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:27:01.166761+00:00",
+      "checked_at": "2026-12-14T10:26:04.941389+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Sochi/gorod_Novosibirsk/",
       "status": "source_page_missing",
@@ -239152,11 +239289,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Sochi/gorod_Novosibirsk/",
-          "retrieved_at": "2026-12-09T07:27:01.866190+00:00",
+          "retrieved_at": "2026-12-14T10:26:05.662671+00:00",
           "status": 404,
-          "sha256": "b197373040ba5ba119406a97b1d2e49f32038f8af53f25fcdbe70ca43c6c7c88",
-          "bytes": 67953,
-          "server_date": "Wed, 09 Dec 2026 07:27:01 GMT",
+          "sha256": "8e9d423da3f78e9733a038220f745f13186f5a78f680bb89a611dc2c84476db7",
+          "bytes": 68002,
+          "server_date": "Mon, 14 Dec 2026 10:26:05 GMT",
           "last_modified": null
         }
       ]
@@ -239167,7 +239304,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:58.948122+00:00",
+      "checked_at": "2026-12-14T10:26:02.988950+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064130&term2=2044000",
       "items": [
@@ -239190,7 +239327,7 @@
           "departure": "13:59:00",
           "classes": {
             "plazcard": 11934,
-            "coupe": 14384,
+            "coupe": 14618,
             "lux": 45618
           }
         },
@@ -239223,11 +239360,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064130&term2=2044000",
-          "retrieved_at": "2026-12-09T07:27:01.159843+00:00",
+          "retrieved_at": "2026-12-14T10:26:04.934250+00:00",
           "status": 200,
-          "sha256": "640f6bce17d7f3c335a4e1cee27fa066ad7f3472d6fc35e3030532ce5069f80e",
+          "sha256": "4856ee7d154928ec5553c7f3796d517db5ff6f7f607d78fc6bc3baa5ce58cbd5",
           "bytes": 1544,
-          "server_date": "Wed, 09 Dec 2026 07:27:01 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:26:04 GMT",
           "last_modified": null
         }
       ]
@@ -239238,7 +239375,7 @@
       "mode": "bus",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:54.288354+00:00",
+      "checked_at": "2026-12-14T10:25:58.433032+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://bus.tutu.ru/raspisanie/gorod_Sochi/gorod_Sankt-Peterburg/",
       "items": [],
@@ -239247,11 +239384,11 @@
       "receipts": [
         {
           "url": "https://bus.tutu.ru/raspisanie/gorod_Sochi/gorod_Sankt-Peterburg/",
-          "retrieved_at": "2026-12-09T07:26:55.197420+00:00",
+          "retrieved_at": "2026-12-14T10:25:58.714725+00:00",
           "status": 200,
-          "sha256": "5240fcb78fd46e2dafe1bc414f5668c79cc859d38fe14bf12f219f36d5e19f57",
-          "bytes": 145149,
-          "server_date": "Wed, 09 Dec 2026 07:26:54 GMT",
+          "sha256": "805388b86de3c9c63fbee5dc9ff36cf97e96f322b1cb9efb947f52f50ca710e4",
+          "bytes": 148426,
+          "server_date": "Mon, 14 Dec 2026 10:25:58 GMT",
           "last_modified": null
         }
       ]
@@ -239262,7 +239399,7 @@
       "mode": "rail",
       "currency": "RUB",
       "basis": "one_way",
-      "checked_at": "2026-12-09T07:26:53.378688+00:00",
+      "checked_at": "2026-12-14T10:25:56.703192+00:00",
       "price_period": "undated_reference_not_monthly_history",
       "source": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064130&term2=2004000",
       "items": [
@@ -239307,11 +239444,11 @@
       "receipts": [
         {
           "url": "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064130&term2=2004000",
-          "retrieved_at": "2026-12-09T07:26:54.278191+00:00",
+          "retrieved_at": "2026-12-14T10:25:58.426178+00:00",
           "status": 200,
           "sha256": "4d3b93165c17221087ab35ee081783ee246632ebde8150e04c47199b1c5ff244",
           "bytes": 1244,
-          "server_date": "Wed, 09 Dec 2026 07:26:54 GMT",
+          "server_date": "Mon, 14 Dec 2026 10:25:58 GMT",
           "last_modified": null
         }
       ]

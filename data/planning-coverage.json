@@ -1,8 +1,8 @@
 {
-  "retrieved_at": "2026-12-09T10:34:12.160321+00:00",
+  "retrieved_at": "2026-12-14T10:26:40.906205+00:00",
   "origin_count": 50,
   "catalog_city_count": 1644,
-  "transport_records": 91888,
+  "transport_records": 91876,
   "current_air_pairs": 13869,
   "air_spring_months_complete": 1827,
   "air_autumn_months_complete": 743,
@@ -140,7 +140,7 @@
       "priced_destinations": {
         "air": 1344,
         "rail": 48,
-        "bus": 17
+        "bus": 16
       }
     },
     {

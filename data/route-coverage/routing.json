@@ -1,5 +1,5 @@
 {
-  "snapshot_at": "2026-12-09T10:34:12.160321+00:00",
+  "snapshot_at": "2026-12-14T10:26:40.906205+00:00",
   "months": [
     "2027-02",
     "2027-03",
@@ -7697,7 +7697,7 @@
       "destination": "Минеральные Воды",
       "direct_complete": false,
       "status": "ok",
-      "price": 12682.74,
+      "price": 12543.71,
       "legs": [
         {
           "origin": "Барнаул",
@@ -7721,7 +7721,7 @@
           "origin": "Москва",
           "destination": "Минеральные Воды",
           "mode": "rail",
-          "price": 5038.97,
+          "price": 4899.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -8466,17 +8466,17 @@
       "destination": "Санкт-Петербург",
       "direct_complete": false,
       "status": "ok",
-      "price": 11548.04,
+      "price": 10936.51,
       "legs": [
         {
           "origin": "Барнаул",
-          "destination": "Москва",
+          "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 7643.77,
+          "price": 5640.01,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044800&term2=2000000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044800&term2=2030000"
           ],
           "months": [
             "2027-02",
@@ -8487,14 +8487,14 @@
           ]
         },
         {
-          "origin": "Москва",
+          "origin": "Екатеринбург",
           "destination": "Санкт-Петербург",
           "mode": "rail",
-          "price": 3904.27,
+          "price": 5296.5,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2004000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2004000"
           ],
           "months": [
             "2027-02",
@@ -8507,7 +8507,7 @@
       ],
       "cities": [
         "Барнаул",
-        "Москва",
+        "Екатеринбург",
         "Санкт-Петербург"
       ],
       "known_transfers": 1,
@@ -10517,7 +10517,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 8408.47,
+      "price": 7873.59,
       "legs": [
         {
           "origin": "Брянск",
@@ -10541,7 +10541,7 @@
           "origin": "Москва",
           "destination": "Казань",
           "mode": "rail",
-          "price": 4609.96,
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -11189,7 +11189,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 11716.8,
+      "price": 12512.64,
       "legs": [
         {
           "origin": "Брянск",
@@ -11213,7 +11213,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -13420,7 +13420,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 8816.62,
+      "price": 9158.76,
       "legs": [
         {
           "origin": "Великий Новгород",
@@ -13444,7 +13444,7 @@
           "origin": "Москва",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 5317.82,
+          "price": 5659.96,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -13656,7 +13656,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 8108.76,
+      "price": 7573.88,
       "legs": [
         {
           "origin": "Великий Новгород",
@@ -13680,7 +13680,7 @@
           "origin": "Москва",
           "destination": "Казань",
           "mode": "rail",
-          "price": 4609.96,
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -14143,7 +14143,7 @@
       "destination": "Минеральные Воды",
       "direct_complete": false,
       "status": "ok",
-      "price": 8537.77,
+      "price": 8398.74,
       "legs": [
         {
           "origin": "Великий Новгород",
@@ -14167,7 +14167,7 @@
           "origin": "Москва",
           "destination": "Минеральные Воды",
           "mode": "rail",
-          "price": 5038.97,
+          "price": 4899.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -14370,7 +14370,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 11417.09,
+      "price": 12212.93,
       "legs": [
         {
           "origin": "Великий Новгород",
@@ -14394,7 +14394,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -15086,17 +15086,17 @@
       "destination": "Сочи",
       "direct_complete": false,
       "status": "ok",
-      "price": 9653.49,
+      "price": 9641.12,
       "legs": [
         {
           "origin": "Великий Новгород",
-          "destination": "Тверь",
+          "destination": "Москва",
           "mode": "rail",
-          "price": 3168.72,
+          "price": 3498.8,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004400&term2=2004600"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004400&term2=2000000"
           ],
           "months": [
             "2027-02",
@@ -15107,14 +15107,14 @@
           ]
         },
         {
-          "origin": "Тверь",
+          "origin": "Москва",
           "destination": "Сочи",
           "mode": "rail",
-          "price": 6484.77,
+          "price": 6142.32,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004600&term2=2064130"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2064130"
           ],
           "months": [
             "2027-02",
@@ -15127,7 +15127,7 @@
       ],
       "cities": [
         "Великий Новгород",
-        "Тверь",
+        "Москва",
         "Сочи"
       ],
       "known_transfers": 1,
@@ -25498,7 +25498,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 7880.31,
+      "price": 7345.43,
       "legs": [
         {
           "origin": "Вологда",
@@ -25522,7 +25522,7 @@
           "origin": "Москва",
           "destination": "Казань",
           "mode": "rail",
-          "price": 4609.96,
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -28258,7 +28258,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 8850.21,
+      "price": 9192.35,
       "legs": [
         {
           "origin": "Воронеж",
@@ -28282,7 +28282,7 @@
           "origin": "Москва",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 5317.82,
+          "price": 5659.96,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -31189,7 +31189,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 8383.17,
+      "price": 8459.62,
       "legs": [
         {
           "origin": "Выборг",
@@ -31213,7 +31213,7 @@
           "origin": "Санкт-Петербург",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 6057.17,
+          "price": 6133.62,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -31425,7 +31425,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 8843.97,
+      "price": 7787.72,
       "legs": [
         {
           "origin": "Выборг",
@@ -31449,7 +31449,7 @@
           "origin": "Санкт-Петербург",
           "destination": "Казань",
           "mode": "rail",
-          "price": 6517.97,
+          "price": 5461.72,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -37492,7 +37492,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 8853.82,
+      "price": 9195.96,
       "legs": [
         {
           "origin": "Донецк",
@@ -37516,7 +37516,7 @@
           "origin": "Москва",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 5317.82,
+          "price": 5659.96,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -37728,7 +37728,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 7579.7,
+      "price": 7611.08,
       "legs": [
         {
           "origin": "Донецк",
@@ -37751,12 +37751,12 @@
         {
           "origin": "Москва",
           "destination": "Казань",
-          "mode": "bus",
-          "price": 4043.7,
+          "mode": "rail",
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Kazan/"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2060615"
           ],
           "months": [
             "2027-02",
@@ -38215,7 +38215,7 @@
       "destination": "Минеральные Воды",
       "direct_complete": false,
       "status": "ok",
-      "price": 8574.97,
+      "price": 8435.94,
       "legs": [
         {
           "origin": "Донецк",
@@ -38239,7 +38239,7 @@
           "origin": "Москва",
           "destination": "Минеральные Воды",
           "mode": "rail",
-          "price": 5038.97,
+          "price": 4899.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -38484,7 +38484,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 11454.29,
+      "price": 12250.13,
       "legs": [
         {
           "origin": "Донецк",
@@ -38508,7 +38508,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -39068,7 +39068,7 @@
       "destination": "Санкт-Петербург",
       "direct_complete": false,
       "status": "ok",
-      "price": 5412.7,
+      "price": 5562.75,
       "legs": [
         {
           "origin": "Донецк",
@@ -39092,7 +39092,7 @@
           "origin": "Москва",
           "destination": "Санкт-Петербург",
           "mode": "bus",
-          "price": 1876.7,
+          "price": 2026.75,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -39242,7 +39242,7 @@
       "destination": "Сочи",
       "direct_complete": false,
       "status": "ok",
-      "price": 9845.09,
+      "price": 9678.32,
       "legs": [
         {
           "origin": "Донецк",
@@ -39266,7 +39266,7 @@
           "origin": "Москва",
           "destination": "Сочи",
           "mode": "rail",
-          "price": 6309.09,
+          "price": 6142.32,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -40198,17 +40198,17 @@
       "destination": "Брянск",
       "direct_complete": false,
       "status": "ok",
-      "price": 8961.27,
+      "price": 8789.71,
       "legs": [
         {
           "origin": "Екатеринбург",
-          "destination": "Тверь",
+          "destination": "Санкт-Петербург",
           "mode": "rail",
-          "price": 6426.96,
+          "price": 5296.5,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2004600"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2004000"
           ],
           "months": [
             "2027-02",
@@ -40219,14 +40219,14 @@
           ]
         },
         {
-          "origin": "Тверь",
+          "origin": "Санкт-Петербург",
           "destination": "Брянск",
           "mode": "rail",
-          "price": 2534.31,
+          "price": 3493.21,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004600&term2=2000427"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2000427"
           ],
           "months": [
             "2027-02",
@@ -40239,7 +40239,7 @@
       ],
       "cities": [
         "Екатеринбург",
-        "Тверь",
+        "Санкт-Петербург",
         "Брянск"
       ],
       "known_transfers": 1,
@@ -40256,13 +40256,13 @@
       "destination": "Великий Новгород",
       "direct_complete": false,
       "status": "ok",
-      "price": 9563.3,
+      "price": 9504.36,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Москва",
           "mode": "rail",
-          "price": 5806.78,
+          "price": 5747.84,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -40462,13 +40462,13 @@
       "destination": "Воронеж",
       "direct_complete": false,
       "status": "ok",
-      "price": 9047.19,
+      "price": 8988.25,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Москва",
           "mode": "rail",
-          "price": 5806.78,
+          "price": 5747.84,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -40520,13 +40520,13 @@
       "destination": "Выборг",
       "direct_complete": false,
       "status": "ok",
-      "price": 7932.06,
+      "price": 7269.49,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Санкт-Петербург",
           "mode": "rail",
-          "price": 5959.07,
+          "price": 5296.5,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -40615,13 +40615,13 @@
       "destination": "Донецк",
       "direct_complete": false,
       "status": "ok",
-      "price": 9360.12,
+      "price": 9301.18,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Москва",
           "mode": "rail",
-          "price": 5806.78,
+          "price": 5747.84,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -40759,13 +40759,13 @@
       "destination": "Иваново",
       "direct_complete": false,
       "status": "ok",
-      "price": 8035.63,
+      "price": 7976.69,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Москва",
           "mode": "rail",
-          "price": 5806.78,
+          "price": 5747.84,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -40854,13 +40854,13 @@
       "destination": "Казань",
       "direct_complete": true,
       "status": "ok",
-      "price": 4114.03,
+      "price": 4105.25,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Казань",
           "mode": "rail",
-          "price": 4114.03,
+          "price": 4105.25,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -40934,13 +40934,13 @@
       "destination": "Калуга",
       "direct_complete": false,
       "status": "ok",
-      "price": 8202.46,
+      "price": 7539.89,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Санкт-Петербург",
           "mode": "rail",
-          "price": 5959.07,
+          "price": 5296.5,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -41066,13 +41066,13 @@
       "destination": "Красногорск",
       "direct_complete": false,
       "status": "ok",
-      "price": 5900.77,
+      "price": 5841.83,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Москва",
           "mode": "rail",
-          "price": 5806.78,
+          "price": 5747.84,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -41161,13 +41161,13 @@
       "destination": "Липецк",
       "direct_complete": false,
       "status": "ok",
-      "price": 9114.3,
+      "price": 9055.36,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Москва",
           "mode": "rail",
-          "price": 5806.78,
+          "price": 5747.84,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -41297,13 +41297,13 @@
       "destination": "Москва",
       "direct_complete": true,
       "status": "ok",
-      "price": 5806.78,
+      "price": 5747.84,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Москва",
           "mode": "rail",
-          "price": 5806.78,
+          "price": 5747.84,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -41334,13 +41334,13 @@
       "destination": "Мурманск",
       "direct_complete": false,
       "status": "ok",
-      "price": 12169.53,
+      "price": 11506.96,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Санкт-Петербург",
           "mode": "rail",
-          "price": 5959.07,
+          "price": 5296.5,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -41503,13 +41503,13 @@
       "destination": "Орел",
       "direct_complete": false,
       "status": "ok",
-      "price": 8271.65,
+      "price": 8212.71,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Москва",
           "mode": "rail",
-          "price": 5806.78,
+          "price": 5747.84,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -41635,13 +41635,13 @@
       "destination": "Петрозаводск",
       "direct_complete": false,
       "status": "ok",
-      "price": 9330.43,
+      "price": 8667.86,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Санкт-Петербург",
           "mode": "rail",
-          "price": 5959.07,
+          "price": 5296.5,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -41847,13 +41847,13 @@
       "destination": "Санкт-Петербург",
       "direct_complete": true,
       "status": "ok",
-      "price": 5959.07,
+      "price": 5296.5,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Санкт-Петербург",
           "mode": "rail",
-          "price": 5959.07,
+          "price": 5296.5,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -41979,13 +41979,13 @@
       "destination": "Сочи",
       "direct_complete": true,
       "status": "ok",
-      "price": 13971.98,
+      "price": 14109.33,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Сочи",
           "mode": "rail",
-          "price": 13971.98,
+          "price": 14109.33,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -42016,13 +42016,13 @@
       "destination": "Ставрополь",
       "direct_complete": false,
       "status": "ok",
-      "price": 11593.73,
+      "price": 11534.79,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Москва",
           "mode": "rail",
-          "price": 5806.78,
+          "price": 5747.84,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -42117,13 +42117,13 @@
       "destination": "Тамбов",
       "direct_complete": false,
       "status": "ok",
-      "price": 8679.12,
+      "price": 8016.55,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Санкт-Петербург",
           "mode": "rail",
-          "price": 5959.07,
+          "price": 5296.5,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -42221,13 +42221,13 @@
       "destination": "Тула",
       "direct_complete": false,
       "status": "ok",
-      "price": 8058.0,
+      "price": 7999.06,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Москва",
           "mode": "rail",
-          "price": 5806.78,
+          "price": 5747.84,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -42390,13 +42390,13 @@
       "destination": "Чебоксары",
       "direct_complete": false,
       "status": "ok",
-      "price": 7965.14,
+      "price": 7906.2,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Москва",
           "mode": "rail",
-          "price": 5806.78,
+          "price": 5747.84,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -42522,13 +42522,13 @@
       "destination": "Ясиноватая",
       "direct_complete": false,
       "status": "ok",
-      "price": 9484.92,
+      "price": 9425.98,
       "legs": [
         {
           "origin": "Екатеринбург",
           "destination": "Москва",
           "mode": "rail",
-          "price": 5806.78,
+          "price": 5747.84,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -43491,7 +43491,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 7546.67,
+      "price": 7888.81,
       "legs": [
         {
           "origin": "Иваново",
@@ -43515,7 +43515,7 @@
           "origin": "Москва",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 5317.82,
+          "price": 5659.96,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -43669,17 +43669,17 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 6436.46,
+      "price": 6303.93,
       "legs": [
         {
           "origin": "Иваново",
-          "destination": "Ульяновск",
+          "destination": "Москва",
           "mode": "rail",
-          "price": 4033.63,
+          "price": 2228.85,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2010050&term2=2024900"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2010050&term2=2000000"
           ],
           "months": [
             "2027-02",
@@ -43690,14 +43690,14 @@
           ]
         },
         {
-          "origin": "Ульяновск",
+          "origin": "Москва",
           "destination": "Казань",
           "mode": "rail",
-          "price": 2402.83,
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2024900&term2=2060615"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2060615"
           ],
           "months": [
             "2027-02",
@@ -43710,7 +43710,7 @@
       ],
       "cities": [
         "Иваново",
-        "Ульяновск",
+        "Москва",
         "Казань"
       ],
       "known_transfers": 1,
@@ -44137,7 +44137,7 @@
       "destination": "Минеральные Воды",
       "direct_complete": false,
       "status": "ok",
-      "price": 7267.82,
+      "price": 7128.79,
       "legs": [
         {
           "origin": "Иваново",
@@ -44161,7 +44161,7 @@
           "origin": "Москва",
           "destination": "Минеральные Воды",
           "mode": "rail",
-          "price": 5038.97,
+          "price": 4899.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -44364,7 +44364,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 10147.14,
+      "price": 10942.98,
       "legs": [
         {
           "origin": "Иваново",
@@ -44388,7 +44388,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -46057,13 +46057,13 @@
       "destination": "Брянск",
       "direct_complete": false,
       "status": "ok",
-      "price": 7197.37,
+      "price": 6445.97,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -46115,13 +46115,13 @@
       "destination": "Великий Новгород",
       "direct_complete": false,
       "status": "ok",
-      "price": 7190.23,
+      "price": 6438.83,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -46290,13 +46290,13 @@
       "destination": "Вологда",
       "direct_complete": false,
       "status": "ok",
-      "price": 6688.03,
+      "price": 5936.63,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -46385,13 +46385,13 @@
       "destination": "Выборг",
       "direct_complete": false,
       "status": "ok",
-      "price": 6759.36,
+      "price": 6007.96,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -46480,13 +46480,13 @@
       "destination": "Донецк",
       "direct_complete": false,
       "status": "ok",
-      "price": 6987.05,
+      "price": 6235.65,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -46581,13 +46581,13 @@
       "destination": "Екатеринбург",
       "direct_complete": true,
       "status": "ok",
-      "price": 4330.59,
+      "price": 3992.47,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 4330.59,
+          "price": 3992.47,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -46659,13 +46659,13 @@
       "destination": "Иваново",
       "direct_complete": false,
       "status": "ok",
-      "price": 5662.56,
+      "price": 4911.16,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -46797,13 +46797,13 @@
       "destination": "Калуга",
       "direct_complete": false,
       "status": "ok",
-      "price": 6073.27,
+      "price": 5321.87,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -46929,13 +46929,13 @@
       "destination": "Красногорск",
       "direct_complete": false,
       "status": "ok",
-      "price": 3527.7,
+      "price": 2776.3,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -47024,13 +47024,13 @@
       "destination": "Липецк",
       "direct_complete": false,
       "status": "ok",
-      "price": 6741.23,
+      "price": 5989.83,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -47162,13 +47162,13 @@
       "destination": "Москва",
       "direct_complete": true,
       "status": "ok",
-      "price": 3433.71,
+      "price": 2682.31,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -47199,13 +47199,13 @@
       "destination": "Мурманск",
       "direct_complete": false,
       "status": "ok",
-      "price": 11205.43,
+      "price": 10454.03,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -47368,13 +47368,13 @@
       "destination": "Орел",
       "direct_complete": false,
       "status": "ok",
-      "price": 5898.58,
+      "price": 5147.18,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -47500,13 +47500,13 @@
       "destination": "Петрозаводск",
       "direct_complete": false,
       "status": "ok",
-      "price": 8877.62,
+      "price": 8126.22,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -47712,13 +47712,13 @@
       "destination": "Санкт-Петербург",
       "direct_complete": true,
       "status": "ok",
-      "price": 6133.81,
+      "price": 4776.96,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Санкт-Петербург",
           "mode": "rail",
-          "price": 6133.81,
+          "price": 4776.96,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -47786,13 +47786,13 @@
       "destination": "Смоленск",
       "direct_complete": false,
       "status": "ok",
-      "price": 7324.75,
+      "price": 6573.35,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -47844,13 +47844,13 @@
       "destination": "Сочи",
       "direct_complete": true,
       "status": "ok",
-      "price": 9217.95,
+      "price": 9074.73,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Сочи",
           "mode": "rail",
-          "price": 9217.95,
+          "price": 9074.73,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -47881,13 +47881,13 @@
       "destination": "Ставрополь",
       "direct_complete": false,
       "status": "ok",
-      "price": 9220.66,
+      "price": 8469.26,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -47982,13 +47982,13 @@
       "destination": "Тамбов",
       "direct_complete": false,
       "status": "ok",
-      "price": 6895.11,
+      "price": 6143.71,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -48086,13 +48086,13 @@
       "destination": "Тула",
       "direct_complete": false,
       "status": "ok",
-      "price": 5684.93,
+      "price": 4933.53,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -48222,13 +48222,13 @@
       "destination": "Хабаровск",
       "direct_complete": false,
       "status": "ok",
-      "price": 21572.76,
+      "price": 20821.36,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -48280,13 +48280,13 @@
       "destination": "Чебоксары",
       "direct_complete": false,
       "status": "ok",
-      "price": 5592.07,
+      "price": 4840.67,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -48433,13 +48433,13 @@
       "destination": "Ясиноватая",
       "direct_complete": false,
       "status": "ok",
-      "price": 7111.85,
+      "price": 6360.45,
       "legs": [
         {
           "origin": "Казань",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3433.71,
+          "price": 2682.31,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -52675,17 +52675,17 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 8114.98,
+      "price": 8261.95,
       "legs": [
         {
           "origin": "Калуга",
-          "destination": "Москва",
+          "destination": "Тверь",
           "mode": "rail",
-          "price": 2797.16,
+          "price": 2234.44,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000351&term2=2000000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000351&term2=2004600"
           ],
           "months": [
             "2027-02",
@@ -52696,14 +52696,14 @@
           ]
         },
         {
-          "origin": "Москва",
+          "origin": "Тверь",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 5317.82,
+          "price": 6027.51,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2030000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004600&term2=2030000"
           ],
           "months": [
             "2027-02",
@@ -52716,7 +52716,7 @@
       ],
       "cities": [
         "Калуга",
-        "Москва",
+        "Тверь",
         "Екатеринбург"
       ],
       "known_transfers": 1,
@@ -52911,7 +52911,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 7407.12,
+      "price": 6872.24,
       "legs": [
         {
           "origin": "Калуга",
@@ -52935,7 +52935,7 @@
           "origin": "Москва",
           "destination": "Казань",
           "mode": "rail",
-          "price": 4609.96,
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -53567,7 +53567,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 10715.45,
+      "price": 11511.29,
       "legs": [
         {
           "origin": "Калуга",
@@ -53591,7 +53591,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -62142,7 +62142,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 5411.81,
+      "price": 5753.95,
       "legs": [
         {
           "origin": "Красногорск",
@@ -62166,7 +62166,7 @@
           "origin": "Москва",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 5317.82,
+          "price": 5659.96,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -62378,7 +62378,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 4137.69,
+      "price": 4169.07,
       "legs": [
         {
           "origin": "Красногорск",
@@ -62401,12 +62401,12 @@
         {
           "origin": "Москва",
           "destination": "Казань",
-          "mode": "bus",
-          "price": 4043.7,
+          "mode": "rail",
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Kazan/"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2060615"
           ],
           "months": [
             "2027-02",
@@ -62807,7 +62807,7 @@
       "destination": "Минеральные Воды",
       "direct_complete": false,
       "status": "ok",
-      "price": 5132.96,
+      "price": 4993.93,
       "legs": [
         {
           "origin": "Красногорск",
@@ -62831,7 +62831,7 @@
           "origin": "Москва",
           "destination": "Минеральные Воды",
           "mode": "rail",
-          "price": 5038.97,
+          "price": 4899.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -63076,7 +63076,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 8012.28,
+      "price": 8808.12,
       "legs": [
         {
           "origin": "Красногорск",
@@ -63100,7 +63100,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -63660,7 +63660,7 @@
       "destination": "Санкт-Петербург",
       "direct_complete": false,
       "status": "ok",
-      "price": 1970.69,
+      "price": 2120.74,
       "legs": [
         {
           "origin": "Красногорск",
@@ -63684,7 +63684,7 @@
           "origin": "Москва",
           "destination": "Санкт-Петербург",
           "mode": "bus",
-          "price": 1876.7,
+          "price": 2026.75,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -63834,7 +63834,7 @@
       "destination": "Сочи",
       "direct_complete": false,
       "status": "ok",
-      "price": 6403.08,
+      "price": 6236.31,
       "legs": [
         {
           "origin": "Красногорск",
@@ -63858,7 +63858,7 @@
           "origin": "Москва",
           "destination": "Сочи",
           "mode": "rail",
-          "price": 6309.09,
+          "price": 6142.32,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -66803,17 +66803,17 @@
       "destination": "Санкт-Петербург",
       "direct_complete": false,
       "status": "ok",
-      "price": 9553.03,
+      "price": 9248.45,
       "legs": [
         {
           "origin": "Курган",
-          "destination": "Челябинск",
+          "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 3129.43,
+          "price": 3951.95,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2040600&term2=2040000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2040600&term2=2030000"
           ],
           "months": [
             "2027-02",
@@ -66824,14 +66824,14 @@
           ]
         },
         {
-          "origin": "Челябинск",
+          "origin": "Екатеринбург",
           "destination": "Санкт-Петербург",
           "mode": "rail",
-          "price": 6423.6,
+          "price": 5296.5,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2040000&term2=2004000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2030000&term2=2004000"
           ],
           "months": [
             "2027-02",
@@ -66844,7 +66844,7 @@
       ],
       "cities": [
         "Курган",
-        "Челябинск",
+        "Екатеринбург",
         "Санкт-Петербург"
       ],
       "known_transfers": 1,
@@ -68550,7 +68550,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 8858.56,
+      "price": 9200.7,
       "legs": [
         {
           "origin": "Липецк",
@@ -68574,7 +68574,7 @@
           "origin": "Москва",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 5317.82,
+          "price": 5659.96,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -68786,7 +68786,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 8150.7,
+      "price": 7615.82,
       "legs": [
         {
           "origin": "Липецк",
@@ -68810,7 +68810,7 @@
           "origin": "Москва",
           "destination": "Казань",
           "mode": "rail",
-          "price": 4609.96,
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -69402,7 +69402,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 11459.03,
+      "price": 12254.87,
       "legs": [
         {
           "origin": "Липецк",
@@ -69426,7 +69426,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -71428,13 +71428,13 @@
       "destination": "Екатеринбург",
       "direct_complete": true,
       "status": "ok",
-      "price": 5317.82,
+      "price": 5659.96,
       "legs": [
         {
           "origin": "Москва",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 5317.82,
+          "price": 5659.96,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -71580,13 +71580,13 @@
       "destination": "Казань",
       "direct_complete": true,
       "status": "ok",
-      "price": 4609.96,
+      "price": 4075.08,
       "legs": [
         {
           "origin": "Москва",
           "destination": "Казань",
           "mode": "rail",
-          "price": 4609.96,
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -71901,13 +71901,13 @@
       "destination": "Минеральные Воды",
       "direct_complete": true,
       "status": "ok",
-      "price": 5038.97,
+      "price": 4899.94,
       "legs": [
         {
           "origin": "Москва",
           "destination": "Минеральные Воды",
           "mode": "rail",
-          "price": 5038.97,
+          "price": 4899.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -72049,13 +72049,13 @@
       "destination": "Новосибирск",
       "direct_complete": true,
       "status": "ok",
-      "price": 7918.29,
+      "price": 8714.13,
       "legs": [
         {
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -72425,13 +72425,13 @@
       "destination": "Санкт-Петербург",
       "direct_complete": true,
       "status": "ok",
-      "price": 3904.27,
+      "price": 3942.78,
       "legs": [
         {
           "origin": "Москва",
           "destination": "Санкт-Петербург",
           "mode": "rail",
-          "price": 3904.27,
+          "price": 3942.78,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -72536,13 +72536,13 @@
       "destination": "Сочи",
       "direct_complete": true,
       "status": "ok",
-      "price": 6309.09,
+      "price": 6142.32,
       "legs": [
         {
           "origin": "Москва",
           "destination": "Сочи",
           "mode": "rail",
-          "price": 6309.09,
+          "price": 6142.32,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -74200,7 +74200,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 12539.38,
+      "price": 12004.5,
       "legs": [
         {
           "origin": "Мурманск",
@@ -74224,7 +74224,7 @@
           "origin": "Москва",
           "destination": "Казань",
           "mode": "rail",
-          "price": 4609.96,
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -74687,7 +74687,7 @@
       "destination": "Минеральные Воды",
       "direct_complete": false,
       "status": "ok",
-      "price": 12968.39,
+      "price": 12829.36,
       "legs": [
         {
           "origin": "Мурманск",
@@ -74711,7 +74711,7 @@
           "origin": "Москва",
           "destination": "Минеральные Воды",
           "mode": "rail",
-          "price": 5038.97,
+          "price": 4899.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -74898,7 +74898,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 15847.71,
+      "price": 16643.55,
       "legs": [
         {
           "origin": "Мурманск",
@@ -74922,7 +74922,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -79027,17 +79027,17 @@
       "destination": "Астрахань",
       "direct_complete": false,
       "status": "ok",
-      "price": 14493.48,
+      "price": 14649.75,
       "legs": [
         {
           "origin": "Новосибирск",
-          "destination": "Москва",
+          "destination": "Санкт-Петербург",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 10066.74,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2000000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2004000"
           ],
           "months": [
             "2027-02",
@@ -79048,14 +79048,14 @@
           ]
         },
         {
-          "origin": "Москва",
+          "origin": "Санкт-Петербург",
           "destination": "Астрахань",
           "mode": "rail",
-          "price": 6889.44,
+          "price": 4583.01,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2020600"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2020600"
           ],
           "months": [
             "2027-02",
@@ -79068,7 +79068,7 @@
       ],
       "cities": [
         "Новосибирск",
-        "Москва",
+        "Санкт-Петербург",
         "Астрахань"
       ],
       "known_transfers": 1,
@@ -79223,13 +79223,13 @@
       "destination": "Брянск",
       "direct_complete": false,
       "status": "ok",
-      "price": 11367.7,
+      "price": 11899.6,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -79281,13 +79281,13 @@
       "destination": "Великий Новгород",
       "direct_complete": false,
       "status": "ok",
-      "price": 11360.56,
+      "price": 11892.46,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -79524,13 +79524,13 @@
       "destination": "Выборг",
       "direct_complete": false,
       "status": "ok",
-      "price": 10929.69,
+      "price": 11461.59,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -79619,13 +79619,13 @@
       "destination": "Донецк",
       "direct_complete": false,
       "status": "ok",
-      "price": 11157.38,
+      "price": 11689.28,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -79720,13 +79720,13 @@
       "destination": "Екатеринбург",
       "direct_complete": true,
       "status": "ok",
-      "price": 4759.69,
+      "price": 5069.83,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 4759.69,
+          "price": 5069.83,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -79800,13 +79800,13 @@
       "destination": "Иваново",
       "direct_complete": false,
       "status": "ok",
-      "price": 9832.89,
+      "price": 10364.79,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -79895,13 +79895,13 @@
       "destination": "Казань",
       "direct_complete": true,
       "status": "ok",
-      "price": 8667.84,
+      "price": 8598.08,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Казань",
           "mode": "rail",
-          "price": 8667.84,
+          "price": 8598.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -79975,13 +79975,13 @@
       "destination": "Калуга",
       "direct_complete": false,
       "status": "ok",
-      "price": 10243.6,
+      "price": 10775.5,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -80107,13 +80107,13 @@
       "destination": "Красногорск",
       "direct_complete": false,
       "status": "ok",
-      "price": 7698.03,
+      "price": 8229.93,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -80202,13 +80202,13 @@
       "destination": "Липецк",
       "direct_complete": false,
       "status": "ok",
-      "price": 10911.56,
+      "price": 11443.46,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -80340,13 +80340,13 @@
       "destination": "Москва",
       "direct_complete": true,
       "status": "ok",
-      "price": 7604.04,
+      "price": 8135.94,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -80377,13 +80377,13 @@
       "destination": "Мурманск",
       "direct_complete": false,
       "status": "ok",
-      "price": 15375.76,
+      "price": 15907.66,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -80509,13 +80509,13 @@
       "destination": "Орел",
       "direct_complete": false,
       "status": "ok",
-      "price": 10068.91,
+      "price": 10600.81,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -80567,13 +80567,13 @@
       "destination": "Оренбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 7821.0,
+      "price": 8131.14,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 4759.69,
+          "price": 5069.83,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -80662,17 +80662,17 @@
       "destination": "Петрозаводск",
       "direct_complete": false,
       "status": "ok",
-      "price": 13047.95,
+      "price": 13438.1,
       "legs": [
         {
           "origin": "Новосибирск",
-          "destination": "Москва",
+          "destination": "Санкт-Петербург",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 10066.74,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2000000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2044000&term2=2004000"
           ],
           "months": [
             "2027-02",
@@ -80683,14 +80683,14 @@
           ]
         },
         {
-          "origin": "Москва",
+          "origin": "Санкт-Петербург",
           "destination": "Петрозаводск",
           "mode": "rail",
-          "price": 5443.91,
+          "price": 3371.36,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2004300"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2004300"
           ],
           "months": [
             "2027-02",
@@ -80703,7 +80703,7 @@
       ],
       "cities": [
         "Новосибирск",
-        "Москва",
+        "Санкт-Петербург",
         "Петрозаводск"
       ],
       "known_transfers": 1,
@@ -80946,13 +80946,13 @@
       "destination": "Смоленск",
       "direct_complete": false,
       "status": "ok",
-      "price": 11495.08,
+      "price": 12026.98,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -81041,13 +81041,13 @@
       "destination": "Ставрополь",
       "direct_complete": false,
       "status": "ok",
-      "price": 13390.99,
+      "price": 13922.89,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -81179,13 +81179,13 @@
       "destination": "Тверь",
       "direct_complete": false,
       "status": "ok",
-      "price": 10247.68,
+      "price": 10779.58,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -81246,13 +81246,13 @@
       "destination": "Тула",
       "direct_complete": false,
       "status": "ok",
-      "price": 9855.26,
+      "price": 10387.16,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -81436,13 +81436,13 @@
       "destination": "Чебоксары",
       "direct_complete": false,
       "status": "ok",
-      "price": 9762.4,
+      "price": 10294.3,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -81568,13 +81568,13 @@
       "destination": "Ясиноватая",
       "direct_complete": false,
       "status": "ok",
-      "price": 11282.18,
+      "price": 11814.08,
       "legs": [
         {
           "origin": "Новосибирск",
           "destination": "Москва",
           "mode": "rail",
-          "price": 7604.04,
+          "price": 8135.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -85314,7 +85314,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 8014.74,
+      "price": 8356.88,
       "legs": [
         {
           "origin": "Орел",
@@ -85338,7 +85338,7 @@
           "origin": "Москва",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 5317.82,
+          "price": 5659.96,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -85550,7 +85550,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 7306.88,
+      "price": 6772.0,
       "legs": [
         {
           "origin": "Орел",
@@ -85574,7 +85574,7 @@
           "origin": "Москва",
           "destination": "Казань",
           "mode": "rail",
-          "price": 4609.96,
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -86243,7 +86243,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 10615.21,
+      "price": 11411.05,
       "legs": [
         {
           "origin": "Орел",
@@ -86267,7 +86267,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -94346,7 +94346,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 9195.27,
+      "price": 9271.72,
       "legs": [
         {
           "origin": "Петрозаводск",
@@ -94370,7 +94370,7 @@
           "origin": "Санкт-Петербург",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 6057.17,
+          "price": 6133.62,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -94582,17 +94582,17 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 9585.29,
+      "price": 8599.82,
       "legs": [
         {
           "origin": "Петрозаводск",
-          "destination": "Москва",
+          "destination": "Санкт-Петербург",
           "mode": "rail",
-          "price": 4975.33,
+          "price": 3138.1,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004300&term2=2000000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004300&term2=2004000"
           ],
           "months": [
             "2027-02",
@@ -94603,14 +94603,14 @@
           ]
         },
         {
-          "origin": "Москва",
+          "origin": "Санкт-Петербург",
           "destination": "Казань",
           "mode": "rail",
-          "price": 4609.96,
+          "price": 5461.72,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2060615"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2060615"
           ],
           "months": [
             "2027-02",
@@ -94623,7 +94623,7 @@
       ],
       "cities": [
         "Петрозаводск",
-        "Москва",
+        "Санкт-Петербург",
         "Казань"
       ],
       "known_transfers": 1,
@@ -95317,17 +95317,17 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 12893.62,
+      "price": 13059.39,
       "legs": [
         {
           "origin": "Петрозаводск",
-          "destination": "Москва",
+          "destination": "Санкт-Петербург",
           "mode": "rail",
-          "price": 4975.33,
+          "price": 3138.1,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004300&term2=2000000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004300&term2=2004000"
           ],
           "months": [
             "2027-02",
@@ -95338,14 +95338,14 @@
           ]
         },
         {
-          "origin": "Москва",
+          "origin": "Санкт-Петербург",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 9921.29,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2044000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2004000&term2=2044000"
           ],
           "months": [
             "2027-02",
@@ -95358,7 +95358,7 @@
       ],
       "cities": [
         "Петрозаводск",
-        "Москва",
+        "Санкт-Петербург",
         "Новосибирск"
       ],
       "known_transfers": 1,
@@ -97700,7 +97700,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 26231.89,
+      "price": 26542.03,
       "legs": [
         {
           "origin": "Петропавловск-Камчатский",
@@ -97728,7 +97728,7 @@
           "origin": "Новосибирск",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 4759.69,
+          "price": 5069.83,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -97952,7 +97952,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 30140.04,
+      "price": 30070.28,
       "legs": [
         {
           "origin": "Петропавловск-Камчатский",
@@ -97980,7 +97980,7 @@
           "origin": "Новосибирск",
           "destination": "Казань",
           "mode": "rail",
-          "price": 8667.84,
+          "price": 8598.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -98908,7 +98908,7 @@
       "destination": "Оренбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 29293.2,
+      "price": 29603.34,
       "legs": [
         {
           "origin": "Петропавловск-Камчатский",
@@ -98936,7 +98936,7 @@
           "origin": "Новосибирск",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 4759.69,
+          "price": 5069.83,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -108635,13 +108635,13 @@
       "destination": "Барнаул",
       "direct_complete": false,
       "status": "ok",
-      "price": 11784.69,
+      "price": 11826.92,
       "legs": [
         {
           "origin": "Санкт-Петербург",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3922.18,
+          "price": 3964.41,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -109032,13 +109032,13 @@
       "destination": "Донецк",
       "direct_complete": false,
       "status": "ok",
-      "price": 5243.44,
+      "price": 4701.25,
       "legs": [
         {
           "origin": "Санкт-Петербург",
           "destination": "Москва",
           "mode": "bus",
-          "price": 1690.1,
+          "price": 1147.91,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -109133,13 +109133,13 @@
       "destination": "Екатеринбург",
       "direct_complete": true,
       "status": "ok",
-      "price": 6057.17,
+      "price": 6133.62,
       "legs": [
         {
           "origin": "Санкт-Петербург",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 6057.17,
+          "price": 6133.62,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -109293,13 +109293,13 @@
       "destination": "Казань",
       "direct_complete": true,
       "status": "ok",
-      "price": 6517.97,
+      "price": 5461.72,
       "legs": [
         {
           "origin": "Санкт-Петербург",
           "destination": "Казань",
           "mode": "rail",
-          "price": 6517.97,
+          "price": 5461.72,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -109505,13 +109505,13 @@
       "destination": "Красногорск",
       "direct_complete": false,
       "status": "ok",
-      "price": 1784.09,
+      "price": 1241.9,
       "legs": [
         {
           "origin": "Санкт-Петербург",
           "destination": "Москва",
           "mode": "bus",
-          "price": 1690.1,
+          "price": 1147.91,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -109732,13 +109732,13 @@
       "destination": "Москва",
       "direct_complete": true,
       "status": "ok",
-      "price": 3922.18,
+      "price": 3964.41,
       "legs": [
         {
           "origin": "Санкт-Петербург",
           "destination": "Москва",
           "mode": "rail",
-          "price": 3922.18,
+          "price": 3964.41,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -110783,13 +110783,13 @@
       "destination": "Ясиноватая",
       "direct_complete": false,
       "status": "ok",
-      "price": 5368.24,
+      "price": 4826.05,
       "legs": [
         {
           "origin": "Санкт-Петербург",
           "destination": "Москва",
           "mode": "bus",
-          "price": 1690.1,
+          "price": 1147.91,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -114464,17 +114464,17 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 9329.57,
+      "price": 9595.41,
       "legs": [
         {
           "origin": "Смоленск",
-          "destination": "Москва",
+          "destination": "Вологда",
           "mode": "rail",
-          "price": 4011.75,
+          "price": 3457.4,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000170&term2=2000000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000170&term2=2010041"
           ],
           "months": [
             "2027-02",
@@ -114485,14 +114485,14 @@
           ]
         },
         {
-          "origin": "Москва",
+          "origin": "Вологда",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 5317.82,
+          "price": 6138.01,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2030000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2010041&term2=2030000"
           ],
           "months": [
             "2027-02",
@@ -114505,7 +114505,7 @@
       ],
       "cities": [
         "Смоленск",
-        "Москва",
+        "Вологда",
         "Екатеринбург"
       ],
       "known_transfers": 1,
@@ -114700,7 +114700,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 8621.71,
+      "price": 8086.83,
       "legs": [
         {
           "origin": "Смоленск",
@@ -114724,7 +114724,7 @@
           "origin": "Москва",
           "destination": "Казань",
           "mode": "rail",
-          "price": 4609.96,
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -115353,7 +115353,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 11930.04,
+      "price": 12725.88,
       "legs": [
         {
           "origin": "Смоленск",
@@ -115377,7 +115377,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -117605,7 +117605,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 11104.77,
+      "price": 11446.91,
       "legs": [
         {
           "origin": "Ставрополь",
@@ -117629,7 +117629,7 @@
           "origin": "Москва",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 5317.82,
+          "price": 5659.96,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -117841,17 +117841,17 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 10124.6,
+      "price": 9862.03,
       "legs": [
         {
           "origin": "Ставрополь",
-          "destination": "Ростов-на-Дону",
+          "destination": "Москва",
           "mode": "rail",
-          "price": 2649.56,
+          "price": 5786.95,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064700&term2=2064000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064700&term2=2000000"
           ],
           "months": [
             "2027-02",
@@ -117862,14 +117862,14 @@
           ]
         },
         {
-          "origin": "Ростов-на-Дону",
+          "origin": "Москва",
           "destination": "Казань",
           "mode": "rail",
-          "price": 7475.04,
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064000&term2=2060615"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2060615"
           ],
           "months": [
             "2027-02",
@@ -117882,7 +117882,7 @@
       ],
       "cities": [
         "Ставрополь",
-        "Ростов-на-Дону",
+        "Москва",
         "Казань"
       ],
       "known_transfers": 1,
@@ -118328,17 +118328,17 @@
       "destination": "Минеральные Воды",
       "direct_complete": false,
       "status": "ok",
-      "price": 5507.05,
+      "price": 5471.42,
       "legs": [
         {
           "origin": "Ставрополь",
-          "destination": "Ростов-на-Дону",
+          "destination": "Сочи",
           "mode": "rail",
-          "price": 2649.56,
+          "price": 2796.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064700&term2=2064000"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064700&term2=2064130"
           ],
           "months": [
             "2027-02",
@@ -118349,14 +118349,14 @@
           ]
         },
         {
-          "origin": "Ростов-на-Дону",
+          "origin": "Сочи",
           "destination": "Минеральные Воды",
           "mode": "rail",
-          "price": 2857.49,
+          "price": 2675.29,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064000&term2=2064170"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2064130&term2=2064170"
           ],
           "months": [
             "2027-02",
@@ -118369,7 +118369,7 @@
       ],
       "cities": [
         "Ставрополь",
-        "Ростов-на-Дону",
+        "Сочи",
         "Минеральные Воды"
       ],
       "known_transfers": 1,
@@ -118597,7 +118597,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 13705.24,
+      "price": 14501.08,
       "legs": [
         {
           "origin": "Ставрополь",
@@ -118621,7 +118621,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -120830,7 +120830,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 8777.22,
+      "price": 8853.67,
       "legs": [
         {
           "origin": "Тамбов",
@@ -120854,7 +120854,7 @@
           "origin": "Санкт-Петербург",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 6057.17,
+          "price": 6133.62,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -124526,7 +124526,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 10301.41,
+      "price": 11097.25,
       "legs": [
         {
           "origin": "Тверь",
@@ -124550,7 +124550,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -126673,7 +126673,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 9269.82,
+      "price": 9611.96,
       "legs": [
         {
           "origin": "Торез",
@@ -126697,7 +126697,7 @@
           "origin": "Москва",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 5317.82,
+          "price": 5659.96,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -126909,7 +126909,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 7995.7,
+      "price": 8027.08,
       "legs": [
         {
           "origin": "Торез",
@@ -126932,12 +126932,12 @@
         {
           "origin": "Москва",
           "destination": "Казань",
-          "mode": "bus",
-          "price": 4043.7,
+          "mode": "rail",
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Kazan/"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2060615"
           ],
           "months": [
             "2027-02",
@@ -127396,7 +127396,7 @@
       "destination": "Минеральные Воды",
       "direct_complete": false,
       "status": "ok",
-      "price": 8990.97,
+      "price": 8851.94,
       "legs": [
         {
           "origin": "Торез",
@@ -127420,7 +127420,7 @@
           "origin": "Москва",
           "destination": "Минеральные Воды",
           "mode": "rail",
-          "price": 5038.97,
+          "price": 4899.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -127665,7 +127665,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 11870.29,
+      "price": 12666.13,
       "legs": [
         {
           "origin": "Торез",
@@ -127689,7 +127689,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -128249,7 +128249,7 @@
       "destination": "Санкт-Петербург",
       "direct_complete": false,
       "status": "ok",
-      "price": 5828.7,
+      "price": 5978.75,
       "legs": [
         {
           "origin": "Торез",
@@ -128273,7 +128273,7 @@
           "origin": "Москва",
           "destination": "Санкт-Петербург",
           "mode": "bus",
-          "price": 1876.7,
+          "price": 2026.75,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -128423,7 +128423,7 @@
       "destination": "Сочи",
       "direct_complete": false,
       "status": "ok",
-      "price": 10261.09,
+      "price": 10094.32,
       "legs": [
         {
           "origin": "Торез",
@@ -128447,7 +128447,7 @@
           "origin": "Москва",
           "destination": "Сочи",
           "mode": "rail",
-          "price": 6309.09,
+          "price": 6142.32,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -130134,7 +130134,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 7733.21,
+      "price": 8075.35,
       "legs": [
         {
           "origin": "Тула",
@@ -130158,7 +130158,7 @@
           "origin": "Москва",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 5317.82,
+          "price": 5659.96,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -130370,7 +130370,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 7025.35,
+      "price": 6490.47,
       "legs": [
         {
           "origin": "Тула",
@@ -130394,7 +130394,7 @@
           "origin": "Москва",
           "destination": "Казань",
           "mode": "rail",
-          "price": 4609.96,
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -131023,7 +131023,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 10333.68,
+      "price": 11129.52,
       "legs": [
         {
           "origin": "Тула",
@@ -131047,7 +131047,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -139255,7 +139255,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 7520.93,
+      "price": 7863.07,
       "legs": [
         {
           "origin": "Чебоксары",
@@ -139279,7 +139279,7 @@
           "origin": "Москва",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 5317.82,
+          "price": 5659.96,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -139915,7 +139915,7 @@
       "destination": "Минеральные Воды",
       "direct_complete": false,
       "status": "ok",
-      "price": 7242.08,
+      "price": 7103.05,
       "legs": [
         {
           "origin": "Чебоксары",
@@ -139939,7 +139939,7 @@
           "origin": "Москва",
           "destination": "Минеральные Воды",
           "mode": "rail",
-          "price": 5038.97,
+          "price": 4899.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -140163,7 +140163,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 10121.4,
+      "price": 10917.24,
       "legs": [
         {
           "origin": "Чебоксары",
@@ -140187,7 +140187,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -140858,7 +140858,7 @@
       "destination": "Сочи",
       "direct_complete": false,
       "status": "ok",
-      "price": 8512.2,
+      "price": 8345.43,
       "legs": [
         {
           "origin": "Чебоксары",
@@ -140882,7 +140882,7 @@
           "origin": "Москва",
           "destination": "Сочи",
           "mode": "rail",
-          "price": 6309.09,
+          "price": 6142.32,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -145261,7 +145261,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 15510.66,
+      "price": 15440.9,
       "legs": [
         {
           "origin": "Чита",
@@ -145285,7 +145285,7 @@
           "origin": "Новосибирск",
           "destination": "Казань",
           "mode": "rail",
-          "price": 8667.84,
+          "price": 8598.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -148354,7 +148354,7 @@
       "destination": "Екатеринбург",
       "direct_complete": false,
       "status": "ok",
-      "price": 8978.62,
+      "price": 9320.76,
       "legs": [
         {
           "origin": "Ясиноватая",
@@ -148396,7 +148396,7 @@
           "origin": "Москва",
           "destination": "Екатеринбург",
           "mode": "rail",
-          "price": 5317.82,
+          "price": 5659.96,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -148666,7 +148666,7 @@
       "destination": "Казань",
       "direct_complete": false,
       "status": "ok",
-      "price": 7704.5,
+      "price": 7735.88,
       "legs": [
         {
           "origin": "Ясиноватая",
@@ -148707,12 +148707,12 @@
         {
           "origin": "Москва",
           "destination": "Казань",
-          "mode": "bus",
-          "price": 4043.7,
+          "mode": "rail",
+          "price": 4075.08,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
-            "https://bus.tutu.ru/raspisanie/gorod_Moskva/gorod_Kazan/"
+            "https://suggest.travelpayouts.com/search?service=tutu_trains&term=2000000&term2=2060615"
           ],
           "months": [
             "2027-02",
@@ -149218,7 +149218,7 @@
       "destination": "Минеральные Воды",
       "direct_complete": false,
       "status": "ok",
-      "price": 8699.77,
+      "price": 8560.74,
       "legs": [
         {
           "origin": "Ясиноватая",
@@ -149260,7 +149260,7 @@
           "origin": "Москва",
           "destination": "Минеральные Воды",
           "mode": "rail",
-          "price": 5038.97,
+          "price": 4899.94,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -149584,7 +149584,7 @@
       "destination": "Новосибирск",
       "direct_complete": false,
       "status": "ok",
-      "price": 11579.09,
+      "price": 12374.93,
       "legs": [
         {
           "origin": "Ясиноватая",
@@ -149626,7 +149626,7 @@
           "origin": "Москва",
           "destination": "Новосибирск",
           "mode": "rail",
-          "price": 7918.29,
+          "price": 8714.13,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -150286,7 +150286,7 @@
       "destination": "Санкт-Петербург",
       "direct_complete": false,
       "status": "ok",
-      "price": 5537.5,
+      "price": 5687.55,
       "legs": [
         {
           "origin": "Ясиноватая",
@@ -150328,7 +150328,7 @@
           "origin": "Москва",
           "destination": "Санкт-Петербург",
           "mode": "bus",
-          "price": 1876.7,
+          "price": 2026.75,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
@@ -150517,7 +150517,7 @@
       "destination": "Сочи",
       "direct_complete": false,
       "status": "ok",
-      "price": 9969.89,
+      "price": 9803.12,
       "legs": [
         {
           "origin": "Ясиноватая",
@@ -150559,7 +150559,7 @@
           "origin": "Москва",
           "destination": "Сочи",
           "mode": "rail",
-          "price": 6309.09,
+          "price": 6142.32,
           "transfers": 0,
           "transfers_unknown": false,
           "sources": [
