@@ -37,6 +37,11 @@ def normalize(body, origin, month):
     return result
 
 
+def require_valid_result(snapshot):
+    if not any(q['status'] in ('ok', 'no_cached_fares') for q in snapshot['queries']):
+        raise ValueError('No valid responses from the current-air source; refusing to publish the snapshot')
+
+
 def main():
     parser = argparse.ArgumentParser(__doc__)
     parser.add_argument('--out',type=Path,default=Path('data/air-current/latest.json'))
@@ -44,6 +49,8 @@ def main():
     parser.add_argument('--months',type=int,default=12)
     parser.add_argument('--resume',action='store_true')
     parser.add_argument('--retry-errors',action='store_true')
+    parser.add_argument('--require-valid-result', action='store_true',
+                        help='Fail when no query produced a valid response')
     parser.add_argument('--shard',type=int,default=0)
     parser.add_argument('--of',type=int,default=1)
     args=parser.parse_args()
@@ -117,6 +124,9 @@ def main():
         snapshot['complete']=len(snapshot['queries'])==len(requested)
         args.out.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
         print(f"{len(snapshot['queries'])}/{len(requested)} {origin} {month}: {query['status']} ({len(quotes)})",flush=True)
+
+    if args.require_valid_result:
+        require_valid_result(snapshot)
 
 
 if __name__=='__main__':main()

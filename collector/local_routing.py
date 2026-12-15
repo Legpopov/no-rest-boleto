@@ -133,7 +133,8 @@ def resolve(text, centres, cities):
 def access_anchors(name, point, hubs, centres, roads, *, departing, limit, max_km):
     anchors = [Anchor(name)] if name in hubs else []
     if point is None:
-        return anchors
+        return anchors, 0
+    failures = 0
     candidates = sorted(
         (km_between(point, centre), city)
         for city, centre in centres.items() if city in hubs and city != name
@@ -145,10 +146,14 @@ def access_anchors(name, point, hubs, centres, roads, *, departing, limit, max_k
             raise RoadServiceError('Укажите OSRM_URL для расчёта автомобильного участка')
         centre = centres[city]
         start, end = (point, centre) if departing else (centre, point)
-        road = roads.route(start, end)
+        try:
+            road = roads.route(start, end)
+        except RoadServiceError:
+            failures += 1
+            continue
         if road is not None and road['distance_m'] <= max_km * 1000:
             anchors.append(Anchor(city, road))
-    return anchors
+    return anchors, failures
 
 
 def plan_with_access(edges, centres, origin, destination, preferences, roads=None, *, limit=5, max_km=120):
@@ -168,12 +173,13 @@ def plan_with_access(edges, centres, origin, destination, preferences, roads=Non
         if route['status'] == 'ok':
             return outcome(Anchor(start), Anchor(end), route)
 
-    starts = access_anchors(
+    starts, start_failures = access_anchors(
         start, start_point, outgoing, centres, roads, departing=True, limit=limit, max_km=max_km,
     )
-    ends = access_anchors(
+    ends, end_failures = access_anchors(
         end, end_point, incoming, centres, roads, departing=False, limit=limit, max_km=max_km,
     )
+    failures = start_failures + end_failures
 
     def rank(pair):
         a, b = pair
@@ -187,11 +193,13 @@ def plan_with_access(edges, centres, origin, destination, preferences, roads=Non
     for a, b in sorted(product(starts, ends), key=rank):
         if a.city == b.city:
             if a.road or b.road:
-                return outcome(a, b, None)
+                return outcome(a, b, None, osrm_failures=failures)
             continue
         route = best_route(edges, a.city, b.city, preferences)
         if route['status'] == 'ok':
-            return outcome(a, b, route)
+            return outcome(a, b, route, osrm_failures=failures)
+    if failures:
+        raise RoadServiceError(f'Поиск маршрута не завершён: OSRM не проверил участков — {failures}')
     return {
         'status': 'no_priced_path_within_scope',
         'total_rub': None,
@@ -201,10 +209,10 @@ def plan_with_access(edges, centres, origin, destination, preferences, roads=Non
     }
 
 
-def outcome(start, end, intercity):
+def outcome(start, end, intercity, *, osrm_failures=0):
     local = bool(start.road or end.road)
     tickets = intercity['price'] if intercity else None
-    return {
+    result = {
         'status': 'partial_cost' if local else 'priced_tickets',
         'origin_hub': start.city,
         'destination_hub': end.city,
@@ -215,6 +223,9 @@ def outcome(start, end, intercity):
         'total_rub': None if local else tickets,
         'note': 'Узел для подъезда — центр города. Стоимость автомобильных участков не рассчитана.' if local else None,
     }
+    if osrm_failures:
+        result['warnings'] = [f'Маршрут выбран среди проверенных узлов. Ошибок OSRM — {osrm_failures}.']
+    return result
 
 
 def main():

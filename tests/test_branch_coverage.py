@@ -4,7 +4,7 @@ from pathlib import Path
 import unittest
 
 from collector.branch_scope import load_registry, endpoints, select_routes
-from collector.planning_air import normalize
+from collector.planning_air import normalize, require_valid_result
 from collector.planning_indices import category_index, domestic_pair
 from collector.planning_catalog import current_air_records, hotel_quotes, surface_records
 from collector.surface import atlas_quotes
@@ -47,6 +47,15 @@ class BranchCoverageTests(unittest.TestCase):
         self.assertEqual(len(rows),1)
         self.assertEqual(rows[0]['price'],1000)
         with self.assertRaises(ValueError):normalize(dict(success=True,currency='rub',data=[{**row,'return_at':'2027-02-03'}]),'KZN','2027-02')
+
+    def test_air_publication_requires_a_valid_provider_response(self):
+        failed = {'status': 'source_error'}
+        rejected = {'status': 'origin_not_supported'}
+        with self.assertRaisesRegex(ValueError, 'No valid responses'):
+            require_valid_result({'complete': True, 'queries': [failed, rejected], 'quotes': []})
+        for status in ('ok', 'no_cached_fares'):
+            with self.subTest(status=status):
+                require_valid_result({'complete': True, 'queries': [failed, {'status': status}]})
 
     def test_current_air_keeps_actual_base_year_and_unknown_baggage(self):
         q=dict(origin='KZN',destination='LED',departure_at='2027-02-01',price=1000,

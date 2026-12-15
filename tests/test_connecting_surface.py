@@ -1,4 +1,5 @@
 import unittest
+from itertools import permutations
 from unittest.mock import patch
 from collector.connecting_surface import carrier_quotes,bank_tariffs,community_tariff
 from collector.planning_update import merge_surface
@@ -31,6 +32,20 @@ class ConnectingSurfaceTests(unittest.TestCase):
                 self.assertEqual(row,good)
         row=merge_surface([snapshot(good),snapshot(no_service)],scenario)['routes'][0]
         self.assertEqual(row,no_service)
+
+        later_fare = {**good, 'checked_at': '2026-12-08T18:00:00+00:00', 'items': [{'price': 1100}]}
+        for sequence in permutations((good, later_fare, failed)):
+            with self.subTest(checks=[check['checked_at'] for check in sequence]):
+                row = merge_surface([snapshot(check) for check in sequence], scenario)['routes'][0]
+                self.assertEqual(row, {**later_fare, 'previous_source_check': failed})
+
+        saved = merge_surface([snapshot(good), snapshot(failed)], scenario)
+        row = merge_surface([saved, snapshot(later_fare)], scenario)['routes'][0]
+        self.assertEqual(row, {**later_fare, 'previous_source_check': failed})
+
+        recovery = {**later_fare, 'checked_at': '2026-12-09T01:00:00Z'}
+        recovered = merge_surface([saved, snapshot(recovery)], scenario)
+        self.assertEqual(recovered['routes'][0], recovery)
 
     def test_published_tariff_survives_failed_directory_check_with_evidence(self):
         key=dict(origin='A',destination='B',mode='bus')

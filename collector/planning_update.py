@@ -1,38 +1,55 @@
 """Merge checked surface scopes and freeze a dated hotel input for reproducibility."""
 from __future__ import annotations
 import argparse
+from collections import defaultdict
+from datetime import datetime
 import json
 from pathlib import Path
 
 from .planning_catalog import surface_records
 
 
+PUBLISHED_TARIFFS = (
+    'published_official_bank_card_route_tariffs',
+    'secondary_community_tariff_reference',
+    'mean_published_reference_fares',
+)
+
+
+def merge_route_checks(checks):
+    def checked_at(check):
+        return datetime.fromisoformat(check['checked_at'])
+
+    ordered = sorted(checks, key=checked_at)
+    selected = ordered[0]
+    for check in ordered[1:]:
+        if selected['status'] == 'ok' and (
+            check['status'] == 'source_error'
+            or (selected.get('statistic') in PUBLISHED_TARIFFS and check['status'] != 'ok')
+        ):
+            selected = {**selected, 'previous_source_check': check}
+        elif check['status'] == 'ok' and selected['status'] != 'ok' and (
+            check.get('statistic') in PUBLISHED_TARIFFS
+            or (selected['status'] == 'source_error' and checked_at(selected) == checked_at(check))
+        ):
+            selected = {**check, 'previous_source_check': selected}
+        else:
+            selected = check
+    return selected
+
+
 def merge_surface(snapshots, scenario):
-    rows={}
+    checks_by_route = defaultdict(list)
     for snapshot in snapshots:
         surface_records(snapshot,scenario)  # Validate scope, duplicates and receipts first.
         for row in snapshot['routes']:
-            key=(row['origin'],row['destination'],row['mode'])
-            previous=rows.get(key)
-            # A temporary source error cannot invalidate a successful quote.
-            # Dedicated published tariffs can also fill an empty directory lookup.
-            dedicated=lambda r:r.get('statistic') in (
-                'published_official_bank_card_route_tariffs',
-                'secondary_community_tariff_reference','mean_published_reference_fares') and r.get('status')=='ok'
-            if previous and previous['status']=='ok' and (
-                row['status']=='source_error' or dedicated(previous) and row['status']!='ok'
-            ):
-                last_check=previous.get('previous_source_check',previous)
-                if row['checked_at']>=max(previous['checked_at'],last_check['checked_at']):
-                    rows[key]={**previous,'previous_source_check':{k:v for k,v in row.items() if k!='previous_source_check'}}
-            elif previous and row['status']=='ok' and (
-                previous['status']=='source_error' or dedicated(row) and previous['status']!='ok'
-            ):
-                rows[key]=row
-                if previous['checked_at']>=row['checked_at'] or dedicated(row):
-                    rows[key]={**row,'previous_source_check':{k:v for k,v in previous.items() if k!='previous_source_check'}}
-            elif previous is None or row['checked_at'] >= previous['checked_at']:
-                rows[key]=row
+            key = row['origin'], row['destination'], row['mode']
+            check = row.copy()
+            previous_check = check.pop('previous_source_check', None)
+            checks_by_route[key].append(check)
+            if previous_check is not None:
+                checks_by_route[key].append(previous_check)
+    rows = {key: merge_route_checks(checks) for key, checks in checks_by_route.items()}
     return dict(schema_version=2,complete=True,
                 started_at=min(s['started_at'] for s in snapshots),
                 updated_at=max(s['updated_at'] for s in snapshots),

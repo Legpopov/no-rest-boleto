@@ -49,6 +49,24 @@ class LocalRoutingTests(unittest.TestCase):
         self.assertEqual(result['origin_hub'], 'Far')
         self.assertEqual(result['status'], 'partial_cost')
 
+    def test_osrm_error_keeps_the_route_through_a_checked_hub(self):
+        road = {'distance_m': 4000, 'duration_s': 240}
+        failure = RoadServiceError('OSRM unavailable')
+        for responses, expected in (([road, failure], 'Near'), ([failure, road], 'Far')):
+            with self.subTest(hub=expected):
+                roads = Mock()
+                roads.route.side_effect = responses
+                result = plan_with_access(self.edges, self.centres, '55,37', 'End', ['rail'], roads)
+                self.assertEqual(result['origin_hub'], expected)
+                self.assertEqual(result['status'], 'partial_cost')
+                self.assertIn('Ошибок OSRM — 1', result['warnings'][0])
+
+    def test_no_route_with_osrm_failure_reports_incomplete_search(self):
+        roads = Mock()
+        roads.route.side_effect = [None, RoadServiceError('OSRM unavailable')]
+        with self.assertRaisesRegex(RoadServiceError, 'Поиск маршрута не завершён'):
+            plan_with_access(self.edges, self.centres, '55,37', 'End', ['rail'], roads)
+
     def test_osrm_adapter_distinguishes_no_route_from_service_error(self):
         session = Mock()
         response = session.get.return_value

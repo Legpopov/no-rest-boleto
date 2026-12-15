@@ -50,7 +50,7 @@ jobs:
       - name: Collect all available destinations for twelve actual departure months
         env:
           TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
-        run: python -m collector.planning_air --raw-dir "${{ runner.temp }}/air-raw"
+        run: python -m collector.planning_air --raw-dir "${{ runner.temp }}/air-raw" --require-valid-result
       - name: Supplement missing route months from the period cache
         env:
           TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
