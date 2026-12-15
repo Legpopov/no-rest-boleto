@@ -3,11 +3,13 @@
 `collector.planning` provides calculation primitives.
 `collector.planning_catalog` publishes matched source fares to `data/planning.json`;
 `excel/modPlanning.bas` connects these to the existing trip sheet. Workbook
-installation and present coverage limitations are documented in `excel/README.md`.
+installation is documented for the [existing template](../README.md#существующий-шаблон)
+and [arbitrary workbooks](../excel/integration.md). Coverage is published in the
+[root README](../README.md#покрытие) and the [routing report](../data/route-coverage/routing.md).
 
-The VBA integration has three boundaries: `modPlanning` adapts ranges and worksheet
-errors, `modPlanningCore` evaluates ordinary arrays/scalars without Excel I/O, and
-`modPlanningStorage` validates the catalog and handles safe writes/backups. Column
+In VBA, `modPlanning` adapts ranges and worksheet errors, `modPlanningCore` evaluates
+arrays and scalars, and `modPlanningStorage` validates the catalog and handles writes
+and backups. `modPlanningRouting` builds and ranks priced paths. Column
 positions have shared names in `PlanningColumn`. Existing worksheet function
 signatures remain compatible. Both Python and native Excel execute the cases in
 `tests/fixtures/planning-contract.json`; the implementations remain independent
@@ -30,6 +32,10 @@ because recipients need an offline workbook without a Python runtime.
   modes. It does not replace preference with a cheapest-price decision.
 - `route_total` requires connected, explicitly one-way segments. It never divides
   a round-trip airfare by two or doubles a chain to invent a return journey.
+- `collector.routing.best_route` tries a complete single ticket first. A path
+  from multiple tickets is considered if that search fails. The limit is two
+  known connections, including joins between tickets and internal air changes.
+  Unknown counts carry a warning. Return directions are searched independently.
 
 Inputs are market prices and sourced indices. No internal workbook allowances or
 organization-specific filters are embedded in these functions. Hotel nights,
@@ -42,6 +48,8 @@ The Excel catalog is schema 3. `data/planning.json` keeps inspectable records;
 `data/planning-excel.json` losslessly encodes the same worksheet fields with a string
 dictionary and fixed columns. `PlanningCatalogMatrix` validates decoded types before
 any write. Python verifies equality for every published record.
+The optional `transfer_counts` vector follows the order of records. Older
+schema 3 catalogs may omit it. Missing air counts are treated as unknown.
 
 Current cached one-way air references take precedence over matched ATOR references
 for the same route/month when their travel year does not exceed the target year.

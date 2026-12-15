@@ -19,6 +19,8 @@
   цены по видам транспорта для каждого города и статусы запросов.
 - `data/route-coverage/matrix.csv.gz` — полная сжатая CSV-матрица, включая
   пустые месяцы. Это обычный UTF-8 CSV внутри gzip.
+- [Отчёт о ценовых путях](../data/route-coverage/routing.md) — результат применения
+  фильтров семестра и правил подбора билетов. [Карта и сводка](../README.md#покрытие)
 - `data/route-coverage/endpoint-investigation.json` — ответы справочников
   для Донецка, Красноармейска, Красногорска и Ясиноватой.
 
@@ -60,6 +62,10 @@ with gzip.open('data/route-coverage/matrix.csv.gz', 'rb') as source:
 сообщения или тарифа в каждом из этих месяцев. В таких строках `base_period`
 остаётся пустым. При планировании наземная сезонность по-прежнему плоская
 и явно обозначена как сценарий. Историческая помесячная наземная база не создана.
+В объединённом наземном снимке при временной ошибке пригодный тариф сохраняется
+с датой его получения. Сведения о более свежем сбое остаются в
+`previous_source_check` до новой успешной проверки. Правила резервных
+опубликованных тарифов применяются отдельно.
 
 В авиа использованы два документированных метода Travelpayouts:
 `prices_for_dates` и `get_latest_prices`. Оба возвращают кэш найденных
@@ -110,11 +116,13 @@ with gzip.open('data/route-coverage/matrix.csv.gz', 'rb') as source:
 
 ```bash
 python -m collector.route_campaign --state-dir /local/issue-2 --workers 4 --out data/parts/issue-2.json
-python -m collector.planning_air --raw-dir /local/air-raw
+python -m collector.planning_air --raw-dir /local/air-raw --require-valid-result
 python -m collector.planning_air_extra --state-dir /local/air-extra
 python -m collector.planning_update --surface data/parts/issue-2.json
 python -m collector.planning_catalog
 python -m collector.route_coverage
+python -m collector.routing_report
+python -m collector.coverage_map --readme README.md
 python -m unittest discover -s tests -v
 ```
 
@@ -122,8 +130,12 @@ python -m unittest discover -s tests -v
 замороженными до сбора снимками. Последующие запуски используют опубликованный
 baseline и отказываются незаметно сравнивать другую географию. Наземный сбор
 возобновляется по журналу завершённых ответов. Для распределения предусмотрены
-`--shard` и `--of`. В GitHub Actions наземные части объединяются только после
-завершения всех частей, а каталог проверяется до публикации.
+`--shard` и `--of`. В GitHub Actions наземные части объединяются после
+завершения всех частей. Если основной авиасбор не получил ни одного
+корректного ответа, workflow останавливается перед публикацией. Ответ
+`no_cached_fares` считается корректным. Команда `coverage_map` обновляет
+данные интерактивной карты. Флаг `--readme` обновляет числа между маркерами
+в README. PNG в README хранит снимок, дата указана на самом изображении.
 
 Исходные HTTP-ответы хранятся локально вне публичного репозитория. В Actions
 они сохраняются отдельными артефактами на семь дней. В публичных данных нет

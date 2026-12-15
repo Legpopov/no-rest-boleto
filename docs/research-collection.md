@@ -68,3 +68,8 @@ The source matrix must cover 2025 and available 2026 months for each mode. Searc
 publisher report archives, official statistical datasets and historical snapshots;
 record access failures and missing periods. Do not force a numeric forecast by
 inventing an annual coefficient when only a month-to-month comparison exists.
+
+These files record the dated ATOR study. For semester estimates, the catalog
+combines this evidence with the current one-way cache according to the
+[planning rules](planning.md). The [coverage report](../data/route-coverage/README.md)
+shows source snapshot dates and gaps separately.
