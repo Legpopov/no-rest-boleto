@@ -224,11 +224,12 @@ Public Function PlanningEstimate(ByVal origin As String, ByVal destination As St
                     If CLng(values(row, pcBaseYear)) > y Then eligible = False
                     If code = "rail" Then
                         eligible = False
-                        If UBound(values, 2) >= 19 Then eligible = AllowedRail(CStr(values(row, pcRailClass)), CBool(values(row, pcFirm)), railClasses)
+                        If UBound(values, 2) >= 19 And CLng(values(row, pcBaseYear)) <= y Then eligible = AllowedRail(CStr(values(row, pcRailClass)), CBool(values(row, pcFirm)), railClasses)
                     End If
                     If eligible Then
                         priority = 1
                         If currentAir Then priority = 2
+                        If Left$(CStr(values(row, pcRateMethod)), 10) = "directory_" Then priority = 0
                         If priority > bestPriority Then
                             matches = 0: weighted = 0: weight = 0: bad = False: bestPriority = priority
                         End If
@@ -256,6 +257,14 @@ Public Function PlanningEstimate(ByVal origin As String, ByVal destination As St
                                 End If
                             ElseIf code = "air" Then
                                 monthLabel = "Авиа: минимум АТОР на контрольные даты; изменение 2025/26 повторяется как сценарий"
+                            ElseIf priority = 0 Then
+                                monthLabel = PlanningModeTitle(code) & ": справочник от " & CStr(values(row, pcReferenceDate)) & _
+                                    "; медиана по направлению, без сезонности"
+                                If values(row, pcRateMethod) = "directory_official_category_scenario" Then
+                                    monthLabel = monthLabel & "; общий индекс пассажирского транспорта как сценарий"
+                                Else
+                                    monthLabel = monthLabel & "; макросценарий ЦБ"
+                                End If
                             ElseIf values(row, pcRateMethod) = "surface_official_category_scenario" Then
                                 monthLabel = PlanningModeTitle(code) & ": среднее справочных цен; без сезонности; общий индекс пассажирского транспорта как сценарий"
                             Else

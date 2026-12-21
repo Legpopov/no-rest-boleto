@@ -7,28 +7,26 @@ Private Const TRIPS As String = "Командировки и выезды"
 Private Const PARAMS As String = "Параметры цен"
 Private Const DATA As String = "Данные плана"
 
-Public Sub RefreshPlanning(Optional ByVal source As String = "")
+Private Const REPO As String = "https://raw.githubusercontent.com/Legpopov/no-rest-boleto/main/"
+
+Public Sub RefreshPlanning(Optional ByVal source As String = "", Optional ByVal supplementRoot As String = "")
     On Error GoTo Failed
-    Dim req As Object, root As Object
-    Dim text As String, stream As Object, matrix As Variant, j As Long
+    Dim root As Object, matrix As Variant, j As Long
     Dim ws As Worksheet, ps As Worksheet, fields As Variant, stamp As String
     Dim coverageMatrix As Variant, coverageFields As Variant, hotelMatrix As Variant, cityMatrix() As Variant, cities As Variant, n As Long
+    Dim countries As Object, registry As Object, priceSnapshot As Object, locations As Object, coordinateMatrix As Variant
+    Dim city As Variant, priceSource As String, priceSetting As Range
     Set ps = ThisWorkbook.Worksheets(PARAMS)
-    If source = "" Then source = CStr(ps.Range("O2").Value2)
-    If LCase$(Left$(source, 8)) = "https://" Then
-        Set req = CreateObject("WinHttp.WinHttpRequest.5.1")
-        req.SetTimeouts 10000, 10000, 30000, 30000
-        req.Open "GET", source, False
-        req.Send
-        If req.Status <> 200 Then Err.Raise 5, , "HTTP " & req.Status
-        text = req.ResponseText
-    Else
-        Set stream = CreateObject("ADODB.Stream")
-        stream.Type = 2: stream.Charset = "utf-8": stream.Open
-        stream.LoadFromFile source
-        text = stream.ReadText: stream.Close
+    If source = "" Then
+        source = CStr(ps.Range("O2").Value2)
+        If supplementRoot = "" Then supplementRoot = REPO
+        Set priceSetting = ps.Columns(1).Find(What:="Источник данных (URL или путь к файлу)", LookIn:=xlValues, LookAt:=xlWhole)
+        If Not priceSetting Is Nothing Then priceSource = Trim$(CStr(priceSetting.Offset(0, 1).Value2))
+        If priceSource <> "" And InStr(priceSource, "://") = 0 And InStr(priceSource, ":") = 0 And Left$(priceSource, 2) <> "\\" Then
+            If Len(ThisWorkbook.Path) > 0 Then priceSource = ThisWorkbook.Path & Application.PathSeparator & priceSource
+        End If
     End If
-    Set root = JsonParse(text)
+    Set root = PlanningReadJson(source)
     If root("schema_version") <> 3 Or root("currency") <> "RUB" Or root("basis") <> "one_way" Then
         Err.Raise 5, , "Неподдерживаемая схема плановых цен"
     End If
@@ -40,18 +38,35 @@ Public Sub RefreshPlanning(Optional ByVal source As String = "")
     coverageMatrix = PlanningCoverageMatrix(root)
     hotelMatrix = PlanningHotelMatrix(root)
     cities = root("cities")
-    ReDim cityMatrix(1 To UBound(cities) + 1, 1 To 2)
-    For n = 0 To UBound(cities)
-        cityMatrix(n + 1, 1) = CStr(cities(n))
-        cityMatrix(n + 1, 2) = ""
-    Next n
-    If root.Exists("city_countries") Then
-        Dim countries As Object
-        Set countries = root("city_countries")
-        For n = 1 To UBound(cityMatrix, 1)
-            If countries.Exists(CStr(cityMatrix(n, 1))) Then cityMatrix(n, 2) = CStr(countries(CStr(cityMatrix(n, 1))))
-        Next n
+    Set countries = CreateObject("Scripting.Dictionary")
+    If root.Exists("city_countries") Then Set registry = root("city_countries")
+    For Each city In cities
+        countries(city) = ""
+        If Not registry Is Nothing Then
+            If registry.Exists(city) Then countries(city) = CStr(registry(city))
+        End If
+    Next city
+    Set locations = CreateObject("Scripting.Dictionary")
+    If supplementRoot <> "" Then
+        If priceSource = "" Then priceSource = supplementRoot & "data/prices.json"
+        Set priceSnapshot = PlanningReadJson(priceSource)
+        Set locations = PlanningReadJson(supplementRoot & "site/coverage/coordinates.json")
+        matrix = PlanningSupplement(matrix, priceSnapshot, PlanningReadJson(supplementRoot & "data/planning-indices.json"), _
+            PlanningReadJson(supplementRoot & "data/planning-scenario.json"), countries)
+        For Each city In priceSnapshot("cities")
+            Dim cityName As String
+            cityName = PlanningText(city, "city", True)
+            If Not locations.Exists(cityName) And city.Exists("lon") And city.Exists("lat") Then
+                If IsNumeric(city("lon")) And IsNumeric(city("lat")) Then locations.Add cityName, Array(city("lon"), city("lat"))
+            End If
+        Next city
     End If
+    ReDim cityMatrix(1 To countries.Count, 1 To 2)
+    For Each city In countries.Keys
+        n = n + 1
+        cityMatrix(n, 1) = city: cityMatrix(n, 2) = countries(city)
+    Next city
+    coordinateMatrix = PlanningCoordinateMatrix(locations, countries)
     stamp = PlanningText(root, "retrieved_at", True)
     RoutingClearCache
     CreatePlanningBackup
@@ -95,7 +110,17 @@ Public Sub RefreshPlanning(Optional ByVal source As String = "")
     ws.Range("AO1").Value2 = "quote_id": ws.Range("AP1").Value2 = "internal_transfers_unknown_minus_one"
     WritePlanningValues ws.Range("AO2").Resize(UBound(transferMatrix, 1), 2), transferMatrix
     ThisWorkbook.Names.Add Name:="PlanningTransfers", RefersTo:="='" & DATA & "'!$AO$2:$AP$" & UBound(transferMatrix, 1) + 1
+    ws.Range("AR1").Value2 = "city": ws.Range("AS1").Value2 = "longitude"
+    ws.Range("AT1").Value2 = "latitude": ws.Range("AU1").Value2 = "country_code"
+    WritePlanningValues ws.Range("AR2").Resize(UBound(coordinateMatrix, 1), 4), coordinateMatrix
+    ThisWorkbook.Names.Add Name:="PlanningCoordinates", RefersTo:="='" & DATA & "'!$AR$2:$AU$" & UBound(coordinateMatrix, 1) + 1
     WritePlanningValues ps.Range("O8"), stamp
+    If supplementRoot <> "" Then
+        ps.Range("N13").Value2 = "Снимок справочника (UTC)"
+        WritePlanningValues ps.Range("O13"), PlanningText(priceSnapshot, "generated_at", True)
+    Else
+        ps.Range("N13:O13").ClearContents
+    End If
     ps.Range("O9").Value2 = "Авиа: текущие односторонние минимумы / АТОР; индексы категорий РФ как сценарии, за рубежом макросценарий RUB. ЖД/автобус/отели без сезонности. Точность не оценена."
     Application.CalculateFull
     PrunePlanningBackups
@@ -136,6 +161,15 @@ Public Sub InstallPlanning()
     If ps.Range("O3").Value2 = "" Then ps.Range("O3:O6").Value = Application.Transpose(Array(9, 5, 2, 5))
     ps.Range("N8").Value2 = "Снимок источников (UTC)"
     ps.Range("N9").Value2 = "Допущение"
+    ps.Range("N11").Value2 = "Подъезд, руб./км (0 — отключить)"
+    ps.Range("N12").Value2 = "Подъезд: множитель расстояния"
+    If IsEmpty(ps.Range("O11").Value2) Then ps.Range("O11").Value2 = 20
+    If IsEmpty(ps.Range("O12").Value2) Then ps.Range("O12").Value2 = 1.3
+    Dim coordinateName As Name
+    On Error Resume Next
+    Set coordinateName = ThisWorkbook.Names("PlanningCoordinates")
+    On Error GoTo 0
+    If coordinateName Is Nothing Then ThisWorkbook.Names.Add Name:="PlanningCoordinates", RefersTo:="='" & DATA & "'!$AR$2:$AU$2"
     ps.Columns("N").ColumnWidth = 30
     ps.Columns("O").ColumnWidth = 65
     ps.Range("O9").WrapText = True
@@ -147,7 +181,7 @@ Public Sub InstallPlanning()
             emptyRow = "AND(C" & r & "="""",F" & r & "="""",L" & r & "="""")"
             args = "L" & r & ",F" & r & ",'Параметры'!$C$2,B" & r & ",A" & r & ",Q" & r & ",R" & r & ",'Параметры цен'!$O$3:$O$6,PlanningData,"
             Dim directionFlag As String
-            directionFlag = ",AND(LEN(TRIM(M" & r & "))=0,N" & r & "="""")"
+            directionFlag = ",AND(LEN(TRIM(M" & r & "))=0,N" & r & "=""""),PlanningCoordinates,'Параметры цен'!$O$11,'Параметры цен'!$O$12"
             guard = "PlanRouteIssue(ROW(),$L$3:$N$" & tbl.Range.Rows.Count + 1 & ",$F$3:$F$" & tbl.Range.Rows.Count + 1 & ",$A$3:$C$" & tbl.Range.Rows.Count + 1 & ",$H$3:$H$" & tbl.Range.Rows.Count + 1 & ")"
             For c = 19 To 21
                 ws.Cells(r, c).Formula = "=IF(" & emptyRow & ","""",PlanFare(" & args & """" & Choose(c - 18, "air", "rail", "bus") & """" & extra & directionFlag & "))"
@@ -217,14 +251,17 @@ Public Function PlanFare(ByVal origin As String, ByVal destination As String, _
     ByVal source As Range, ByVal field As String, Optional ByVal railClasses As String = "", _
     Optional ByVal coverage As Range = Nothing, Optional ByVal cityRegistry As Range = Nothing, _
     Optional ByVal allowanceRU As Double = -1, Optional ByVal allowanceAB As Double = -1, Optional ByVal transferInfo As Range = Nothing, _
-    Optional ByVal roundTrip As Boolean = False) As Variant
+    Optional ByVal roundTrip As Boolean = False, Optional ByVal coordinateInfo As Range = Nothing, _
+    Optional ByVal accessRate As Double = 0, Optional ByVal accessMultiplier As Double = 1.3) As Variant
     On Error GoTo Invalid
     If roundTrip Then
         Dim there As Variant, back As Variant
         there = PlanFare(origin, destination, launch, cohort, semester, preferences, baggage, calendar, _
-                         source, field, railClasses, coverage, cityRegistry, allowanceRU, allowanceAB, transferInfo)
+                         source, field, railClasses, coverage, cityRegistry, allowanceRU, allowanceAB, transferInfo, _
+                         False, coordinateInfo, accessRate, accessMultiplier)
         back = PlanFare(destination, origin, launch, cohort, semester, preferences, baggage, calendar, _
-                        source, field, railClasses, coverage, cityRegistry, allowanceRU, allowanceAB, transferInfo)
+                        source, field, railClasses, coverage, cityRegistry, allowanceRU, allowanceAB, transferInfo, _
+                         False, coordinateInfo, accessRate, accessMultiplier)
         If IsError(there) Or IsError(back) Then
             PlanFare = CVErr(xlErrNA)
         ElseIf field = "status" Then
@@ -238,7 +275,8 @@ Public Function PlanFare(ByVal origin As String, ByVal destination As String, _
     End If
     Dim result As Object, prices As Object, methods As Object, chosen As String, coverageValues As Variant, requestedMode As String
     If field = "air" Or field = "rail" Or field = "bus" Then requestedMode = field
-    Dim countries As Variant, transferValues As Variant
+    Dim countries As Variant, transferValues As Variant, coordinates As Variant
+    If Not coordinateInfo Is Nothing And accessRate > 0 And accessMultiplier >= 1 Then coordinates = coordinateInfo.Value2
     If Not cityRegistry Is Nothing Then countries = cityRegistry.Value2
     If Not transferInfo Is Nothing Then transferValues = transferInfo.Value2
     Dim routingCacheKey As String
@@ -246,7 +284,7 @@ Public Function PlanFare(ByVal origin As String, ByVal destination As String, _
     If Not cityRegistry Is Nothing Then routingCacheKey = routingCacheKey & "|" & cityRegistry.Address(External:=True)
     If Not transferInfo Is Nothing Then routingCacheKey = routingCacheKey & "|" & transferInfo.Address(External:=True)
     Set result = RoutingEstimate(origin, destination, launch, cohort, semester, preferences, baggage, _
-                                 calendar.Value2, source.Value2, railClasses, countries, allowanceRU, allowanceAB, transferValues, requestedMode, routingCacheKey)
+                                 calendar.Value2, source.Value2, railClasses, countries, allowanceRU, allowanceAB, transferValues, requestedMode, routingCacheKey, coordinates, accessRate, accessMultiplier)
     Set prices = result("prices"): Set methods = result("methods"): chosen = result("chosen")
     If field = "status" Then
         If chosen <> "" Then PlanFare = methods(chosen) Else PlanFare = result("reasons")

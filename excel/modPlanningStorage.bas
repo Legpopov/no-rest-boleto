@@ -224,3 +224,190 @@ Public Function PlanningHotelMatrix(ByVal root As Object) As Variant
     Next i
     PlanningHotelMatrix = matrix
 End Function
+
+Public Function PlanningReadJson(ByVal source As String) As Object
+    Dim req As Object, stream As Object, contents As String
+    If LCase$(Left$(source, 8)) = "https://" Then
+        Set req = CreateObject("WinHttp.WinHttpRequest.5.1")
+        req.SetTimeouts 10000, 10000, 30000, 30000
+        req.Open "GET", source, False
+        req.Send
+        If req.Status <> 200 Then Err.Raise 5, , "HTTP " & req.Status & ": " & source
+        contents = req.ResponseText
+    Else
+        Set stream = CreateObject("ADODB.Stream")
+        stream.Type = 2: stream.Charset = "utf-8": stream.Open
+        stream.LoadFromFile source
+        contents = stream.ReadText: stream.Close
+    End If
+    Set PlanningReadJson = JsonParse(contents)
+End Function
+
+Public Function PlanningSupplement(ByVal values As Variant, ByVal snapshot As Object, _
+    ByVal indices As Object, ByVal scenario As Object, ByVal countries As Object) As Variant
+    Dim origin As String, city As String, mode As Variant, direction As Variant, country As String
+    Dim cities As Variant, item As Variant, block As Object, originCountry As String, excluded As Object
+    Dim records As New Collection, entry As Variant, output() As Variant, row As Long, col As Long, month As Long
+    Dim rate As Double, rateSource As String, rateMethod As String, domestic As Boolean
+    Dim category As Object, categoryRate As Double
+    origin = PlanningText(snapshot("origin"), "city", True)
+    cities = snapshot("cities")
+    Set excluded = CreateObject("Scripting.Dictionary")
+    For Each item In indices("excluded_territories")
+        excluded(PlanningCityKey(CStr(item))) = True
+    Next item
+    Set category = indices("indices")("passenger_transport")
+    categoryRate = CDbl(category("index")) / 100 - 1
+    If indices("unit") <> "percent_of_same_month_previous_year" Or categoryRate <= -1 Or scenario("annual_rate") <= -1 Then
+        Err.Raise 5, , "Неподдерживаемые индексы для справочных тарифов"
+    End If
+    For Each item In cities
+        city = PlanningText(item, "city", True)
+        country = PlanningText(item, "country_code")
+        If country <> "" Then
+            If Not countries.Exists(city) Then countries.Add city, country
+            If countries(city) = "" Then countries(city) = country
+        ElseIf Not countries.Exists(city) Then
+            countries.Add city, ""
+        End If
+    Next item
+    If countries.Exists(origin) Then originCountry = countries(origin)
+    For Each item In cities
+        city = PlanningText(item, "city", True)
+        If city = origin Then GoTo NextCity
+        domestic = (originCountry = "RU" And countries(city) = "RU")
+        If excluded.Exists(PlanningCityKey(origin)) Or excluded.Exists(PlanningCityKey(city)) Then domestic = False
+        If domestic Then
+            rate = categoryRate
+            rateSource = PlanningText(indices, "source", True)
+            rateMethod = "directory_official_category_scenario"
+        Else
+            rate = CDbl(scenario("annual_rate"))
+            rateSource = PlanningText(scenario, "source", True)
+            rateMethod = "directory_macro_scenario"
+        End If
+        For Each mode In Array("rail", "bus")
+            If item.Exists(mode) Then
+                If IsObject(item(mode)) Then
+                    Set block = item(mode)
+                    If PlanningText(block, "status") = "ok" Then
+                        For Each direction In Array("there", "back")
+                            If direction = "there" Then
+                                PlanningDirectoryDirection records, block, "there", origin, city, CStr(mode), rate, rateSource, rateMethod
+                            Else
+                                PlanningDirectoryDirection records, block, "back", city, origin, CStr(mode), rate, rateSource, rateMethod
+                            End If
+                        Next direction
+                    End If
+                End If
+            End If
+        Next mode
+NextCity:
+    Next item
+    ReDim output(1 To UBound(values, 1) + 12 * records.Count, 1 To pcFieldCount)
+    For row = 1 To UBound(values, 1)
+        For col = 1 To pcFieldCount: output(row, col) = values(row, col): Next col
+    Next row
+    For Each entry In records
+        For month = 1 To 12
+            For col = 1 To pcFieldCount: output(row, col) = entry(col): Next col
+            output(row, pcMonth) = month
+            row = row + 1
+        Next month
+    Next entry
+    PlanningSupplement = output
+End Function
+
+Private Sub PlanningDirectoryDirection(ByVal records As Collection, ByVal block As Object, _
+    ByVal direction As String, ByVal origin As String, ByVal city As String, ByVal mode As String, _
+    ByVal rate As Double, ByVal rateSource As String, ByVal rateMethod As String)
+    Dim rides As Variant, ride As Variant, fares As Object, buckets As Object, key As Variant, cls As Variant
+    Dim bucket As Collection, firm As Boolean, stamp As String, source As String, parts As Variant
+    stamp = PlanningText(block, "updated_at")
+    If Len(stamp) < 10 Then Exit Sub
+    If Not IsNumeric(Left$(stamp, 4)) Then Exit Sub
+    If Not block.Exists(direction) Then Exit Sub
+    rides = block(direction)
+    If Not IsArray(rides) Then Exit Sub
+    Set buckets = CreateObject("Scripting.Dictionary")
+    If mode = "rail" Then
+        source = "https://www.tutu.ru/poezda/"
+        For Each ride In rides
+            If IsArray(ride) Then
+                If UBound(ride) >= 3 Then
+                    If IsObject(ride(3)) Then
+                        firm = (Val(CStr(ride(1))) <> 0)
+                        Set fares = ride(3)
+                        For Each cls In fares.Keys
+                            AddDirectoryFare buckets, CStr(cls) & "|" & CStr(Abs(CLng(firm))), fares(cls)
+                        Next cls
+                    End If
+                End If
+            End If
+        Next ride
+    Else
+        source = PlanningText(block, direction & "_url")
+        If source = "" Then Exit Sub
+        For Each ride In rides
+            If IsArray(ride) Then
+                If UBound(ride) >= 2 Then
+                    If Left$(CStr(ride(0)), 9) = "мин. цена" Then AddDirectoryFare buckets, "|0", ride(2)
+                End If
+            End If
+        Next ride
+    End If
+    For Each key In buckets.Keys
+        parts = Split(key, "|")
+        Set bucket = buckets(key)
+        Dim entry(1 To pcFieldCount) As Variant
+        entry(pcOrigin) = origin: entry(pcDestination) = city: entry(pcMode) = mode
+        entry(pcBaseYear) = CLng(Left$(stamp, 4))
+        entry(pcPrice) = WorksheetFunction.Median(CollectionValues(bucket))
+        entry(pcAnnualRate) = rate: entry(pcBaggage) = False
+        entry(pcSource) = source: entry(pcPreviousSource) = rateSource
+        entry(pcReferenceDate) = Left$(stamp, 10): entry(pcPreviousDate) = ""
+        entry(pcRateMethod) = rateMethod: entry(pcQuoteId) = ""
+        entry(pcRailClass) = parts(0): entry(pcFirm) = (parts(1) = "1")
+        entry(pcSampleCount) = bucket.Count: entry(pcPriceMethod) = "directory_direction_median"
+        entry(pcUncertainty) = "Undated reference, flat seasonality": entry(pcRetrievedAt) = stamp
+        records.Add entry
+    Next key
+End Sub
+
+Private Sub AddDirectoryFare(ByVal buckets As Object, ByVal key As String, ByVal value As Variant)
+    Dim bucket As Collection
+    If Not IsNumeric(value) Then Exit Sub
+    If CDbl(value) <= 0 Then Exit Sub
+    If Not buckets.Exists(key) Then
+        Set bucket = New Collection
+        buckets.Add key, bucket
+    End If
+    Set bucket = buckets(key)
+    bucket.Add CDbl(value)
+End Sub
+
+Private Function CollectionValues(ByVal items As Collection) As Variant
+    Dim values() As Double, item As Variant, i As Long
+    ReDim values(1 To items.Count)
+    For Each item In items
+        i = i + 1
+        values(i) = item
+    Next item
+    CollectionValues = values
+End Function
+
+Public Function PlanningCoordinateMatrix(ByVal locations As Object, ByVal countries As Object) As Variant
+    Dim matrix() As Variant, city As Variant, point As Variant, row As Long
+    ReDim matrix(1 To countries.Count, 1 To 4)
+    For Each city In countries.Keys
+        If locations.Exists(city) Then
+            point = locations(city)
+            If IsArray(point) Then
+                row = row + 1
+                matrix(row, 1) = city: matrix(row, 2) = point(0): matrix(row, 3) = point(1)
+                matrix(row, 4) = countries(city)
+            End If
+        End If
+    Next city
+    PlanningCoordinateMatrix = matrix
+End Function
