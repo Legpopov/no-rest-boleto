@@ -18,23 +18,24 @@ Public Sub RefreshPlanning(Optional ByVal source As String = "", Optional ByVal 
     Dim city As Variant, priceSource As String, priceSetting As Range, priceStamp As String
     Dim fs As Object, catalogFolder As String, localRoot As String
     Set ps = ThisWorkbook.Worksheets(PARAMS)
-    If supplementRoot = "" And InStr(source, "://") = 0 And source <> "" Then
-        Set fs = CreateObject("Scripting.FileSystemObject")
-        catalogFolder = fs.GetParentFolderName(fs.GetAbsolutePathName(source))
-        If LCase$(fs.GetFileName(catalogFolder)) = "data" Then
-            localRoot = fs.GetParentFolderName(catalogFolder) & Application.PathSeparator
-            If fs.FileExists(localRoot & "data/prices.json") And fs.FileExists(localRoot & "site/coverage/coordinates.json") And _
-               fs.FileExists(localRoot & "data/planning-indices.json") And fs.FileExists(localRoot & "data/planning-scenario.json") Then supplementRoot = localRoot
-        End If
-    End If
     If source = "" Then source = CStr(ps.Range("O2").Value2)
     If supplementRoot = "" Then
-        supplementRoot = REPO
         Set priceSetting = ps.Columns(1).Find(What:="Источник данных (URL или путь к файлу)", LookIn:=xlValues, LookAt:=xlWhole)
         If Not priceSetting Is Nothing Then priceSource = Trim$(CStr(priceSetting.Offset(0, 1).Value2))
+        If priceSource = REPO & "data/prices.json" Then priceSource = ""
         If priceSource <> "" And InStr(priceSource, "://") = 0 And InStr(priceSource, ":") = 0 And Left$(priceSource, 2) <> "\\" Then
             If Len(ThisWorkbook.Path) > 0 Then priceSource = ThisWorkbook.Path & Application.PathSeparator & priceSource
         End If
+        If source <> "" And InStr(source, "://") = 0 Then
+            Set fs = CreateObject("Scripting.FileSystemObject")
+            catalogFolder = fs.GetParentFolderName(fs.GetAbsolutePathName(source))
+            If LCase$(fs.GetFileName(catalogFolder)) = "data" Then
+                localRoot = fs.GetParentFolderName(catalogFolder) & Application.PathSeparator
+                If fs.FileExists(localRoot & "data/prices.json") And fs.FileExists(localRoot & "site/coverage/coordinates.json") And _
+                   fs.FileExists(localRoot & "data/planning-indices.json") And fs.FileExists(localRoot & "data/planning-scenario.json") Then supplementRoot = localRoot
+            End If
+        End If
+        If supplementRoot = "" Then supplementRoot = REPO
     End If
     Set root = PlanningReadJson(source)
     If root("schema_version") <> 3 Or root("currency") <> "RUB" Or root("basis") <> "one_way" Then

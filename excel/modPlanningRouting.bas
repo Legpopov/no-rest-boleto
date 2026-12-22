@@ -405,53 +405,37 @@ End Function
 
 Private Sub RoutingAddAccess(ByVal edges As Collection, ByVal hubs As Object, ByVal locations As Object, _
     ByVal endpoint As String, ByVal rate As Double, ByVal multiplier As Double, ByVal leaving As Boolean)
-    Const maxHubs As Long = 5
     Const maxRoadKm As Double = 120
-    Dim best(1 To maxHubs) As String, distances(1 To maxHubs) As Double
-    Dim point As Variant, hubPoint As Variant, hub As Variant, km As Double, i As Long, j As Long
+    Dim point As Variant, hubPoint As Variant, hub As Variant, km As Double
     Dim edge As Object, start As Variant, finish As Variant
     If Not locations.Exists(endpoint) Then Exit Sub
     point = locations(endpoint)
     If point(3) = "" Then Exit Sub
+    ' Include every nearby ticket hub so dead ends cannot displace a valid route.
     For Each hub In hubs.Keys
-        If hub <> endpoint And locations.Exists(hub) Then
-            hubPoint = locations(hub)
-            If point(3) = hubPoint(3) Then
-                km = RoutingDistance(point, hubPoint) * multiplier
-                If km > 0 And km <= maxRoadKm Then
-                    For i = 1 To maxHubs
-                        If best(i) = "" Or km < distances(i) Or (km = distances(i) And CStr(hub) < best(i)) Then
-                            For j = maxHubs To i + 1 Step -1
-                                best(j) = best(j - 1): distances(j) = distances(j - 1)
-                            Next j
-                            best(i) = CStr(hub): distances(i) = km
-                            Exit For
-                        End If
-                    Next i
-                End If
-            End If
-        End If
-    Next hub
-    For i = 1 To maxHubs
-        If best(i) = "" Then Exit For
-        hubPoint = locations(best(i))
+        If hub = endpoint Or Not locations.Exists(hub) Then GoTo NextHub
+        hubPoint = locations(hub)
+        If point(3) <> hubPoint(3) Then GoTo NextHub
+        km = RoutingDistance(point, hubPoint) * multiplier
+        If km <= 0 Or km > maxRoadKm Then GoTo NextHub
         Set edge = CreateObject("Scripting.Dictionary")
         If leaving Then
             start = point: finish = hubPoint
-            edge.Add "origin", endpoint: edge.Add "destination", best(i)
+            edge.Add "origin", endpoint: edge.Add "destination", CStr(hub)
         Else
             start = hubPoint: finish = point
-            edge.Add "origin", best(i): edge.Add "destination", endpoint
+            edge.Add "origin", CStr(hub): edge.Add "destination", endpoint
         End If
         edge.Add "origin_title", start(0): edge.Add "destination_title", finish(0)
         edge.Add "mode", "access"
-        edge.Add "price", PlanningRound(distances(i) * rate, 2)
+        edge.Add "price", PlanningRound(km * rate, 2)
         edge.Add "transfers", 0: edge.Add "unknown", False
         edge.Add "method", "Подъезд по сценарию: " & start(0) & " -> " & finish(0) & _
-            ", " & Format$(distances(i), "0.0") & " км (по прямой x " & multiplier & ") x " & rate & _
+            ", " & Format$(km, "0.0") & " км (по прямой x " & multiplier & ") x " & rate & _
             " руб./км = " & Format$(edge("price"), "0.00") & " руб."
         edges.Add edge
-    Next i
+NextHub:
+    Next hub
 End Sub
 
 Private Function RoutingDistance(ByVal a As Variant, ByVal b As Variant) As Double
