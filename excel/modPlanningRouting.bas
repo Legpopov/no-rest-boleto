@@ -92,13 +92,14 @@ Private Function RoutingRanks(ByVal preferences As String) As Object
 End Function
 
 Public Function RoutingFind(ByVal edges As Collection, ByVal origin As String, ByVal destination As String, _
-    ByVal preferences As String, Optional ByVal limit As Long = 2) As Object
+    ByVal preferences As String, Optional ByVal limit As Long = 2, Optional ByVal allowAccess As Boolean = False) As Object
     Dim graph As Object, ranks As Object, visited As Object, best As Object
     Dim path As New Collection, edge As Object, outgoing As Collection, count As Variant
     If origin = "" Or destination = "" Or origin = destination Then Err.Raise 5, , "Укажите два разных города"
     If limit < 0 Or limit > 2 Then Err.Raise 5, , "Допустимо не больше двух пересадок"
     Set graph = CreateObject("Scripting.Dictionary")
     Set ranks = RoutingRanks(preferences)
+    If allowAccess Then ranks.Add "access", ranks.Count
     For Each edge In edges
         If ranks.Exists(CStr(edge("mode"))) And CDbl(edge("price")) > 0 Then
             If Not edge.Exists("transfers") Then edge.Add "transfers", Null
@@ -160,6 +161,9 @@ Private Sub RoutingVisit(ByVal graph As Object, ByVal city As String, ByVal dest
     For Each edge In graph(city)
         target = CStr(edge("destination"))
         If singleTicketOnly And target <> destination Then GoTo NextRoutingEdge
+        If target = destination And edge("mode") = "access" And path.Count = 1 Then
+            If path(1)("mode") = "access" Then GoTo NextRoutingEdge
+        End If
         If Not visited.Exists(target) Then
             count = known + CLng(edge("transfers"))
             If path.Count > 0 Then count = count + 1
@@ -262,19 +266,25 @@ Public Function RoutingEstimate(ByVal origin As String, ByVal destination As Str
     ByVal cohort As String, ByVal semester As String, ByVal preferences As String, ByVal baggage As String, _
     ByVal cal As Variant, ByVal values As Variant, ByVal railClasses As String, ByVal countries As Variant, _
     ByVal allowanceRU As Double, ByVal allowanceAB As Double, ByVal transferValues As Variant, _
-    Optional ByVal requestedMode As String = "", Optional ByVal cachePrefix As String = "") As Object
+    Optional ByVal requestedMode As String = "", Optional ByVal cachePrefix As String = "", _
+    Optional ByVal coordinates As Variant = Empty, Optional ByVal accessRate As Double = 0, _
+    Optional ByVal accessMultiplier As Double = 1.3) As Object
     Dim origins As Object, cities As Object, countryMap As Object, groups As Object, counts As Object, ranks As Object
     Dim row As Long, a As String, b As String, key As Variant, indices As Collection, n As Long, j As Long, index As Variant
     Dim subset() As Variant, months As Variant, estimates As Object, prices As Object, methods As Object, mode As Variant
     Dim edges As Collection, edge As Object, chosen As Object, result As Object, allowance As Double
-    Dim graphKey As String, graphEntry As Object, calendarRow As Long
+    Dim graphKey As String, graphEntry As Object, calendarRow As Long, allEndpoints As Boolean
     Dim known As Long, unknown As Boolean, chosenCode As String, title As String, description As String, path As Collection
+    Dim hasAccess As Boolean
     origin = PlanningCityKey(origin): destination = PlanningCityKey(destination)
     If origin = "" Or destination = "" Or origin = destination Then Err.Raise 5, , "Укажите два разных города"
     Set ranks = RoutingRanks(preferences)
     months = PlanningSemesterMonths(launch, cohort, semester, cal)
+    allEndpoints = Not IsEmpty(coordinates) And accessRate > 0 And accessMultiplier >= 1
     If cachePrefix <> "" Then
-        graphKey = cachePrefix & "|" & destination & "|" & CStr(launch) & "|" & cohort & "|" & semester & "|" & baggage & "|" & railClasses & "|" & CStr(allowanceRU) & "|" & CStr(allowanceAB)
+        graphKey = "|all|"
+        If Not allEndpoints Then graphKey = "|to=" & destination & "|"
+        graphKey = cachePrefix & graphKey & CStr(launch) & "|" & cohort & "|" & semester & "|" & baggage & "|" & railClasses & "|" & CStr(allowanceRU) & "|" & CStr(allowanceAB)
         For calendarRow = 1 To UBound(cal, 1): graphKey = graphKey & "|" & CStr(cal(calendarRow, 1)): Next calendarRow
     End If
     Set graphEntry = RoutingCachedGraph(graphKey)
@@ -303,7 +313,7 @@ Public Function RoutingEstimate(ByVal origin As String, ByVal destination As Str
     For row = 1 To UBound(values, 1)
         If PlanningModeCode(CStr(values(row, pcMode))) <> "" Then
             a = PlanningCityKey(CStr(values(row, pcOrigin))): b = PlanningCityKey(CStr(values(row, pcDestination)))
-            If b = destination Or origins.Exists(b) Then
+            If allEndpoints Or b = destination Or origins.Exists(b) Then
                 key = CStr(Len(a)) & ":" & a & b
                 If Not groups.Exists(key) Then
                     Set indices = New Collection: groups.Add key, indices
@@ -350,10 +360,16 @@ Public Function RoutingEstimate(ByVal origin As String, ByVal destination As Str
     End If
     If requestedMode <> "" Then preferences = requestedMode
     Set chosen = RoutingFind(edges, origin, destination, preferences, 2)
+    If chosen("status") <> "ok" And allEndpoints Then
+        Set chosen = RoutingFindWithAccess(edges, origin, destination, preferences, coordinates, accessRate, accessMultiplier)
+    End If
     Set result = CreateObject("Scripting.Dictionary")
     Set prices = CreateObject("Scripting.Dictionary"): Set methods = CreateObject("Scripting.Dictionary")
     result.Add "chosen", "": result.Add "prices", prices: result.Add "methods", methods
     result.Add "reasons", "Нет полного ценового пути по всем месяцам семестра с учётом классов, багажа и предела двух известных пересадок"
+    If chosen("status") <> "ok" And allEndpoints Then
+        result("reasons") = result("reasons") & "; резерв через узлы на расстоянии до 120 км также не найден"
+    End If
     If chosen("status") = "ok" Then
         chosenCode = "route": If requestedMode <> "" Then chosenCode = requestedMode
         Set path = chosen("legs")
@@ -361,12 +377,22 @@ Public Function RoutingEstimate(ByVal origin As String, ByVal destination As Str
         For Each edge In path
             description = description & " -> " & CStr(edge("destination_title"))
             If title <> "" Then title = title & " -> "
-            title = title & PlanningModeTitle(CStr(edge("mode")))
+            If edge("mode") = "access" Then
+                title = title & "Подъезд (оценка)"
+                hasAccess = True
+            Else
+                title = title & PlanningModeTitle(CStr(edge("mode")))
+            End If
         Next edge
         description = description & "; известных пересадок: " & CStr(chosen("known_transfers"))
         If Not chosen("transfer_limit_verified") Then description = description & "; число авиапересадок неизвестно, предел двух НЕ ПРОВЕРЕН"
         If path.Count > 1 Or chosen("known_transfers") > 0 Or Not chosen("transfer_limit_verified") Then
-            description = description & "; СУММА БИЛЕТОВ: переезды при пересадке и ночёвки не оценены; стыковки по времени не проверены"
+            If hasAccess Then
+                description = description & "; БИЛЕТЫ И СЦЕНАРНЫЙ ПОДЪЕЗД: другие переезды и ночёвки не оценены"
+            Else
+                description = description & "; СУММА БИЛЕТОВ: переезды при пересадке и ночёвки не оценены"
+            End If
+            description = description & "; стыковки по времени не проверены"
         End If
         For Each edge In path: description = description & " | " & CStr(edge("method")): Next edge
         prices.Add chosenCode, chosen("price"): methods.Add chosenCode, description
@@ -375,4 +401,76 @@ Public Function RoutingEstimate(ByVal origin As String, ByVal destination As Str
         result.Add "route", chosen
     End If
     Set RoutingEstimate = result
+End Function
+
+Private Sub RoutingAddAccess(ByVal edges As Collection, ByVal hubs As Object, ByVal locations As Object, _
+    ByVal endpoint As String, ByVal rate As Double, ByVal multiplier As Double, ByVal leaving As Boolean)
+    Const maxRoadKm As Double = 120
+    Dim point As Variant, hubPoint As Variant, hub As Variant, km As Double
+    Dim edge As Object, start As Variant, finish As Variant
+    If Not locations.Exists(endpoint) Then Exit Sub
+    point = locations(endpoint)
+    If point(3) = "" Then Exit Sub
+    ' Include every nearby ticket hub so dead ends cannot displace a valid route.
+    For Each hub In hubs.Keys
+        If hub = endpoint Or Not locations.Exists(hub) Then GoTo NextHub
+        hubPoint = locations(hub)
+        If point(3) <> hubPoint(3) Then GoTo NextHub
+        km = RoutingDistance(point, hubPoint) * multiplier
+        If km <= 0 Or km > maxRoadKm Then GoTo NextHub
+        Set edge = CreateObject("Scripting.Dictionary")
+        If leaving Then
+            start = point: finish = hubPoint
+            edge.Add "origin", endpoint: edge.Add "destination", CStr(hub)
+        Else
+            start = hubPoint: finish = point
+            edge.Add "origin", CStr(hub): edge.Add "destination", endpoint
+        End If
+        edge.Add "origin_title", start(0): edge.Add "destination_title", finish(0)
+        edge.Add "mode", "access"
+        edge.Add "price", PlanningRound(km * rate, 2)
+        edge.Add "transfers", 0: edge.Add "unknown", False
+        edge.Add "method", "Подъезд по сценарию: " & start(0) & " -> " & finish(0) & _
+            ", " & Format$(km, "0.0") & " км (по прямой x " & multiplier & ") x " & rate & _
+            " руб./км = " & Format$(edge("price"), "0.00") & " руб."
+        edges.Add edge
+NextHub:
+    Next hub
+End Sub
+
+Private Function RoutingDistance(ByVal a As Variant, ByVal b As Variant) As Double
+    Const radians As Double = 0.0174532925199433
+    Dim h As Double
+    h = Sin((b(2) - a(2)) * radians / 2) ^ 2 + _
+        Cos(a(2) * radians) * Cos(b(2) * radians) * Sin((b(1) - a(1)) * radians / 2) ^ 2
+    If h >= 1 Then
+        RoutingDistance = 20015.086796
+    Else
+        RoutingDistance = 12742# * Atn(Sqr(h / (1 - h)))
+    End If
+End Function
+
+Private Function RoutingFindWithAccess(ByVal fares As Collection, ByVal origin As String, ByVal destination As String, _
+    ByVal preferences As String, ByVal coordinates As Variant, ByVal rate As Double, ByVal multiplier As Double) As Object
+    Dim edges As New Collection, starts As Object, finishes As Object, locations As Object, edge As Object, ranks As Object
+    Dim row As Long, city As String
+    Set starts = CreateObject("Scripting.Dictionary"): Set finishes = CreateObject("Scripting.Dictionary")
+    Set locations = CreateObject("Scripting.Dictionary")
+    Set ranks = RoutingRanks(preferences)
+    For row = 1 To UBound(coordinates, 1)
+        city = CStr(coordinates(row, 1))
+        If city <> "" And IsNumeric(coordinates(row, 2)) And IsNumeric(coordinates(row, 3)) Then
+            locations(PlanningCityKey(city)) = Array(city, CDbl(coordinates(row, 2)), CDbl(coordinates(row, 3)), CStr(coordinates(row, 4)))
+        End If
+    Next row
+    For Each edge In fares
+        If ranks.Exists(CStr(edge("mode"))) Then
+            edges.Add edge
+            If edge("origin") <> destination Then starts(edge("origin")) = True
+            If edge("destination") <> origin Then finishes(edge("destination")) = True
+        End If
+    Next edge
+    RoutingAddAccess edges, starts, locations, origin, rate, multiplier, True
+    RoutingAddAccess edges, finishes, locations, destination, rate, multiplier, False
+    Set RoutingFindWithAccess = RoutingFind(edges, origin, destination, preferences, 2, True)
 End Function

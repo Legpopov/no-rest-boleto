@@ -164,6 +164,7 @@ Public Function PlanningEstimate(ByVal origin As String, ByVal destination As St
     Dim eligible As Boolean, bad As Boolean, weighted As Double, weight As Double
     Dim knownOrigin As Boolean, knownDestination As Boolean
     Dim priority As Long, bestPriority As Long, currentAir As Boolean, monthLabel As String
+    Dim directoryRail As Boolean, railSamples() As Double, railSampleCount As Long
     origin = PlanningCityKey(origin): destination = PlanningCityKey(destination)
     If origin = "" Or destination = "" Then Err.Raise 5, , "Укажите откуда и куда"
     If origin = destination Then Err.Raise 5, , "Города участка совпадают"
@@ -212,9 +213,11 @@ Public Function PlanningEstimate(ByVal origin As String, ByVal destination As St
         For Each period In months
             when = CDate(period): m = Month(when): y = VBA.Year(when)
             matches = 0: weighted = 0: weight = 0: price = 0: bad = False: bestPriority = 0: monthLabel = ""
+            railSampleCount = 0
             For Each rowIndex In routeRows
                 row = CLng(rowIndex)
-                If values(row, pcMode) = code And values(row, pcMonth) = m Then
+                directoryRail = (code = "rail" And CStr(values(row, pcPriceMethod)) = "directory_rail_sample")
+                If values(row, pcMode) = code And (values(row, pcMonth) = m Or directoryRail) Then
                     eligible = True
                     currentAir = (Left$(CStr(values(row, pcRateMethod)), 12) = "air_current_")
                     If code = "air" Then
@@ -224,13 +227,15 @@ Public Function PlanningEstimate(ByVal origin As String, ByVal destination As St
                     If CLng(values(row, pcBaseYear)) > y Then eligible = False
                     If code = "rail" Then
                         eligible = False
-                        If UBound(values, 2) >= 19 Then eligible = AllowedRail(CStr(values(row, pcRailClass)), CBool(values(row, pcFirm)), railClasses)
+                        If UBound(values, 2) >= 19 And CLng(values(row, pcBaseYear)) <= y Then eligible = AllowedRail(CStr(values(row, pcRailClass)), CBool(values(row, pcFirm)), railClasses)
                     End If
                     If eligible Then
                         priority = 1
                         If currentAir Then priority = 2
+                        If Left$(CStr(values(row, pcRateMethod)), 10) = "directory_" Then priority = 0
                         If priority > bestPriority Then
                             matches = 0: weighted = 0: weight = 0: bad = False: bestPriority = priority
+                            railSampleCount = 0
                         End If
                         If priority < bestPriority Then GoTo NextCandidate
                         matches = matches + 1
@@ -246,6 +251,11 @@ Public Function PlanningEstimate(ByVal origin As String, ByVal destination As St
                             If currentAir And bag Then price = price + baggageAllowance
                             price = price * (1 + rate) ^ (y - baseYear)
                             weighted = weighted + price * sample: weight = weight + sample
+                            If directoryRail Then
+                                If railSampleCount = 0 Then ReDim railSamples(1 To routeRows.Count)
+                                railSampleCount = railSampleCount + 1
+                                railSamples(railSampleCount) = price
+                            End If
                             If currentAir Then
                                 monthLabel = "Авиа: текущий кэш односторонних минимумов; состав багажа неизвестен"
                                 If bag Then monthLabel = monthLabel & "; надбавка книги за багаж включена один раз"
@@ -256,6 +266,14 @@ Public Function PlanningEstimate(ByVal origin As String, ByVal destination As St
                                 End If
                             ElseIf code = "air" Then
                                 monthLabel = "Авиа: минимум АТОР на контрольные даты; изменение 2025/26 повторяется как сценарий"
+                            ElseIf priority = 0 Then
+                                monthLabel = PlanningModeTitle(code) & ": справочник от " & CStr(values(row, pcReferenceDate)) & _
+                                    "; медиана по направлению, без сезонности"
+                                If values(row, pcRateMethod) = "directory_official_category_scenario" Then
+                                    monthLabel = monthLabel & "; общий индекс пассажирского транспорта как сценарий"
+                                Else
+                                    monthLabel = monthLabel & "; макросценарий ЦБ"
+                                End If
                             ElseIf values(row, pcRateMethod) = "surface_official_category_scenario" Then
                                 monthLabel = PlanningModeTitle(code) & ": среднее справочных цен; без сезонности; общий индекс пассажирского транспорта как сценарий"
                             Else
@@ -275,7 +293,12 @@ NextCandidate:
                 If missing <> "" Then missing = missing & ","
                 missing = missing & Format$(when, "yyyy-mm")
             Else
-                total = total + weighted / weight
+                If railSampleCount > 0 Then
+                    ReDim Preserve railSamples(1 To railSampleCount)
+                    total = total + WorksheetFunction.Median(railSamples)
+                Else
+                    total = total + weighted / weight
+                End If
                 If InStr(1, label, monthLabel, vbTextCompare) = 0 Then
                     If label <> "" Then label = label & " | "
                     label = label & monthLabel

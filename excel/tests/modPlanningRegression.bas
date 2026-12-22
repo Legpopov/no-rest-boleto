@@ -93,6 +93,7 @@ Public Function RunPlanningRegression(ByVal fixturePath As String, ByVal catalog
     WritePlanningValues scratch.Range("U2"), PlanningText(root, "retrieved_at", True)
     Check Not scratch.Range("U2").HasFormula, "retrieval metadata cannot become formula", passed
     scratch.Delete
+    CheckDirectoryRailMedian passed
     RunPlanningRegression = passed
     Exit Function
 CleanFailed:
@@ -103,3 +104,22 @@ CleanFailed:
 Fatal:
     RunPlanningRegression = "FAIL: " & Err.Description
 End Function
+
+Private Sub CheckDirectoryRailMedian(ByRef passed As Long)
+    Dim fares(1 To 3, 1 To pcFieldCount) As Variant, calendar(1 To 4, 1 To 1) As Variant
+    Dim samples As Variant, row As Long, result As Object
+    samples = Array(100, 200, 900)
+    calendar(1, 1) = 9: calendar(2, 1) = 5: calendar(3, 1) = 2: calendar(4, 1) = 5
+    For row = 1 To 3
+        fares(row, pcOrigin) = "A": fares(row, pcDestination) = "B": fares(row, pcMode) = "rail"
+        fares(row, pcMonth) = 0: fares(row, pcBaseYear) = 2026: fares(row, pcPrice) = samples(row - 1)
+        fares(row, pcAnnualRate) = 0.1: fares(row, pcSource) = "fixture"
+        fares(row, pcRailClass) = "coupe": fares(row, pcFirm) = (row = 3): fares(row, pcSampleCount) = 1
+        fares(row, pcRateMethod) = "directory_official_category_scenario"
+        fares(row, pcPriceMethod) = "directory_rail_sample"
+    Next row
+    Set result = PlanningEstimate("A", "B", 2027, "1", "1", "rail", "мер", calendar, fares, "coupe")
+    Check Abs(CDbl(result("prices")("rail")) - 224.4) < 0.01, "median uses all allowed observations and indexes January separately", passed
+    Set result = PlanningEstimate("A", "B", 2027, "1", "1", "rail", "мер", calendar, fares, "coupe:firm")
+    Check Abs(CDbl(result("prices")("rail")) - 1009.8) < 0.01, "firm-only filter applies before calculating the median", passed
+End Sub
