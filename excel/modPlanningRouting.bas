@@ -275,6 +275,7 @@ Public Function RoutingEstimate(ByVal origin As String, ByVal destination As Str
     Dim edges As Collection, edge As Object, chosen As Object, result As Object, allowance As Double
     Dim graphKey As String, graphEntry As Object, calendarRow As Long, allEndpoints As Boolean
     Dim known As Long, unknown As Boolean, chosenCode As String, title As String, description As String, path As Collection
+    Dim hasAccess As Boolean
     origin = PlanningCityKey(origin): destination = PlanningCityKey(destination)
     If origin = "" Or destination = "" Or origin = destination Then Err.Raise 5, , "Укажите два разных города"
     Set ranks = RoutingRanks(preferences)
@@ -378,6 +379,7 @@ Public Function RoutingEstimate(ByVal origin As String, ByVal destination As Str
             If title <> "" Then title = title & " -> "
             If edge("mode") = "access" Then
                 title = title & "Подъезд (оценка)"
+                hasAccess = True
             Else
                 title = title & PlanningModeTitle(CStr(edge("mode")))
             End If
@@ -385,7 +387,12 @@ Public Function RoutingEstimate(ByVal origin As String, ByVal destination As Str
         description = description & "; известных пересадок: " & CStr(chosen("known_transfers"))
         If Not chosen("transfer_limit_verified") Then description = description & "; число авиапересадок неизвестно, предел двух НЕ ПРОВЕРЕН"
         If path.Count > 1 Or chosen("known_transfers") > 0 Or Not chosen("transfer_limit_verified") Then
-            description = description & "; СУММА БИЛЕТОВ: переезды при пересадке и ночёвки не оценены; стыковки по времени не проверены"
+            If hasAccess Then
+                description = description & "; БИЛЕТЫ И СЦЕНАРНЫЙ ПОДЪЕЗД: другие переезды и ночёвки не оценены"
+            Else
+                description = description & "; СУММА БИЛЕТОВ: переезды при пересадке и ночёвки не оценены"
+            End If
+            description = description & "; стыковки по времени не проверены"
         End If
         For Each edge In path: description = description & " | " & CStr(edge("method")): Next edge
         prices.Add chosenCode, chosen("price"): methods.Add chosenCode, description

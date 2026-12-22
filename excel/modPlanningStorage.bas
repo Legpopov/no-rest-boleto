@@ -304,12 +304,20 @@ Public Function PlanningSupplement(ByVal values As Variant, ByVal snapshot As Ob
         Next mode
 NextCity:
     Next item
-    ReDim output(1 To UBound(values, 1) + 12 * records.Count, 1 To pcFieldCount)
+    Dim recordCount As Long
+    For Each entry In records
+        If entry(pcMode) = "rail" Then recordCount = recordCount + 1 Else recordCount = recordCount + 12
+    Next entry
+    ReDim output(1 To UBound(values, 1) + recordCount, 1 To pcFieldCount)
     For row = 1 To UBound(values, 1)
         For col = 1 To pcFieldCount: output(row, col) = values(row, col): Next col
     Next row
     For Each entry In records
-        For month = 1 To 12
+        ' Month 0 means a raw rail observation usable in every month of the scenario.
+        Dim firstMonth As Long, lastMonth As Long
+        firstMonth = 1: lastMonth = 12
+        If entry(pcMode) = "rail" Then firstMonth = 0: lastMonth = 0
+        For month = firstMonth To lastMonth
             For col = 1 To pcFieldCount: output(row, col) = entry(col): Next col
             output(row, pcMonth) = month
             row = row + 1
@@ -362,7 +370,6 @@ Private Sub PlanningDirectoryDirection(ByVal records As Collection, ByVal block 
         Dim entry(1 To pcFieldCount) As Variant
         entry(pcOrigin) = origin: entry(pcDestination) = city: entry(pcMode) = mode
         entry(pcBaseYear) = CLng(Left$(stamp, 4))
-        entry(pcPrice) = WorksheetFunction.Median(CollectionValues(bucket))
         entry(pcAnnualRate) = rate: entry(pcBaggage) = False
         entry(pcSource) = source: entry(pcPreviousSource) = rateSource
         entry(pcReferenceDate) = Left$(stamp, 10): entry(pcPreviousDate) = ""
@@ -370,7 +377,18 @@ Private Sub PlanningDirectoryDirection(ByVal records As Collection, ByVal block 
         entry(pcRailClass) = parts(0): entry(pcFirm) = (parts(1) = "1")
         entry(pcSampleCount) = bucket.Count: entry(pcPriceMethod) = "directory_direction_median"
         entry(pcUncertainty) = "Undated reference, flat seasonality": entry(pcRetrievedAt) = stamp
-        records.Add entry
+        If mode = "rail" Then
+            Dim observation As Variant
+            entry(pcSampleCount) = 1
+            entry(pcPriceMethod) = "directory_rail_sample"
+            For Each observation In bucket
+                entry(pcPrice) = observation
+                records.Add entry
+            Next observation
+        Else
+            entry(pcPrice) = WorksheetFunction.Median(CollectionValues(bucket))
+            records.Add entry
+        End If
     Next key
 End Sub
 

@@ -15,11 +15,21 @@ Public Sub RefreshPlanning(Optional ByVal source As String = "", Optional ByVal 
     Dim ws As Worksheet, ps As Worksheet, fields As Variant, stamp As String
     Dim coverageMatrix As Variant, coverageFields As Variant, hotelMatrix As Variant, cityMatrix() As Variant, cities As Variant, n As Long
     Dim countries As Object, registry As Object, priceSnapshot As Object, locations As Object, coordinateMatrix As Variant
-    Dim city As Variant, priceSource As String, priceSetting As Range
+    Dim city As Variant, priceSource As String, priceSetting As Range, priceStamp As String
+    Dim fs As Object, catalogFolder As String, localRoot As String
     Set ps = ThisWorkbook.Worksheets(PARAMS)
-    If source = "" Then
-        source = CStr(ps.Range("O2").Value2)
-        If supplementRoot = "" Then supplementRoot = REPO
+    If supplementRoot = "" And InStr(source, "://") = 0 And source <> "" Then
+        Set fs = CreateObject("Scripting.FileSystemObject")
+        catalogFolder = fs.GetParentFolderName(fs.GetAbsolutePathName(source))
+        If LCase$(fs.GetFileName(catalogFolder)) = "data" Then
+            localRoot = fs.GetParentFolderName(catalogFolder) & Application.PathSeparator
+            If fs.FileExists(localRoot & "data/prices.json") And fs.FileExists(localRoot & "site/coverage/coordinates.json") And _
+               fs.FileExists(localRoot & "data/planning-indices.json") And fs.FileExists(localRoot & "data/planning-scenario.json") Then supplementRoot = localRoot
+        End If
+    End If
+    If source = "" Then source = CStr(ps.Range("O2").Value2)
+    If supplementRoot = "" Then
+        supplementRoot = REPO
         Set priceSetting = ps.Columns(1).Find(What:="Источник данных (URL или путь к файлу)", LookIn:=xlValues, LookAt:=xlWhole)
         If Not priceSetting Is Nothing Then priceSource = Trim$(CStr(priceSetting.Offset(0, 1).Value2))
         If priceSource <> "" And InStr(priceSource, "://") = 0 And InStr(priceSource, ":") = 0 And Left$(priceSource, 2) <> "\\" Then
@@ -47,20 +57,19 @@ Public Sub RefreshPlanning(Optional ByVal source As String = "", Optional ByVal 
         End If
     Next city
     Set locations = CreateObject("Scripting.Dictionary")
-    If supplementRoot <> "" Then
-        If priceSource = "" Then priceSource = supplementRoot & "data/prices.json"
-        Set priceSnapshot = PlanningReadJson(priceSource)
-        Set locations = PlanningReadJson(supplementRoot & "site/coverage/coordinates.json")
-        matrix = PlanningSupplement(matrix, priceSnapshot, PlanningReadJson(supplementRoot & "data/planning-indices.json"), _
-            PlanningReadJson(supplementRoot & "data/planning-scenario.json"), countries)
-        For Each city In priceSnapshot("cities")
-            Dim cityName As String
-            cityName = PlanningText(city, "city", True)
-            If Not locations.Exists(cityName) And city.Exists("lon") And city.Exists("lat") Then
-                If IsNumeric(city("lon")) And IsNumeric(city("lat")) Then locations.Add cityName, Array(city("lon"), city("lat"))
-            End If
-        Next city
-    End If
+    If priceSource = "" Then priceSource = supplementRoot & "data/prices.json"
+    Set priceSnapshot = PlanningReadJson(priceSource)
+    priceStamp = PlanningText(priceSnapshot, "generated_at", True)
+    Set locations = PlanningReadJson(supplementRoot & "site/coverage/coordinates.json")
+    matrix = PlanningSupplement(matrix, priceSnapshot, PlanningReadJson(supplementRoot & "data/planning-indices.json"), _
+        PlanningReadJson(supplementRoot & "data/planning-scenario.json"), countries)
+    For Each city In priceSnapshot("cities")
+        Dim cityName As String
+        cityName = PlanningText(city, "city", True)
+        If Not locations.Exists(cityName) And city.Exists("lon") And city.Exists("lat") Then
+            If IsNumeric(city("lon")) And IsNumeric(city("lat")) Then locations.Add cityName, Array(city("lon"), city("lat"))
+        End If
+    Next city
     ReDim cityMatrix(1 To countries.Count, 1 To 2)
     For Each city In countries.Keys
         n = n + 1
@@ -115,12 +124,8 @@ Public Sub RefreshPlanning(Optional ByVal source As String = "", Optional ByVal 
     WritePlanningValues ws.Range("AR2").Resize(UBound(coordinateMatrix, 1), 4), coordinateMatrix
     ThisWorkbook.Names.Add Name:="PlanningCoordinates", RefersTo:="='" & DATA & "'!$AR$2:$AU$" & UBound(coordinateMatrix, 1) + 1
     WritePlanningValues ps.Range("O8"), stamp
-    If supplementRoot <> "" Then
-        ps.Range("N13").Value2 = "Снимок справочника (UTC)"
-        WritePlanningValues ps.Range("O13"), PlanningText(priceSnapshot, "generated_at", True)
-    Else
-        ps.Range("N13:O13").ClearContents
-    End If
+    ps.Range("N13").Value2 = "Снимок справочника (UTC)"
+    WritePlanningValues ps.Range("O13"), priceStamp
     ps.Range("O9").Value2 = "Авиа: текущие односторонние минимумы / АТОР; индексы категорий РФ как сценарии, за рубежом макросценарий RUB. ЖД/автобус/отели без сезонности. Точность не оценена."
     Application.CalculateFull
     PrunePlanningBackups
