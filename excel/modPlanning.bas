@@ -22,7 +22,6 @@ Public Sub RefreshPlanning(Optional ByVal source As String = "", Optional ByVal 
     If supplementRoot = "" Then
         Set priceSetting = ps.Columns(1).Find(What:="Источник данных (URL или путь к файлу)", LookIn:=xlValues, LookAt:=xlWhole)
         If Not priceSetting Is Nothing Then priceSource = Trim$(CStr(priceSetting.Offset(0, 1).Value2))
-        If priceSource = REPO & "data/prices.json" Then priceSource = ""
         If priceSource <> "" And InStr(priceSource, "://") = 0 And InStr(priceSource, ":") = 0 And Left$(priceSource, 2) <> "\\" Then
             If Len(ThisWorkbook.Path) > 0 Then priceSource = ThisWorkbook.Path & Application.PathSeparator & priceSource
         End If
@@ -31,8 +30,12 @@ Public Sub RefreshPlanning(Optional ByVal source As String = "", Optional ByVal 
             catalogFolder = fs.GetParentFolderName(fs.GetAbsolutePathName(source))
             If LCase$(fs.GetFileName(catalogFolder)) = "data" Then
                 localRoot = fs.GetParentFolderName(catalogFolder) & Application.PathSeparator
-                If fs.FileExists(localRoot & "data/prices.json") And fs.FileExists(localRoot & "site/coverage/coordinates.json") And _
-                   fs.FileExists(localRoot & "data/planning-indices.json") And fs.FileExists(localRoot & "data/planning-scenario.json") Then supplementRoot = localRoot
+                If (priceSource <> "" Or fs.FileExists(localRoot & "data/prices.json")) And _
+                   fs.FileExists(localRoot & "site/coverage/coordinates.json") And _
+                   fs.FileExists(localRoot & "data/planning-indices.json") And fs.FileExists(localRoot & "data/planning-scenario.json") Then
+                    supplementRoot = localRoot
+                    If priceSource = REPO & "data/prices.json" And fs.FileExists(localRoot & "data/prices.json") Then priceSource = ""
+                End If
             End If
         End If
         If supplementRoot = "" Then supplementRoot = REPO
