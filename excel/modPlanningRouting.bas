@@ -268,7 +268,8 @@ Public Function RoutingEstimate(ByVal origin As String, ByVal destination As Str
     ByVal allowanceRU As Double, ByVal allowanceAB As Double, ByVal transferValues As Variant, _
     Optional ByVal requestedMode As String = "", Optional ByVal cachePrefix As String = "", _
     Optional ByVal coordinates As Variant = Empty, Optional ByVal accessRate As Double = 0, _
-    Optional ByVal accessMultiplier As Double = 1.3) As Object
+    Optional ByVal accessMultiplier As Double = 1.3, Optional ByVal originPoint As Variant = Empty, _
+    Optional ByVal destinationPoint As Variant = Empty) As Object
     Dim origins As Object, cities As Object, countryMap As Object, groups As Object, counts As Object, ranks As Object
     Dim row As Long, a As String, b As String, key As Variant, indices As Collection, n As Long, j As Long, index As Variant
     Dim subset() As Variant, months As Variant, estimates As Object, prices As Object, methods As Object, mode As Variant
@@ -308,8 +309,8 @@ Public Function RoutingEstimate(ByVal origin As String, ByVal destination As Str
         a = PlanningCityKey(CStr(values(row, pcOrigin))): b = PlanningCityKey(CStr(values(row, pcDestination)))
         origins(a) = True: cities(a) = True: cities(b) = True
     Next row
-    If Not cities.Exists(origin) Then Err.Raise 5, , "Город отправления вне покрытия: " & origin
-    If Not cities.Exists(destination) Then Err.Raise 5, , "Город прибытия вне покрытия: " & destination
+    If Not cities.Exists(origin) And IsEmpty(originPoint) Then Err.Raise 5, , "Город отправления вне покрытия: " & origin
+    If Not cities.Exists(destination) And IsEmpty(destinationPoint) Then Err.Raise 5, , "Город прибытия вне покрытия: " & destination
     For row = 1 To UBound(values, 1)
         If PlanningModeCode(CStr(values(row, pcMode))) <> "" Then
             a = PlanningCityKey(CStr(values(row, pcOrigin))): b = PlanningCityKey(CStr(values(row, pcDestination)))
@@ -355,13 +356,13 @@ Public Function RoutingEstimate(ByVal origin As String, ByVal destination As Str
         RoutingStoreGraph graphKey, graphEntry
     Else
         Set edges = graphEntry("edges"): Set cities = graphEntry("cities")
-        If Not cities.Exists(origin) Then Err.Raise 5, , "Город отправления вне покрытия: " & origin
-        If Not cities.Exists(destination) Then Err.Raise 5, , "Город прибытия вне покрытия: " & destination
+        If Not cities.Exists(origin) And IsEmpty(originPoint) Then Err.Raise 5, , "Город отправления вне покрытия: " & origin
+        If Not cities.Exists(destination) And IsEmpty(destinationPoint) Then Err.Raise 5, , "Город прибытия вне покрытия: " & destination
     End If
     If requestedMode <> "" Then preferences = requestedMode
     Set chosen = RoutingFind(edges, origin, destination, preferences, 2)
     If chosen("status") <> "ok" And allEndpoints Then
-        Set chosen = RoutingFindWithAccess(edges, origin, destination, preferences, coordinates, accessRate, accessMultiplier)
+        Set chosen = RoutingFindWithAccess(edges, origin, destination, preferences, coordinates, accessRate, accessMultiplier, originPoint, destinationPoint)
     End If
     Set result = CreateObject("Scripting.Dictionary")
     Set prices = CreateObject("Scripting.Dictionary"): Set methods = CreateObject("Scripting.Dictionary")
@@ -451,7 +452,8 @@ Private Function RoutingDistance(ByVal a As Variant, ByVal b As Variant) As Doub
 End Function
 
 Private Function RoutingFindWithAccess(ByVal fares As Collection, ByVal origin As String, ByVal destination As String, _
-    ByVal preferences As String, ByVal coordinates As Variant, ByVal rate As Double, ByVal multiplier As Double) As Object
+    ByVal preferences As String, ByVal coordinates As Variant, ByVal rate As Double, ByVal multiplier As Double, _
+    ByVal originPoint As Variant, ByVal destinationPoint As Variant) As Object
     Dim edges As New Collection, starts As Object, finishes As Object, locations As Object, edge As Object, ranks As Object
     Dim row As Long, city As String
     Set starts = CreateObject("Scripting.Dictionary"): Set finishes = CreateObject("Scripting.Dictionary")
@@ -463,6 +465,8 @@ Private Function RoutingFindWithAccess(ByVal fares As Collection, ByVal origin A
             locations(PlanningCityKey(city)) = Array(city, CDbl(coordinates(row, 2)), CDbl(coordinates(row, 3)), CStr(coordinates(row, 4)))
         End If
     Next row
+    If Not IsEmpty(originPoint) Then locations(origin) = originPoint
+    If Not IsEmpty(destinationPoint) Then locations(destination) = destinationPoint
     For Each edge In fares
         If ranks.Exists(CStr(edge("mode"))) Then
             edges.Add edge

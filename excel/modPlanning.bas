@@ -288,12 +288,17 @@ Public Function PlanFare(ByVal origin As String, ByVal destination As String, _
     If Not coordinateInfo Is Nothing And accessRate > 0 And accessMultiplier >= 1 Then coordinates = coordinateInfo.Value2
     If Not cityRegistry Is Nothing Then countries = cityRegistry.Value2
     If Not transferInfo Is Nothing Then transferValues = transferInfo.Value2
+    Dim originPoint As Variant, destinationPoint As Variant
+    If Not IsEmpty(coordinates) And Not IsEmpty(countries) Then
+        originPoint = PlanningLookupEndpoint(origin, countries, coordinates)
+        destinationPoint = PlanningLookupEndpoint(destination, countries, coordinates)
+    End If
     Dim routingCacheKey As String
     routingCacheKey = source.Address(External:=True)
     If Not cityRegistry Is Nothing Then routingCacheKey = routingCacheKey & "|" & cityRegistry.Address(External:=True)
     If Not transferInfo Is Nothing Then routingCacheKey = routingCacheKey & "|" & transferInfo.Address(External:=True)
     Set result = RoutingEstimate(origin, destination, launch, cohort, semester, preferences, baggage, _
-                                 calendar.Value2, source.Value2, railClasses, countries, allowanceRU, allowanceAB, transferValues, requestedMode, routingCacheKey, coordinates, accessRate, accessMultiplier)
+                                 calendar.Value2, source.Value2, railClasses, countries, allowanceRU, allowanceAB, transferValues, requestedMode, routingCacheKey, coordinates, accessRate, accessMultiplier, originPoint, destinationPoint)
     Set prices = result("prices"): Set methods = result("methods"): chosen = result("chosen")
     If field = "status" Then
         If chosen <> "" Then PlanFare = methods(chosen) Else PlanFare = result("reasons")

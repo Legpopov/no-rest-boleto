@@ -429,3 +429,100 @@ Public Function PlanningCoordinateMatrix(ByVal locations As Object, ByVal countr
     Next city
     PlanningCoordinateMatrix = matrix
 End Function
+
+Private Function SettlementKey(ByVal value As String) As String
+    value = Replace(Replace(Replace(value, ChrW(160), " "), vbTab, " "), "_", " ")
+    Do While InStr(value, "  ") > 0
+        value = Replace(value, "  ", " ")
+    Loop
+    SettlementKey = Replace(PlanningCityKey(value), "ё", "е")
+End Function
+
+Private Function SettlementRows(ByVal folder As String, ByVal prefix As String, ByVal key As String) As Collection
+    Dim result As New Collection, shard As Long, ch As Long, i As Long
+    Dim path As String, stream As Object, line As Variant, marker As String, contents As String
+    For i = 1 To Len(key)
+        ch = CLng(AscW(Mid$(key, i, 1))) And &HFFFF&
+        shard = (31 * shard + ch) Mod 1024
+    Next i
+    path = folder & prefix & "-" & Format$(shard, "0000") & ".tsv"
+    If Dir$(path) <> "" Then
+        Set stream = CreateObject("ADODB.Stream")
+        stream.Type = 2: stream.Charset = "utf-8": stream.Open
+        stream.LoadFromFile path
+        contents = stream.ReadText
+        stream.Close
+        marker = key & vbTab
+        For Each line In Split(contents, vbLf)
+            If Left$(CStr(line), Len(marker)) = marker Then result.Add Split(line, vbTab)
+        Next line
+    End If
+    Set SettlementRows = result
+End Function
+
+Public Function PlanningLookupEndpoint(ByRef endpoint As String, ByVal countries As Variant, _
+    ByVal coordinates As Variant) As Variant
+    Dim parts As Variant, siteName As String, siteKey As String, regionKey As String, countryCode As String
+    Dim folder As String, i As Long, identity As String, row As Variant, chosen As Variant
+    Dim possibleRegions As Object, possibleCountries As Object, matchedRows As Collection, fullName As String
+    parts = Split(endpoint, ",")
+    siteName = Trim$(CStr(parts(0))): siteKey = SettlementKey(siteName)
+    If siteKey = "" Then Exit Function
+    If UBound(parts) = 0 Then
+        For i = 1 To UBound(countries, 1)
+            If PlanningCityKey(CStr(countries(i, 1))) = PlanningCityKey(endpoint) Then Exit Function
+        Next i
+    ElseIf UBound(parts) <= 2 Then
+        regionKey = SettlementKey(CStr(parts(1)))
+        If UBound(parts) = 2 Then countryCode = UCase$(Trim$(CStr(parts(2))))
+    Else
+        Err.Raise 5, , "Введите населённый пункт, регион и при необходимости страну через запятую"
+    End If
+
+    folder = ThisWorkbook.Path & Application.PathSeparator & "geonames-offline" & Application.PathSeparator
+    If Dir$(folder & "SOURCE.txt") = "" Then Err.Raise 5, , "Рядом с книгой нужна папка geonames-offline для поиска: " & endpoint
+    If countryCode <> "" And Not (countryCode Like "[A-Z][A-Z]") Then
+        Set possibleCountries = CreateObject("Scripting.Dictionary")
+        Set matchedRows = SettlementRows(folder, "r", SettlementKey(countryCode))
+        For Each row In matchedRows
+            If Len(row(1)) = 2 Then possibleCountries(row(1)) = True
+        Next row
+        If possibleCountries.Count <> 1 Then Err.Raise 5, , "Укажите двухбуквенный код страны: " & endpoint
+        Dim countryKeys As Variant
+        countryKeys = possibleCountries.Keys
+        countryCode = CStr(countryKeys(0))
+    End If
+    Set possibleRegions = CreateObject("Scripting.Dictionary")
+    If regionKey <> "" Then
+        Set matchedRows = SettlementRows(folder, "r", regionKey)
+        For Each row In matchedRows
+            If Len(row(1)) > 2 And (countryCode = "" Or Left$(CStr(row(1)), 2) = countryCode) Then possibleRegions(row(1)) = True
+        Next row
+        If possibleRegions.Count = 0 Then Err.Raise 5, , "Регион не найден в офлайн-справочнике: " & endpoint
+    End If
+
+    Set matchedRows = SettlementRows(folder, "p", siteKey)
+    For Each row In matchedRows
+        If (regionKey = "" Or possibleRegions.Exists(row(1))) And (countryCode = "" Or countryCode = row(4)) Then
+            If identity <> "" And identity <> row(5) Then
+                Err.Raise 5, , "Неоднозначный населённый пункт: " & endpoint & ". Уточните регион и страну"
+            End If
+            identity = row(5)
+            fullName = Trim$(endpoint)
+            chosen = Array(fullName, Val(row(3)), Val(row(2)), row(4))
+        End If
+    Next row
+    If identity = "" Then Err.Raise 5, , "В офлайн-справочнике нет населённого пункта с такими параметрами: " & endpoint
+
+    For i = 1 To UBound(coordinates, 1)
+        If SettlementKey(CStr(coordinates(i, 1))) = siteKey And CStr(coordinates(i, 4)) = CStr(chosen(3)) Then
+            If Abs(CDbl(coordinates(i, 2)) - CDbl(chosen(1))) <= 0.01 And _
+               Abs(CDbl(coordinates(i, 3)) - CDbl(chosen(2))) <= 0.01 Then
+                endpoint = CStr(coordinates(i, 1))
+                Exit Function
+            End If
+        End If
+    Next i
+    endpoint = CStr(chosen(0))
+    PlanningLookupEndpoint = chosen
+End Function

@@ -143,4 +143,9 @@ Private Sub CheckSixthHub(ByRef passed As Long)
     Set path = result("route")("legs")
     Check path(1)("destination_title") = "Hub 6", "uses the only connected hub within radius", passed
     Check Abs(CDbl(result("prices")("route")) - 1067.32) < 0.011, "includes the sixth hub access cost", passed
+    Set result = RoutingEstimate("Outside catalogue, Region", "End", 2027, "1", "1", "rail", "мер", calendar, fares, _
+                                 "coupe", cities, -1, -1, Empty, "", "", coordinates, 20, 1.3, _
+                                 Array("Outside catalogue, Region", 0, 0, "RU"))
+    Check result("chosen") = "route", "resolved point can start outside the fare catalogue", passed
+    Check Abs(CDbl(result("prices")("route")) - 1067.32) < 0.011, "resolved point prices nearest connecting hub", passed
 End Sub
