@@ -1,16 +1,16 @@
 {
-  "retrieved_at": "2026-12-14T10:26:40.906205+00:00",
+  "retrieved_at": "2027-01-01T04:00:49.395655+00:00",
   "origin_count": 50,
-  "catalog_city_count": 1644,
-  "transport_records": 91876,
-  "current_air_pairs": 13869,
-  "air_spring_months_complete": 1827,
-  "air_autumn_months_complete": 743,
+  "catalog_city_count": 1514,
+  "transport_records": 91926,
+  "current_air_pairs": 13104,
+  "air_spring_months_complete": 2563,
+  "air_autumn_months_complete": 375,
   "origins": [
     {
       "city": "Барнаул",
       "priced_destinations": {
-        "air": 303,
+        "air": 271,
         "rail": 13,
         "bus": 2
       }
@@ -18,8 +18,8 @@
     {
       "city": "Астрахань",
       "priced_destinations": {
-        "air": 284,
-        "rail": 12,
+        "air": 269,
+        "rail": 15,
         "bus": 7
       }
     },
@@ -27,7 +27,7 @@
       "city": "Брянск",
       "priced_destinations": {
         "air": 0,
-        "rail": 12,
+        "rail": 13,
         "bus": 8
       }
     },
@@ -36,22 +36,22 @@
       "priced_destinations": {
         "air": 0,
         "rail": 23,
-        "bus": 5
+        "bus": 2
       }
     },
     {
       "city": "Волгоград",
       "priced_destinations": {
-        "air": 387,
-        "rail": 26,
-        "bus": 9
+        "air": 368,
+        "rail": 25,
+        "bus": 10
       }
     },
     {
       "city": "Вологда",
       "priced_destinations": {
-        "air": 100,
-        "rail": 15,
+        "air": 64,
+        "rail": 16,
         "bus": 3
       }
     },
@@ -60,13 +60,13 @@
       "priced_destinations": {
         "air": 0,
         "rail": 27,
-        "bus": 7
+        "bus": 11
       }
     },
     {
       "city": "Чита",
       "priced_destinations": {
-        "air": 249,
+        "air": 231,
         "rail": 13,
         "bus": 0
       }
@@ -74,15 +74,15 @@
     {
       "city": "Иваново",
       "priced_destinations": {
-        "air": 161,
+        "air": 146,
         "rail": 10,
-        "bus": 1
+        "bus": 5
       }
     },
     {
       "city": "Калининград",
       "priced_destinations": {
-        "air": 453,
+        "air": 419,
         "rail": 0,
         "bus": 0
       }
@@ -91,14 +91,14 @@
       "city": "Калуга",
       "priced_destinations": {
         "air": 0,
-        "rail": 11,
-        "bus": 3
+        "rail": 12,
+        "bus": 7
       }
     },
     {
       "city": "Петропавловск-Камчатский",
       "priced_destinations": {
-        "air": 176,
+        "air": 206,
         "rail": 0,
         "bus": 0
       }
@@ -106,17 +106,17 @@
     {
       "city": "Киров",
       "priced_destinations": {
-        "air": 205,
+        "air": 194,
         "rail": 27,
-        "bus": 2
+        "bus": 4
       }
     },
     {
       "city": "Курган",
       "priced_destinations": {
-        "air": 130,
+        "air": 117,
         "rail": 19,
-        "bus": 2
+        "bus": 3
       }
     },
     {
@@ -131,23 +131,23 @@
       "city": "Липецк",
       "priced_destinations": {
         "air": 0,
-        "rail": 13,
-        "bus": 1
+        "rail": 14,
+        "bus": 6
       }
     },
     {
       "city": "Москва",
       "priced_destinations": {
-        "air": 1344,
-        "rail": 48,
-        "bus": 16
+        "air": 1208,
+        "rail": 49,
+        "bus": 34
       }
     },
     {
       "city": "Мурманск",
       "priced_destinations": {
-        "air": 266,
-        "rail": 9,
+        "air": 265,
+        "rail": 10,
         "bus": 0
       }
     },
@@ -156,15 +156,15 @@
       "priced_destinations": {
         "air": 0,
         "rail": 23,
-        "bus": 1
+        "bus": 6
       }
     },
     {
       "city": "Нижний Новгород",
       "priced_destinations": {
-        "air": 416,
+        "air": 379,
         "rail": 30,
-        "bus": 5
+        "bus": 14
       }
     },
     {
@@ -178,7 +178,7 @@
     {
       "city": "Новосибирск",
       "priced_destinations": {
-        "air": 732,
+        "air": 673,
         "rail": 33,
         "bus": 2
       }
@@ -186,7 +186,7 @@
     {
       "city": "Омск",
       "priced_destinations": {
-        "air": 406,
+        "air": 385,
         "rail": 32,
         "bus": 0
       }
@@ -194,41 +194,41 @@
     {
       "city": "Оренбург",
       "priced_destinations": {
-        "air": 318,
+        "air": 317,
         "rail": 13,
-        "bus": 5
+        "bus": 6
       }
     },
     {
       "city": "Орел",
       "priced_destinations": {
         "air": 0,
-        "rail": 12,
-        "bus": 2
+        "rail": 13,
+        "bus": 9
       }
     },
     {
       "city": "Пермь",
       "priced_destinations": {
-        "air": 459,
+        "air": 426,
         "rail": 28,
-        "bus": 2
+        "bus": 11
       }
     },
     {
       "city": "Владивосток",
       "priced_destinations": {
-        "air": 565,
+        "air": 536,
         "rail": 12,
-        "bus": 1
+        "bus": 0
       }
     },
     {
       "city": "Петрозаводск",
       "priced_destinations": {
-        "air": 135,
-        "rail": 8,
-        "bus": 2
+        "air": 132,
+        "rail": 9,
+        "bus": 3
       }
     },
     {
@@ -236,47 +236,47 @@
       "priced_destinations": {
         "air": 0,
         "rail": 33,
-        "bus": 3
+        "bus": 16
       }
     },
     {
       "city": "Самара",
       "priced_destinations": {
-        "air": 563,
+        "air": 524,
         "rail": 27,
-        "bus": 1
+        "bus": 14
       }
     },
     {
       "city": "Санкт-Петербург",
       "priced_destinations": {
-        "air": 957,
+        "air": 871,
         "rail": 38,
-        "bus": 6
+        "bus": 13
       }
     },
     {
       "city": "Саратов",
       "priced_destinations": {
-        "air": 338,
+        "air": 332,
         "rail": 31,
-        "bus": 1
+        "bus": 16
       }
     },
     {
       "city": "Екатеринбург",
       "priced_destinations": {
-        "air": 683,
+        "air": 627,
         "rail": 34,
-        "bus": 3
+        "bus": 6
       }
     },
     {
       "city": "Смоленск",
       "priced_destinations": {
         "air": 0,
-        "rail": 14,
-        "bus": 6
+        "rail": 10,
+        "bus": 8
       }
     },
     {
@@ -284,31 +284,31 @@
       "priced_destinations": {
         "air": 0,
         "rail": 30,
-        "bus": 6
+        "bus": 11
       }
     },
     {
       "city": "Ставрополь",
       "priced_destinations": {
-        "air": 267,
-        "rail": 4,
-        "bus": 5
+        "air": 259,
+        "rail": 7,
+        "bus": 11
       }
     },
     {
       "city": "Тамбов",
       "priced_destinations": {
-        "air": 116,
+        "air": 83,
         "rail": 18,
-        "bus": 4
+        "bus": 7
       }
     },
     {
       "city": "Казань",
       "priced_destinations": {
-        "air": 635,
+        "air": 617,
         "rail": 28,
-        "bus": 7
+        "bus": 16
       }
     },
     {
@@ -323,22 +323,22 @@
       "city": "Тула",
       "priced_destinations": {
         "air": 0,
-        "rail": 16,
-        "bus": 7
+        "rail": 15,
+        "bus": 11
       }
     },
     {
       "city": "Ульяновск",
       "priced_destinations": {
-        "air": 236,
-        "rail": 19,
-        "bus": 1
+        "air": 232,
+        "rail": 20,
+        "bus": 6
       }
     },
     {
       "city": "Хабаровск",
       "priced_destinations": {
-        "air": 428,
+        "air": 393,
         "rail": 12,
         "bus": 0
       }
@@ -346,7 +346,7 @@
     {
       "city": "Челябинск",
       "priced_destinations": {
-        "air": 448,
+        "air": 449,
         "rail": 30,
         "bus": 6
       }
@@ -354,9 +354,9 @@
     {
       "city": "Чебоксары",
       "priced_destinations": {
-        "air": 210,
+        "air": 212,
         "rail": 3,
-        "bus": 11
+        "bus": 10
       }
     },
     {
@@ -380,7 +380,7 @@
       "priced_destinations": {
         "air": 0,
         "rail": 8,
-        "bus": 0
+        "bus": 1
       }
     },
     {
@@ -396,7 +396,7 @@
       "priced_destinations": {
         "air": 0,
         "rail": 0,
-        "bus": 1
+        "bus": 0
       }
     },
     {

@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "complete": true,
-  "started_at": "2026-11-13T15:09:50.261112+00:00",
-  "updated_at": "2026-11-13T15:10:04.235801+00:00",
+  "started_at": "2027-01-01T03:44:23.143425+00:00",
+  "updated_at": "2027-01-01T03:47:11.759983+00:00",
   "requested_routes": [
     [
       "Донецк",
@@ -48,7 +48,7 @@
       "mode": "bus",
       "basis": "one_way",
       "currency": "RUB",
-      "checked_at": "2026-11-13T15:09:50.261112+00:00",
+      "checked_at": "2027-01-01T03:44:23.143440+00:00",
       "price_period": "undated_published_reference_not_monthly_history",
       "source": "https://autoflotbus.ru/avtobus-doneck-moskva",
       "status": "ok",
@@ -103,11 +103,11 @@
       "receipts": [
         {
           "url": "https://autoflotbus.ru/avtobus-doneck-moskva",
-          "retrieved_at": "2026-11-13T15:09:50.520041+00:00",
+          "retrieved_at": "2027-01-01T03:44:24.520275+00:00",
           "status": 200,
           "sha256": "569f835da0b68963b33e7210feea316786a9356dd29e1bb85a5f095938364d29",
           "bytes": 50807,
-          "server_date": "Fri, 13 Nov 2026 15:09:50 GMT",
+          "server_date": "Fri, 01 Jan 2027 03:44:24 GMT",
           "last_modified": "Sat, 24 Oct 2026 15:26:23 GMT"
         }
       ]
@@ -118,7 +118,7 @@
       "mode": "bus",
       "basis": "one_way",
       "currency": "RUB",
-      "checked_at": "2026-11-13T15:09:50.526238+00:00",
+      "checked_at": "2027-01-01T03:44:24.526753+00:00",
       "price_period": "undated_published_reference_not_monthly_history",
       "source": "https://autoflotbus.ru/moskva-doneck",
       "status": "ok",
@@ -182,11 +182,11 @@
       "receipts": [
         {
           "url": "https://autoflotbus.ru/moskva-doneck",
-          "retrieved_at": "2026-11-13T15:09:52.339677+00:00",
+          "retrieved_at": "2027-01-01T03:44:26.758488+00:00",
           "status": 200,
           "sha256": "7d400ec26f1f3c279e3c489fb01fd82cb6930ab61a4166289fd1c741d0987158",
           "bytes": 47128,
-          "server_date": "Fri, 13 Nov 2026 15:09:52 GMT",
+          "server_date": "Fri, 01 Jan 2027 03:44:26 GMT",
           "last_modified": "Sat, 24 Oct 2026 15:26:44 GMT"
         }
       ]
@@ -197,46 +197,14 @@
       "mode": "bus",
       "basis": "one_way",
       "currency": "RUB",
-      "checked_at": "2026-11-13T15:09:52.345136+00:00",
+      "checked_at": "2027-01-01T03:44:26.763845+00:00",
       "price_period": "undated_published_reference_not_monthly_history",
       "source": "https://transport.mos.ru/mostrans/all_news/128678",
-      "status": "ok",
-      "items": [
-        {
-          "price": 78,
-          "provider": "Мосгортранс",
-          "number": "1542",
-          "payment": "bank_card",
-          "tariff_effective_from": "2026-03-14",
-          "reference_kind": "published_official_route_tariff",
-          "departure_stop": "ЖК Изумрудные холмы",
-          "arrival_stop": "метро Тушинская",
-          "direction_method": "published_route_wide_tariff"
-        },
-        {
-          "price": 90,
-          "provider": "Мосгортранс",
-          "number": "1566",
-          "payment": "bank_card",
-          "tariff_effective_from": "2026-03-14",
-          "reference_kind": "published_official_route_tariff",
-          "departure_stop": "микрорайон Чернево",
-          "arrival_stop": "метро Тушинская",
-          "direction_method": "published_route_wide_tariff"
-        }
-      ],
-      "statistic": "published_official_bank_card_route_tariffs",
-      "receipts": [
-        {
-          "url": "https://transport.mos.ru/mostrans/all_news/128678",
-          "retrieved_at": "2026-11-13T15:09:58.414064+00:00",
-          "status": 200,
-          "sha256": "0e446fe4523296386ec1751c5a4b2e5b3881c5157a18e22293eda618929a5d40",
-          "bytes": 186995,
-          "server_date": "Fri, 13 Nov 2026 15:09:57 GMT",
-          "last_modified": null
-        }
-      ]
+      "status": "source_error",
+      "items": [],
+      "statistic": "mean_published_reference_fares",
+      "receipts": [],
+      "error_type": "ConnectTimeout"
     },
     {
       "origin": "Москва",
@@ -244,46 +212,14 @@
       "mode": "bus",
       "basis": "one_way",
       "currency": "RUB",
-      "checked_at": "2026-11-13T15:09:58.417058+00:00",
+      "checked_at": "2027-01-01T03:45:32.311061+00:00",
       "price_period": "undated_published_reference_not_monthly_history",
       "source": "https://transport.mos.ru/mostrans/all_news/128678",
-      "status": "ok",
-      "items": [
-        {
-          "price": 78,
-          "provider": "Мосгортранс",
-          "number": "1542",
-          "payment": "bank_card",
-          "tariff_effective_from": "2026-03-14",
-          "reference_kind": "published_official_route_tariff",
-          "departure_stop": "метро Тушинская",
-          "arrival_stop": "ЖК Изумрудные холмы",
-          "direction_method": "published_route_wide_tariff"
-        },
-        {
-          "price": 90,
-          "provider": "Мосгортранс",
-          "number": "1566",
-          "payment": "bank_card",
-          "tariff_effective_from": "2026-03-14",
-          "reference_kind": "published_official_route_tariff",
-          "departure_stop": "метро Тушинская",
-          "arrival_stop": "микрорайон Чернево",
-          "direction_method": "published_route_wide_tariff"
-        }
-      ],
-      "statistic": "published_official_bank_card_route_tariffs",
-      "receipts": [
-        {
-          "url": "https://transport.mos.ru/mostrans/all_news/128678",
-          "retrieved_at": "2026-11-13T15:09:58.414064+00:00",
-          "status": 200,
-          "sha256": "0e446fe4523296386ec1751c5a4b2e5b3881c5157a18e22293eda618929a5d40",
-          "bytes": 186995,
-          "server_date": "Fri, 13 Nov 2026 15:09:57 GMT",
-          "last_modified": null
-        }
-      ]
+      "status": "source_error",
+      "items": [],
+      "statistic": "mean_published_reference_fares",
+      "receipts": [],
+      "error_type": "ConnectTimeout"
     },
     {
       "origin": "Ясиноватая",
@@ -291,7 +227,7 @@
       "mode": "bus",
       "basis": "one_way",
       "currency": "RUB",
-      "checked_at": "2026-11-13T15:09:58.420060+00:00",
+      "checked_at": "2027-01-01T03:46:39.543719+00:00",
       "price_period": "undated_published_reference_not_monthly_history",
       "source": "https://ok.ru/group/54563669540864/topic/165683371116544",
       "status": "ok",
@@ -312,11 +248,11 @@
       "receipts": [
         {
           "url": "https://ok.ru/group/54563669540864/topic/165683371116544",
-          "retrieved_at": "2026-11-13T15:10:04.226096+00:00",
+          "retrieved_at": "2027-01-01T03:47:11.750512+00:00",
           "status": 200,
-          "sha256": "62d2ca0ddb918766256bf943dcac4ffc87ea7c6051427eb8e563603200513a0b",
-          "bytes": 283093,
-          "server_date": "Fri, 13 Nov 2026 15:10:03 GMT",
+          "sha256": "9ef9c3e3a66f82cdc26e98184721f2e83ad64686a58c04e28805a3b36ea3f055",
+          "bytes": 305375,
+          "server_date": "Fri, 01 Jan 2027 03:47:10 GMT",
           "last_modified": null
         }
       ],
@@ -328,7 +264,7 @@
       "mode": "bus",
       "basis": "one_way",
       "currency": "RUB",
-      "checked_at": "2026-11-13T15:10:04.231513+00:00",
+      "checked_at": "2027-01-01T03:47:11.755879+00:00",
       "price_period": "undated_published_reference_not_monthly_history",
       "source": "https://ok.ru/group/54563669540864/topic/165683371116544",
       "status": "ok",
@@ -349,11 +285,11 @@
       "receipts": [
         {
           "url": "https://ok.ru/group/54563669540864/topic/165683371116544",
-          "retrieved_at": "2026-11-13T15:10:04.226096+00:00",
+          "retrieved_at": "2027-01-01T03:47:11.750512+00:00",
           "status": 200,
-          "sha256": "62d2ca0ddb918766256bf943dcac4ffc87ea7c6051427eb8e563603200513a0b",
-          "bytes": 283093,
-          "server_date": "Fri, 13 Nov 2026 15:10:03 GMT",
+          "sha256": "9ef9c3e3a66f82cdc26e98184721f2e83ad64686a58c04e28805a3b36ea3f055",
+          "bytes": 305375,
+          "server_date": "Fri, 01 Jan 2027 03:47:10 GMT",
           "last_modified": null
         }
       ],
