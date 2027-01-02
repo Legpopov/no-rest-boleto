@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "complete": true,
-  "started_at": "2027-01-01T03:44:23.143425+00:00",
-  "updated_at": "2027-01-01T03:47:11.759983+00:00",
+  "started_at": "2027-01-02T03:28:20.524129+00:00",
+  "updated_at": "2027-01-02T03:30:37.905761+00:00",
   "requested_routes": [
     [
       "Донецк",
@@ -48,7 +48,7 @@
       "mode": "bus",
       "basis": "one_way",
       "currency": "RUB",
-      "checked_at": "2027-01-01T03:44:23.143440+00:00",
+      "checked_at": "2027-01-02T03:28:20.524144+00:00",
       "price_period": "undated_published_reference_not_monthly_history",
       "source": "https://autoflotbus.ru/avtobus-doneck-moskva",
       "status": "ok",
@@ -103,11 +103,11 @@
       "receipts": [
         {
           "url": "https://autoflotbus.ru/avtobus-doneck-moskva",
-          "retrieved_at": "2027-01-01T03:44:24.520275+00:00",
+          "retrieved_at": "2027-01-02T03:28:21.421272+00:00",
           "status": 200,
           "sha256": "569f835da0b68963b33e7210feea316786a9356dd29e1bb85a5f095938364d29",
           "bytes": 50807,
-          "server_date": "Fri, 01 Jan 2027 03:44:24 GMT",
+          "server_date": "Sat, 02 Jan 2027 03:28:21 GMT",
           "last_modified": "Sat, 24 Oct 2026 15:26:23 GMT"
         }
       ]
@@ -118,7 +118,7 @@
       "mode": "bus",
       "basis": "one_way",
       "currency": "RUB",
-      "checked_at": "2027-01-01T03:44:24.526753+00:00",
+      "checked_at": "2027-01-02T03:28:21.427572+00:00",
       "price_period": "undated_published_reference_not_monthly_history",
       "source": "https://autoflotbus.ru/moskva-doneck",
       "status": "ok",
@@ -182,11 +182,11 @@
       "receipts": [
         {
           "url": "https://autoflotbus.ru/moskva-doneck",
-          "retrieved_at": "2027-01-01T03:44:26.758488+00:00",
+          "retrieved_at": "2027-01-02T03:28:23.064957+00:00",
           "status": 200,
           "sha256": "7d400ec26f1f3c279e3c489fb01fd82cb6930ab61a4166289fd1c741d0987158",
           "bytes": 47128,
-          "server_date": "Fri, 01 Jan 2027 03:44:26 GMT",
+          "server_date": "Sat, 02 Jan 2027 03:28:22 GMT",
           "last_modified": "Sat, 24 Oct 2026 15:26:44 GMT"
         }
       ]
@@ -197,7 +197,7 @@
       "mode": "bus",
       "basis": "one_way",
       "currency": "RUB",
-      "checked_at": "2027-01-01T03:44:26.763845+00:00",
+      "checked_at": "2027-01-02T03:28:23.070568+00:00",
       "price_period": "undated_published_reference_not_monthly_history",
       "source": "https://transport.mos.ru/mostrans/all_news/128678",
       "status": "source_error",
@@ -212,7 +212,7 @@
       "mode": "bus",
       "basis": "one_way",
       "currency": "RUB",
-      "checked_at": "2027-01-01T03:45:32.311061+00:00",
+      "checked_at": "2027-01-02T03:29:28.899827+00:00",
       "price_period": "undated_published_reference_not_monthly_history",
       "source": "https://transport.mos.ru/mostrans/all_news/128678",
       "status": "source_error",
@@ -227,7 +227,7 @@
       "mode": "bus",
       "basis": "one_way",
       "currency": "RUB",
-      "checked_at": "2027-01-01T03:46:39.543719+00:00",
+      "checked_at": "2027-01-02T03:30:36.045553+00:00",
       "price_period": "undated_published_reference_not_monthly_history",
       "source": "https://ok.ru/group/54563669540864/topic/165683371116544",
       "status": "ok",
@@ -248,11 +248,11 @@
       "receipts": [
         {
           "url": "https://ok.ru/group/54563669540864/topic/165683371116544",
-          "retrieved_at": "2027-01-01T03:47:11.750512+00:00",
+          "retrieved_at": "2027-01-02T03:30:37.895827+00:00",
           "status": 200,
-          "sha256": "9ef9c3e3a66f82cdc26e98184721f2e83ad64686a58c04e28805a3b36ea3f055",
+          "sha256": "0765c44624486775004ead459acbed2df94cdff74a3d530e8c554207d19cd031",
           "bytes": 305375,
-          "server_date": "Fri, 01 Jan 2027 03:47:10 GMT",
+          "server_date": "Sat, 02 Jan 2027 03:30:36 GMT",
           "last_modified": null
         }
       ],
@@ -264,7 +264,7 @@
       "mode": "bus",
       "basis": "one_way",
       "currency": "RUB",
-      "checked_at": "2027-01-01T03:47:11.755879+00:00",
+      "checked_at": "2027-01-02T03:30:37.901319+00:00",
       "price_period": "undated_published_reference_not_monthly_history",
       "source": "https://ok.ru/group/54563669540864/topic/165683371116544",
       "status": "ok",
@@ -285,11 +285,11 @@
       "receipts": [
         {
           "url": "https://ok.ru/group/54563669540864/topic/165683371116544",
-          "retrieved_at": "2027-01-01T03:47:11.750512+00:00",
+          "retrieved_at": "2027-01-02T03:30:37.895827+00:00",
           "status": 200,
-          "sha256": "9ef9c3e3a66f82cdc26e98184721f2e83ad64686a58c04e28805a3b36ea3f055",
+          "sha256": "0765c44624486775004ead459acbed2df94cdff74a3d530e8c554207d19cd031",
           "bytes": 305375,
-          "server_date": "Fri, 01 Jan 2027 03:47:10 GMT",
+          "server_date": "Sat, 02 Jan 2027 03:30:36 GMT",
           "last_modified": null
         }
       ],

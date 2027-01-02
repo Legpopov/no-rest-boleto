@@ -1,6 +1,6 @@
 {
-  "air_updated_at": "2027-01-01T03:44:20.679282+00:00",
-  "surface_updated_at": "2027-01-01T04:00:49.395655+00:00",
+  "air_updated_at": "2027-01-02T03:28:10.809659+00:00",
+  "surface_updated_at": "2027-01-02T03:32:53.664792+00:00",
   "before": {
     "origin_count": 50,
     "directed_pairs": 2950,
@@ -452,12 +452,12 @@
     "matrix_statuses": {
       "endpoint_unresolved": 32400,
       "no_direct_service": 39528,
-      "no_fare": 13715,
+      "no_fare": 13660,
       "no_priced_services": 65736,
       "not_checked": 48399,
-      "priced": 8086,
-      "reference_only": 42084,
-      "source_error": 324,
+      "priced": 8141,
+      "reference_only": 42048,
+      "source_error": 360,
       "source_page_missing": 48204,
       "source_unsupported": 3600,
       "unresolved_station": 16524
@@ -467,8 +467,8 @@
     "surface_statuses": {
       "no_direct_service": 1098,
       "no_priced_services": 1826,
-      "ok": 1169,
-      "source_error": 9,
+      "ok": 1168,
+      "source_error": 10,
       "source_page_missing": 1339,
       "unresolved_station": 459
     },
@@ -481,16 +481,16 @@
       "no_cached_fares": 110,
       "ok": 310
     },
-    "scoped_priced_air_pairs": 1122,
+    "scoped_priced_air_pairs": 1118,
     "scoped_surface_pairs": {
-      "rail": 855,
+      "rail": 854,
       "bus": 314
     },
-    "spring_2027_complete": 510,
+    "spring_2027_complete": 521,
     "autumn_2026_complete": 38,
-    "all_source_air_pairs": 11205,
-    "all_source_spring_month_numbers_complete": 1862,
-    "all_source_autumn_month_numbers_complete": 375,
+    "all_source_air_pairs": 11182,
+    "all_source_spring_month_numbers_complete": 1949,
+    "all_source_autumn_month_numbers_complete": 380,
     "origins": [
       {
         "city": "Астрахань",
@@ -559,7 +559,7 @@
       {
         "city": "Вологда",
         "priced_destinations": {
-          "air": 28,
+          "air": 27,
           "rail": 16,
           "bus": 3
         }
@@ -607,7 +607,7 @@
       {
         "city": "Иваново",
         "priced_destinations": {
-          "air": 36,
+          "air": 35,
           "rail": 10,
           "bus": 5
         }
@@ -663,7 +663,7 @@
       {
         "city": "Курган",
         "priced_destinations": {
-          "air": 31,
+          "air": 30,
           "rail": 18,
           "bus": 3
         }
@@ -727,8 +727,8 @@
       {
         "city": "Оренбург",
         "priced_destinations": {
-          "air": 39,
-          "rail": 13,
+          "air": 38,
+          "rail": 12,
           "bus": 6
         }
       },
@@ -743,7 +743,7 @@
       {
         "city": "Петрозаводск",
         "priced_destinations": {
-          "air": 35,
+          "air": 34,
           "rail": 9,
           "bus": 3
         }
@@ -807,7 +807,7 @@
       {
         "city": "Ставрополь",
         "priced_destinations": {
-          "air": 38,
+          "air": 39,
           "rail": 7,
           "bus": 11
         }
